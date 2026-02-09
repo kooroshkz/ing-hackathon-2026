@@ -60,10 +60,10 @@ UNIT_TO_TCO2E = {
 }
 
 # Composite weights for Score 5
-WEIGHT_EMISSIONS = 0.30
+WEIGHT_EMISSIONS = 0.50
 WEIGHT_ASSURANCE = 0.10
-WEIGHT_STRATEGIC = 0.30
-WEIGHT_ACTION = 0.30
+WEIGHT_STRATEGIC = 0.20
+WEIGHT_ACTION = 0.20
 
 # ── Data Loading ─────────────────────────────────────────────────────────────
 
