@@ -102,7 +102,8 @@ export default function CompanyDetail() {
   }));
 
   const scoreItems = [
-    { label: "Emissions", value: company.scores.emission },
+    { label: "Scope 1", value: company.scores.scope1Emission },
+    { label: "Scope 2", value: company.scores.scope2Emission },
     { label: "Assured", value: company.scores.dataReliability ? "✓" : "✗", isBoolean: true, boolVal: company.scores.dataReliability },
     { label: "Strategy", value: company.scores.strategicDirection.score },
     { label: "Credibility", value: company.scores.credibility.score },
@@ -174,23 +175,23 @@ export default function CompanyDetail() {
 
         {/* Score Cards - 2x2 grid like reference */}
         <div className="grid gap-4 sm:grid-cols-2">
-          {/* Emission Score */}
+          {/* Scope 1 Emission Score */}
           <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
             <div className="flex items-center gap-2 mb-4">
               <TrendingDown className="h-4 w-4 text-primary" />
-              <h3 className="text-base font-semibold text-foreground">Emission Score</h3>
+              <h3 className="text-base font-semibold text-foreground">Scope 1 Score</h3>
             </div>
-            <p className="text-3xl font-bold mb-4" style={{ color: getScoreColorHex(company.scores.emission) }}>
-              {company.scores.emission}/100
+            <p className="text-3xl font-bold mb-4" style={{ color: getScoreColorHex(company.scores.scope1Emission) }}>
+              {company.scores.scope1Emission}/100
             </p>
             <div className="space-y-2.5">
               <div className="flex items-center justify-between">
-                <span className="text-sm text-muted-foreground">Scope 1 Trend</span>
+                <span className="text-sm text-muted-foreground">Trend</span>
                 <TrendLabel trend={scope1Trend} />
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-sm text-muted-foreground">Scope 2 Trend</span>
-                <TrendLabel trend={scope2Trend} />
+                <span className="text-sm text-muted-foreground">Latest</span>
+                <span className="text-sm font-medium text-foreground">{formatEmissions(latestYear.scope1.value)} tCO₂e</span>
               </div>
               <div className="flex items-center justify-between">
                 <span className="text-sm text-muted-foreground">Intensity/Revenue</span>
@@ -199,6 +200,27 @@ export default function CompanyDetail() {
               <div className="flex items-center justify-between">
                 <span className="text-sm text-muted-foreground">Intensity/Employee</span>
                 <span className="text-sm font-medium text-foreground">{intensity_employee.toLocaleString()}</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Scope 2 Emission Score */}
+          <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+            <div className="flex items-center gap-2 mb-4">
+              <TrendingDown className="h-4 w-4 text-primary" />
+              <h3 className="text-base font-semibold text-foreground">Scope 2 Score</h3>
+            </div>
+            <p className="text-3xl font-bold mb-4" style={{ color: getScoreColorHex(company.scores.scope2Emission) }}>
+              {company.scores.scope2Emission}/100
+            </p>
+            <div className="space-y-2.5">
+              <div className="flex items-center justify-between">
+                <span className="text-sm text-muted-foreground">Trend</span>
+                <TrendLabel trend={scope2Trend} />
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-sm text-muted-foreground">Latest</span>
+                <span className="text-sm font-medium text-foreground">{formatEmissions(latestYear.scope2.value)} tCO₂e</span>
               </div>
             </div>
           </div>

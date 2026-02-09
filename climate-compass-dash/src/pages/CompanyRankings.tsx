@@ -6,7 +6,7 @@ import ScoreBadge, { ReliabilityDot } from "@/components/ScoreBadge";
 import { fetchAllCompanies } from "@/services/api";
 import { Search, ArrowUpDown, ChevronRight } from "lucide-react";
 
-type SortKey = "name" | "overall" | "emission" | "strategicDirection" | "credibility";
+type SortKey = "name" | "overall" | "scope1Emission" | "scope2Emission" | "strategicDirection" | "credibility";
 
 export default function CompanyRankings() {
   const { data: companies, isLoading, error } = useQuery({
@@ -36,7 +36,8 @@ export default function CompanyRankings() {
       let av: number | string, bv: number | string;
       switch (sortKey) {
         case "name": av = a.name; bv = b.name; break;
-        case "emission": av = a.scores.emission; bv = b.scores.emission; break;
+        case "scope1Emission": av = a.scores.scope1Emission; bv = b.scores.scope1Emission; break;
+        case "scope2Emission": av = a.scores.scope2Emission; bv = b.scores.scope2Emission; break;
         case "strategicDirection": av = a.scores.strategicDirection.score; bv = b.scores.strategicDirection.score; break;
         case "credibility": av = a.scores.credibility.score; bv = b.scores.credibility.score; break;
         default: av = a.scores.overall; bv = b.scores.overall;
@@ -83,7 +84,8 @@ export default function CompanyRankings() {
             <thead>
               <tr className="border-b border-border">
                 <th className="px-4 py-3 text-left"><SortHeader label="Company" sortKeyName="name" /></th>
-                <th className="px-4 py-3 text-center"><SortHeader label="Emission" sortKeyName="emission" /></th>
+                <th className="px-4 py-3 text-center"><SortHeader label="Scope 1" sortKeyName="scope1Emission" /></th>
+                <th className="px-4 py-3 text-center"><SortHeader label="Scope 2" sortKeyName="scope2Emission" /></th>
                 <th className="px-4 py-3 text-center">
                   <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Reliability</span>
                 </th>
@@ -105,7 +107,8 @@ export default function CompanyRankings() {
                       </div>
                     </div>
                   </td>
-                  <td className="px-4 py-3 text-center"><ScoreBadge score={company.scores.emission} size="sm" /></td>
+                  <td className="px-4 py-3 text-center"><ScoreBadge score={company.scores.scope1Emission} size="sm" /></td>
+                  <td className="px-4 py-3 text-center"><ScoreBadge score={company.scores.scope2Emission} size="sm" /></td>
                   <td className="px-4 py-3"><div className="flex justify-center"><ReliabilityDot reliable={company.scores.dataReliability} /></div></td>
                   <td className="px-4 py-3 text-center"><ScoreBadge score={company.scores.strategicDirection.score} size="sm" /></td>
                   <td className="px-4 py-3 text-center"><ScoreBadge score={company.scores.credibility.score} size="sm" /></td>

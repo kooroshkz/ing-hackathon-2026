@@ -303,6 +303,8 @@ for company in raw_companies:
     details = details_by_id.get(cid, {})
 
     emission_score = safe_float(latest_row.get("emissions_score"), 0) * 10
+    scope1_score = safe_float(latest_row.get("scope1_score"), 0) * 10
+    scope2_score = safe_float(latest_row.get("scope2_score"), 0) * 10
     assurance_score_raw = safe_float(latest_row.get("assurance_score"), 0)
     data_reliability = assurance_score_raw == 1
 
@@ -321,6 +323,8 @@ for company in raw_companies:
 
     scores_out = {
         "emission": emission_score,
+        "scope1Emission": scope1_score,
+        "scope2Emission": scope2_score,
         "dataReliability": data_reliability,
         "strategicDirection": {
             "score": sd_score,

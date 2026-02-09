@@ -186,15 +186,14 @@ def compute_emissions_intensity(rec: dict) -> dict:
     return result
 
 
-def rank_within_peer_group(
-    records: list[dict], intensities: dict[str, dict]
+def _rank_by_intensity(
+    records: list[dict], intensities: dict[str, dict], intensity_key: str
 ) -> dict[str, float | None]:
     """
-    Score 1: Rank companies within peer group by combined intensity.
+    Rank companies within peer group by a given intensity key.
     Best (lowest) = 10, worst (highest) = 0, linear interpolation.
     Returns {company_year_key: score}.
     """
-    # Group records by peer group and year
     groups: dict[str, list[tuple[str, float]]] = {}
     for rec in records:
         company = rec["company_name"]
@@ -203,7 +202,7 @@ def rank_within_peer_group(
         peer = COMPANY_TO_PEER.get(company)
         if peer is None:
             continue
-        intensity = intensities[key].get("combined_intensity")
+        intensity = intensities[key].get(intensity_key)
         if intensity is None:
             continue
         group_key = f"{peer}_{year}"
@@ -212,7 +211,6 @@ def rank_within_peer_group(
     scores = {}
     for group_key, items in groups.items():
         if len(items) <= 1:
-            # Only one company with data: give 5.0 (middle score)
             for k, _ in items:
                 scores[k] = 5.0
             continue
@@ -226,10 +224,30 @@ def rank_within_peer_group(
             if rng == 0:
                 scores[k] = 5.0
             else:
-                # Lower intensity = better = higher score
                 scores[k] = 10.0 * (1.0 - (v - min_v) / rng)
 
     return scores
+
+
+def rank_within_peer_group(
+    records: list[dict], intensities: dict[str, dict]
+) -> dict[str, float | None]:
+    """Score 1: Rank by combined intensity."""
+    return _rank_by_intensity(records, intensities, "combined_intensity")
+
+
+def rank_scope1_within_peer_group(
+    records: list[dict], intensities: dict[str, dict]
+) -> dict[str, float | None]:
+    """Rank by scope 1 intensity only."""
+    return _rank_by_intensity(records, intensities, "scope_1_intensity")
+
+
+def rank_scope2_within_peer_group(
+    records: list[dict], intensities: dict[str, dict]
+) -> dict[str, float | None]:
+    """Rank by scope 2 intensity only."""
+    return _rank_by_intensity(records, intensities, "scope_2_intensity")
 
 
 # ── Score 2: Assurance ───────────────────────────────────────────────────────
@@ -514,6 +532,8 @@ def write_scores_csv(
     records: list[dict],
     intensities: dict[str, dict],
     emissions_scores: dict[str, float | None],
+    scope1_scores: dict[str, float | None],
+    scope2_scores: dict[str, float | None],
     assurance_scores: dict[str, int | None],
     llm_scores: dict[str, dict | None],
     path: Path,
@@ -528,6 +548,8 @@ def write_scores_csv(
         "size_weight",
         "combined_intensity",
         "emissions_score",
+        "scope1_score",
+        "scope2_score",
         "assurance_score",
         "strategic_direction_score",
         "action_plan_credibility_score",
@@ -550,6 +572,8 @@ def write_scores_csv(
             "size_weight": _fmt(inten.get("size_weight")),
             "combined_intensity": _fmt(inten.get("combined_intensity")),
             "emissions_score": _fmt(emissions_scores.get(key)),
+            "scope1_score": _fmt(scope1_scores.get(key)),
+            "scope2_score": _fmt(scope2_scores.get(key)),
             "assurance_score": assurance_scores.get(key, ""),
             "strategic_direction_score": _fmt(llm.get("strategic_direction", {}).get("overall")),
             "action_plan_credibility_score": _fmt(llm.get("action_plan_credibility", {}).get("overall")),
@@ -680,6 +704,8 @@ def main():
         intensities[key] = compute_emissions_intensity(rec)
 
     emissions_scores = rank_within_peer_group(records, intensities)
+    scope1_scores = rank_scope1_within_peer_group(records, intensities)
+    scope2_scores = rank_scope2_within_peer_group(records, intensities)
 
     # Step 3: Extract assurance booleans (Score 2)
     print("Step 3: Extracting assurance scores...")
@@ -699,7 +725,7 @@ def main():
     # Step 6: Write outputs
     print("Step 6: Writing output files...")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    write_scores_csv(records, intensities, emissions_scores, assurance_map, llm_scores, OUT_DIR / "scores.csv")
+    write_scores_csv(records, intensities, emissions_scores, scope1_scores, scope2_scores, assurance_map, llm_scores, OUT_DIR / "scores.csv")
     write_peer_comparison_csv(rankings, OUT_DIR / "peer_comparison.csv")
     write_scoring_details_json(llm_scores, OUT_DIR / "scoring_details.json")
 

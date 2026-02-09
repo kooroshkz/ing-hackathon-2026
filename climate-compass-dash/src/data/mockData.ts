@@ -19,6 +19,8 @@ export interface CompanyYear {
 
 export interface CompanyScores {
   emission: number;
+  scope1Emission: number;
+  scope2Emission: number;
   dataReliability: boolean;
   strategicDirection: { score: number; explanation: string };
   credibility: { score: number; explanation: string };

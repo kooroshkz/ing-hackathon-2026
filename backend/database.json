@@ -74,6 +74,8 @@
     ],
     "scores": {
       "emission": 0.0,
+      "scope1Emission": 100.0,
+      "scope2Emission": 0.0,
       "dataReliability": true,
       "strategicDirection": {
         "score": 50.0,
@@ -162,6 +164,8 @@
     ],
     "scores": {
       "emission": 100.0,
+      "scope1Emission": 100.0,
+      "scope2Emission": 100.0,
       "dataReliability": true,
       "strategicDirection": {
         "score": 65.0,
@@ -250,6 +254,8 @@
     ],
     "scores": {
       "emission": 0,
+      "scope1Emission": 0,
+      "scope2Emission": 0,
       "dataReliability": true,
       "strategicDirection": {
         "score": 65.0,
@@ -338,6 +344,8 @@
     ],
     "scores": {
       "emission": 77.188,
+      "scope1Emission": 74.071,
+      "scope2Emission": 99.57000000000001,
       "dataReliability": true,
       "strategicDirection": {
         "score": 90.0,
@@ -426,6 +434,8 @@
     ],
     "scores": {
       "emission": 100.0,
+      "scope1Emission": 0.0,
+      "scope2Emission": 100.0,
       "dataReliability": true,
       "strategicDirection": {
         "score": 85.0,
@@ -514,6 +524,8 @@
     ],
     "scores": {
       "emission": 50.0,
+      "scope1Emission": 50.0,
+      "scope2Emission": 50.0,
       "dataReliability": true,
       "strategicDirection": {
         "score": 60.0,
@@ -602,6 +614,8 @@
     ],
     "scores": {
       "emission": 3.146,
+      "scope1Emission": 0.0,
+      "scope2Emission": 51.568,
       "dataReliability": true,
       "strategicDirection": {
         "score": 87.5,
@@ -690,6 +704,8 @@
     ],
     "scores": {
       "emission": 0.0,
+      "scope1Emission": 7.571,
+      "scope2Emission": 0.0,
       "dataReliability": true,
       "strategicDirection": {
         "score": 67.5,
