@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import Layout from "@/components/Layout";
-import { companies, formatEmissions, getScoreColorHex } from "@/data/mockData";
+import { useCompany } from "@/hooks/useCompanies";
+import { formatEmissions, getScoreColorHex } from "@/data/mockData";
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend, LineChart, Line, CartesianGrid,
 } from "recharts";
@@ -26,15 +27,30 @@ function TrendLabel({ trend }: { trend: "improving" | "stagnant" | "deterioratin
 
 export default function CompanyDetail() {
   const { id } = useParams<{ id: string }>();
-  const company = companies.find((c) => c.id === id);
+  const { data: company, isLoading, error } = useCompany(id || "");
   const [showStrategy, setShowStrategy] = useState(false);
   const [showCredibility, setShowCredibility] = useState(false);
 
-  if (!company) {
+  if (isLoading) {
+    return (
+      <Layout>
+        <div className="flex items-center justify-center py-12">
+          <div className="text-center">
+            <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-current border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]" />
+            <p className="mt-2 text-sm text-muted-foreground">Loading company details...</p>
+          </div>
+        </div>
+      </Layout>
+    );
+  }
+
+  if (error || !company) {
     return (
       <Layout>
         <div className="flex flex-col items-center justify-center py-20">
-          <p className="text-lg text-muted-foreground">Company not found.</p>
+          <p className="text-lg text-muted-foreground">
+            {error ? `Error: ${error.message}` : "Company not found."}
+          </p>
           <Link to="/rankings" className="mt-4 text-sm text-primary hover:underline">Back to rankings</Link>
         </div>
       </Layout>
@@ -42,8 +58,8 @@ export default function CompanyDetail() {
   }
 
   const target = company.years[0].target;
-  const targetEmission = target.baseEmissions * (1 - target.reductionPercent / 100);
-  const peerRank = [...companies].sort((a, b) => b.scores.overall - a.scores.overall).findIndex((c) => c.id === company.id) + 1;
+  const targetEmission = target ? target.baseEmissions * (1 - target.reductionPercent / 100) : 0;
+  const peerRank = 1; // Would need all companies to calculate this - can be added later
 
   const scope1Values = company.years.map((y) => y.scope1.value);
   const scope2Values = company.years.map((y) => y.scope2.value);

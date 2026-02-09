@@ -1,18 +1,20 @@
 import { useState, useMemo } from "react";
-import { companies, formatEmissions } from "@/data/mockData";
+import { useCompanies } from "@/hooks/useCompanies";
+import { formatEmissions } from "@/data/mockData";
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from "recharts";
 import { Check, ChevronDown, Search, Settings2 } from "lucide-react";
 
 type ScopeMode = "scope1" | "scope2";
 
 export default function EmissionsOverlayChart() {
-  const [selectedIds, setSelectedIds] = useState<string[]>(["shell", "bp", "totalenergies"]);
+  const { data: companies } = useCompanies();
+  const [selectedIds, setSelectedIds] = useState<string[]>(["shell_plc", "bp_plc"]);
   const [showTargets, setShowTargets] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [search, setSearch] = useState("");
   const [scopeMode, setScopeMode] = useState<ScopeMode>("scope1");
 
-  const filteredCompanies = companies.filter((c) =>
+  const filteredCompanies = (companies || []).filter((c) =>
     c.name.toLowerCase().includes(search.toLowerCase())
   );
 
@@ -23,6 +25,7 @@ export default function EmissionsOverlayChart() {
   };
 
   const chartData = useMemo(() => {
+    if (!companies) return [];
     const years = [2021, 2022, 2023];
     return years.map((year) => {
       const point: Record<string, number | string> = { year };
@@ -44,9 +47,9 @@ export default function EmissionsOverlayChart() {
       });
       return point;
     });
-  }, [selectedIds, showTargets, scopeMode]);
+  }, [selectedIds, showTargets, scopeMode, companies]);
 
-  const selectedCompanies = companies.filter((c) => selectedIds.includes(c.id));
+  const selectedCompanies = (companies || []).filter((c) => selectedIds.includes(c.id));
   const scopeLabel = scopeMode === "scope1" ? "Scope 1" : "Scope 2";
 
   return (

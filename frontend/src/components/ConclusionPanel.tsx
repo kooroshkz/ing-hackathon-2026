@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { companies, getScoreColorHex } from "@/data/mockData";
+import { useCompanies } from "@/hooks/useCompanies";
+import { getScoreColorHex } from "@/data/mockData";
 import { Landmark, CheckCircle2, AlertTriangle, XCircle, ArrowRight } from "lucide-react";
 
 function getRecommendation(score: number): { label: string; color: string; bgColor: string; borderColor: string; icon: typeof CheckCircle2 } {
@@ -9,6 +10,10 @@ function getRecommendation(score: number): { label: string; color: string; bgCol
 }
 
 export default function ConclusionPanel() {
+  const { data: companies } = useCompanies();
+  
+  if (!companies) return null;
+  
   const sorted = [...companies].sort((a, b) => b.scores.overall - a.scores.overall);
   // Show top recommendations
   const displayed = sorted.slice(0, 4);

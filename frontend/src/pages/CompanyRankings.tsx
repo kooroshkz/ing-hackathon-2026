@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Layout from "@/components/Layout";
 import ScoreBadge, { ReliabilityDot } from "@/components/ScoreBadge";
-import { companies } from "@/data/mockData";
+import { useCompanies } from "@/hooks/useCompanies";
 import { Search, ArrowUpDown, ChevronRight } from "lucide-react";
 
 type SortKey = "name" | "overall" | "emission" | "strategicDirection" | "credibility";
@@ -11,6 +11,8 @@ export default function CompanyRankings() {
   const [search, setSearch] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("overall");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
+  
+  const { data: companies, isLoading, error } = useCompanies();
 
   const toggleSort = (key: SortKey) => {
     if (sortKey === key) {
@@ -21,7 +23,7 @@ export default function CompanyRankings() {
     }
   };
 
-  const filtered = companies
+  const filtered = (companies || [])
     .filter((c) => c.name.toLowerCase().includes(search.toLowerCase()))
     .sort((a, b) => {
       let av: number | string, bv: number | string;
@@ -55,6 +57,28 @@ export default function CompanyRankings() {
             Complete ESG assessment of all tracked energy companies
           </p>
         </div>
+
+        {/* Loading State */}
+        {isLoading && (
+          <div className="flex items-center justify-center py-12">
+            <div className="text-center">
+              <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-current border-r-transparent align-[-0.125em] motion-reduce:animate-[spin_1.5s_linear_infinite]" />
+              <p className="mt-2 text-sm text-muted-foreground">Loading companies...</p>
+            </div>
+          </div>
+        )}
+
+        {/* Error State */}
+        {error && (
+          <div className="rounded-lg border border-destructive/50 bg-destructive/10 p-4 text-sm text-destructive">
+            <p className="font-semibold">Error loading companies</p>
+            <p className="mt-1">{error.message}</p>
+          </div>
+        )}
+
+        {/* Content */}
+        {!isLoading && !error && companies && (
+          <>
 
         {/* Search */}
         <div className="relative max-w-md">
@@ -115,6 +139,8 @@ export default function CompanyRankings() {
             </tbody>
           </table>
         </div>
+        </>
+        )}
       </div>
     </Layout>
   );
