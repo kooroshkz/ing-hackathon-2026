@@ -21,3 +21,6 @@ venv/
 # os files
 .DS_Store
 *.swp
+
+# ignore node modules
+/backend/node_modules

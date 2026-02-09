@@ -1,14 +1,18 @@
 const express = require('express');
 const cors = require('cors');
+const swaggerUi = require('swagger-ui-express');
+const YAML = require('yamljs');
 const fs = require('fs');
 const path = require('path');
 
 const app = express();
 const PORT = 3000;
+const swaggerDocument = YAML.load('./swagger.yaml');
 
 // Middleware
 app.use(cors());
 app.use(express.json());
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerDocument));
 
 // Path to puppet database (JSON file)
 const DB_PATH = path.join(__dirname, 'database.json');
@@ -24,6 +28,11 @@ const getDbData = () => {
 };
 
 // --- ROUTES ---
+
+app.get('/', (req, res) => {
+    res.redirect('/api-docs');
+});
+
 
 /**
  * 1. GET /api/companies

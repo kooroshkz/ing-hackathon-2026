@@ -1,0 +1,110 @@
+openapi: 3.0.0
+info:
+  title: ING x AISO Hackathon API
+  description: API for ESG Data Extraction and Analysis
+  version: 1.0.0
+servers:
+  - url: http://localhost:3000
+    description: Local Hackathon Server
+
+paths:
+  /api/companies:
+    get:
+      summary: List all companies
+      description: Returns a list of available companies to populate dropdowns or grids.
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                      example: "shell_plc"
+                    name:
+                      type: string
+                      example: "Shell PLC"
+                    sector:
+                      type: string
+                      example: "Energy"
+
+  /api/companies/{id}/esg-data:
+    get:
+      summary: Get ESG Data (Charts)
+      description: Returns raw historical data (Scope 1, 2, targets) for visualization.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+          description: The company ID (e.g., shell_plc)
+        - in: query
+          name: metric
+          schema:
+            type: string
+            enum: [scope_1, scope_2, assurance, target_reduction_percent]
+          description: (Optional) Filter for a specific metric to get simple linear graph data.
+      responses:
+        '200':
+          description: Company data history
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  company_id:
+                    type: string
+                  reports:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        year:
+                          type: integer
+                        scope_1:
+                          type: number
+                        scope_2:
+                          type: number
+                        target_reduction_percent:
+                          type: number
+                        assurance:
+                          type: boolean
+
+  /api/companies/{id}/analysis:
+    get:
+      summary: Get Analysis & Financing Decision
+      description: Returns the computed analysis, risk score, and financing recommendation.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+          description: The company ID
+      responses:
+        '200':
+          description: Analysis result
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  company_id:
+                    type: string
+                  financing_recommendation:
+                    type: string
+                    enum: [FINANCE, CONDITIONAL, REJECT]
+                  risk_profile:
+                    type: string
+                  scorecard:
+                    type: object
+                    properties:
+                      emission_trend:
+                        type: object
+                      data_reliability:
+                        type: object
