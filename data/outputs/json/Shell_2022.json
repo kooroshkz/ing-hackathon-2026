@@ -1,0 +1,47 @@
+{
+  "company_name": "Shell",
+  "sector": "Oil and Gas",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 93000,
+    "source_page": 3
+  },
+  "scope_1_emissions": {
+    "value": 51,
+    "unit": "MtCO2e",
+    "source_page": 25
+  },
+  "scope_2_emissions_market_based": {
+    "value": 7,
+    "unit": "MtCO2e",
+    "source_page": 25
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "LRQA provided limited assurance for net carbon intensity (2016-2022), Scope 1 and Scope 2 greenhouse gas emissions under operational control for 2022, and Scope 3 greenhouse gas emissions from energy products included in net carbon intensity. Limited assurance means nothing has come to the verifier's attention that would indicate the data were not materially correct. Assurance statements available at www.shell.com/ghg.",
+    "source_page": 26
+  },
+  "ghg_reduction_target": {
+    "target_value": "50% reduction in absolute Scope 1 and 2 emissions (net basis)",
+    "target_year": 2030,
+    "base_year": 2016,
+    "source_page": 22
+  },
+  "esg_action_plan_summary": {
+    "text": "Shell's Powering Progress strategy aims to become a net-zero emissions energy business by 2050. The company targets a 50% reduction in absolute Scope 1 and 2 emissions by 2030 (compared to 2016) and a reduction in net carbon intensity of energy products sold by 9-12% by 2024, 20% by 2030, 45% by 2035, and 100% by 2050. Shell is investing in lower-carbon energy including biofuels, hydrogen, electric vehicle charging, and renewable power. In 2022, Shell invested $4.3 billion in low-carbon energy solutions, an 89% increase from the previous year. The company has also set targets to eliminate routine flaring by 2025 and keep methane emissions intensity below 0.2% by 2025. Shell is working on biodiversity with net positive impact targets for new projects and nature-based solutions starting in 2021.",
+    "source_pages": [
+      22,
+      23,
+      24,
+      25,
+      66
+    ]
+  },
+  "data_notes": "Revenue data is not disclosed in the Sustainability Report. Financial information is referenced to be available in the 2022 Annual Report. The company reports emissions under both operational control and equity boundaries; figures provided are under operational control. Shell achieved a 30% reduction in Scope 1 and 2 emissions (net basis) from 2016 to 2022. The net carbon intensity for 2022 was 76 gCO2e/MJ, a 3.8% reduction from 2016 baseline of 79 gCO2e/MJ. Employee count of 93,000 includes full- and part-time staff across more than 70 countries."
+}

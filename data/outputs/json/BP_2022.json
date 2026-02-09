@@ -1,0 +1,59 @@
+{
+  "company_name": "BP",
+  "sector": "Energy",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": 246.7,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 5
+  },
+  "employees": {
+    "value": 67600,
+    "source_page": 5
+  },
+  "scope_1_emissions": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "scope_2_emissions_market_based": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Deloitte LLP provided limited assurance in accordance with ISAE 3000 (Revised) on selected sustainability information including Scope 1 and 2 GHG emissions for the financial year ended 31 December 2022. The assurance covered 20 KPIs including safety and environmental indicators, both at operational and equity boundaries. Assurance statement appears on page 61.",
+    "source_page": 61
+  },
+  "ghg_reduction_target": {
+    "target_value": "50% reduction in operational Scope 1 and 2 emissions by 2030; net zero operations by 2050 or sooner",
+    "target_year": 2030,
+    "base_year": 2019,
+    "source_page": 18
+  },
+  "esg_action_plan_summary": {
+    "text": "BP's sustainability frame comprises 20 aims organized around three focus areas: getting to net zero, improving people's lives, and caring for our planet. They are working to achieve net zero across operations, production, and sales by 2050 or sooner, with interim targets including a 50% reduction in Scope 1 and 2 emissions by 2030 and a 20-30% reduction in upstream oil and gas production emissions by 2030 (both from 2019 baseline). BP is increasing investment in transition growth engines such as bioenergy, EV charging, renewables, and hydrogen\u2014targeting around 50% of capital expenditure by 2030. On people, they aim to develop 50GW of renewable energy, support a just transition, ensure fair wages, and improve diversity and equity. For the planet, they are enhancing biodiversity, working toward water positivity, championing nature-based solutions, and increasing circularity.",
+    "source_pages": [
+      1,
+      3,
+      4,
+      17,
+      18,
+      21,
+      22,
+      23,
+      28,
+      37,
+      38,
+      39,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  "data_notes": "The report provides absolute emissions reductions for Scope 1 and 2 (41% reduction from 2019 baseline, page 21) but does not report absolute values in MtCO2e for total Scope 1 and Scope 2 emissions in a single aggregated figure. Individual KPIs for Scope 1 and Scope 2 emissions exist in the assurance scope (page 61) but absolute values are not stated in the main report text. Scope 2 emissions are reported on both operational and equity boundaries; the report does not explicitly distinguish market-based versus location-based in the text provided. Revenue is stated as 'total economic value generated' on page 5. Employees (67,600) are stated on page 5."
+}

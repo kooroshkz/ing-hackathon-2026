@@ -1,0 +1,48 @@
+{
+  "company_name": "Intel",
+  "sector": "Semiconductors",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": 63.1,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 12
+  },
+  "employees": {
+    "value": 131900,
+    "source_page": 101
+  },
+  "scope_1_emissions": {
+    "value": 1.19,
+    "unit": "MtCO2e",
+    "source_page": 71
+  },
+  "scope_2_emissions_market_based": {
+    "value": 0.35,
+    "unit": "MtCO2e",
+    "source_page": 71
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Apex Companies LLC provided limited assurance for selected environmental, safety, supplier, and diversity data including: Global GHG emissions (Scope 1, Scope 2 location-based and market-based, and Scope 3 Category 3), adjustments to historical GHG emissions, renewable energy percentage, energy use, water withdrawal and conservation, energy conservation, RBA supplier audits, recordable injury and illness rate, CTD cases, diversity metrics, volunteer hours, charitable contributions methodology, and supplier diversity spend. Assurance was performed in accordance with Apex's standard procedures, ISAE 3000 Revised, and ISO 14064-3 for GHG emissions.",
+    "source_page": 96
+  },
+  "ghg_reduction_target": {
+    "target_value": "Achieve net-zero Scope 1 and 2 GHG emissions by 2040; 10% reduction in absolute Scope 1 and 2 GHG emissions; 30% reduction in Scope 3 supply chain emissions from what they would be in the absence of action",
+    "target_year": 2040,
+    "base_year": 2019,
+    "source_page": 97
+  },
+  "esg_action_plan_summary": {
+    "text": "Intel's RISE strategy focuses on achieving net-zero Scope 1 and 2 greenhouse gas emissions by 2040, with a 10% reduction target by 2030 from 2019 baseline. They are pursuing 100% renewable electricity globally (93% achieved in 2022), net positive water, and zero waste to landfill by 2030. Intel is also working to reduce supply chain Scope 3 emissions by 30% from what they would be without intervention, and increase product energy efficiency 10X for client and server microprocessors. The company has committed to double women and underrepresented minorities in senior leadership and expand supplier diversity spending, which reached $2.2 billion in 2022.",
+    "source_pages": [
+      3,
+      5,
+      69,
+      71,
+      97,
+      98
+    ]
+  },
+  "data_notes": "Revenue and emissions figures are for fiscal year 2022 ending December 31, 2022. The report indicates absolute Scope 1 and 2 GHG emissions decreased 4% from 2019 baseline. Total Scope 1 and 2 emissions (market-based) equals 1.54 MtCO2e (1.19 Scope 1 + 0.35 Scope 2 market-based). Employee count includes total headcount as of year-end 2022."
+}

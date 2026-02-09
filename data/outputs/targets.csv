@@ -1,0 +1,25 @@
+company_name,reporting_year,ghg_target_value,ghg_target_year,ghg_base_year,ghg_target_source_page
+Amazon,2021,net-zero carbon,2040,,3
+Amazon,2022,Net zero carbon by 2040,2040,,14
+Amazon,2023,Net-zero carbon emissions,2040,,3
+BP,2021,"Net zero across operations (Scope 1 and 2), production (Scope 3 upstream), and sales (lifecycle emissions of energy products sold) by 2050 or sooner. 50% reduction in operational emissions by 2030; 35-40% reduction in upstream production emissions by 2030; 15-20% reduction in carbon intensity of energy products sold by 2030.",2050,2019.0,19
+BP,2022,50% reduction in operational Scope 1 and 2 emissions by 2030; net zero operations by 2050 or sooner,2030,2019.0,18
+BP,2023,41% reduction in absolute emissions (aim 1); 20% by 2025; net zero by 2050 or sooner,2050,2019.0,16
+Coca Cola,2021,Reduce absolute greenhouse gas emissions by 25%,2030,2015.0,7
+The Coca-Cola Company,2022,25% absolute reduction,2030,2015.0,4
+Coca Cola,2023,25% absolute reduction,2030,2015.0,6
+ENGIE,2021,52% reduction in scope 1-specific CO2 emissions for energy production compared to 2012; Net Zero Carbon by 2045 for all scopes,2045,2012.0,10
+ENGIE,2022,43 Mt CO2eq for energy production (scopes 1 and 3); Net Zero Carbon across all scopes,2030,2017.0,21
+ENGIE,2023,43 Mt CO2 eq. for energy production (scopes 1 and 3); 52 Mt CO2 eq. for gas end sales (scope 3); Net Zero Carbon by 2045,2030,2017.0,16
+Intel,2021,Net-zero greenhouse gas emissions across operations by 2040; 10% reduction in absolute Scope 1 and 2 GHG emissions,2040,2019.0,3
+Intel,2022,Achieve net-zero Scope 1 and 2 GHG emissions by 2040; 10% reduction in absolute Scope 1 and 2 GHG emissions; 30% reduction in Scope 3 supply chain emissions from what they would be in the absence of action,2040,2019.0,97
+Intel,2023,Net-zero Scope 1 and 2 GHG emissions,2040,2019.0,5
+Nestle,2021,"50% reduction by 2030, net zero by 2050",2050,2018.0,2
+Nestle,2022,"50% reduction by 2030, net zero by 2050",2030,2018.0,3
+Nestle,2023,"20% by 2025, 50% by 2030, net zero by 2050",2050,2018.0,3
+SSE,2021,60% reduction in carbon intensity of electricity generation; 40% reduction in absolute scope 1 and 2 emissions,2030,2018.0,19
+SSE,2022,"Reduce Scope 1 carbon intensity by 80% by 2030, compared to 2017/18 levels, to 61gCO2e/kWh. Net zero for scope 1 and 2 emissions by 2040. Net zero for all scope 3 emissions by 2050.",2030,2017.0,23
+SSE,2023,80% reduction in scope 1 carbon intensity; 72.5% reduction in absolute scope 1 and 2 emissions; net zero for scope 1 and 2 by 2040; net zero for all scope 3 by 2050,2030,2017.0,21
+Shell,2021,50% reduction in Scope 1 and 2 absolute emissions from 2016 levels on a net basis,2030,2016.0,21
+Shell,2022,50% reduction in absolute Scope 1 and 2 emissions (net basis),2030,2016.0,22
+Shell,2023,50% reduction in Scope 1 and 2 absolute emissions,2030,2016.0,22

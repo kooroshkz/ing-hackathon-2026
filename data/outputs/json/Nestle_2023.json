@@ -1,0 +1,52 @@
+{
+  "company_name": "Nestle",
+  "sector": "Food and Beverage",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": 93.0,
+    "unit": "billion",
+    "currency": "CHF",
+    "source_page": 3
+  },
+  "employees": {
+    "value": 270000,
+    "source_page": 3
+  },
+  "scope_1_emissions": {
+    "value": 3.16,
+    "unit": "MtCO2e",
+    "source_page": 8
+  },
+  "scope_2_emissions_market_based": {
+    "value": 0.31,
+    "unit": "MtCO2e",
+    "source_page": 8
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "EY provided limited assurance on selected KPIs including net GHG emissions reduction, Scope 1, 2, and 3 emissions, energy consumption, water use reduction, deforestation metrics, plastic packaging, micronutrient fortification, young people opportunities, women in management, key ingredients responsibly sourced, waste generation, injury rates, fatalities, irreversible injuries, and Speak Up messages. Bureau Veritas provided independent assurance using AA1000AS v3 Type 2 at moderate level of assurance for sustainability-related performance disclosures and material issues.",
+    "source_page": 71
+  },
+  "ghg_reduction_target": {
+    "target_value": "20% by 2025, 50% by 2030, net zero by 2050",
+    "target_year": 2050,
+    "base_year": 2018,
+    "source_page": 3
+  },
+  "esg_action_plan_summary": {
+    "text": "Nestl\u00e9's ESG strategy focuses on achieving net zero emissions by 2050 through its Net Zero Roadmap, with intermediate targets of 20% reduction by 2025 and 50% by 2030 from 2018 baseline. The company aims to source 20% of key ingredients from farmers adopting regenerative agricultural practices by 2025 and 50% by 2030. Nestl\u00e9 is committed to 100% deforestation-free primary supply chains, 95% recyclable plastic packaging by 2025, reducing virgin plastics by one-third, and supporting 10 million young people with economic opportunities by 2030. Water stewardship includes reducing factory water use by 6 million m3 between 2021-2023, while advancing human rights through Salient Issue Action Plans.",
+    "source_pages": [
+      3,
+      7,
+      15,
+      22,
+      26,
+      31,
+      35,
+      41,
+      46,
+      57
+    ]
+  },
+  "data_notes": "Net GHG emissions reduction of 13.58% vs 2018 baseline includes removals from within value chain (671,367 tCO2e) and sourcing landscapes (86,950 tCO2e). SBTi approved FLAG and Energy/Industry targets in 2023. 2023 was the first year reporting net reduction percentage; previous years used absolute reductions vs Business As Usual, making year-on-year comparisons not directly comparable for some metrics."
+}

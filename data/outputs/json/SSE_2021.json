@@ -1,0 +1,55 @@
+{
+  "company_name": "SSE",
+  "sector": "Electric Utilities & Power Generators",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 10000,
+    "source_page": 2
+  },
+  "scope_1_emissions": {
+    "value": 7.06,
+    "unit": "MtCO2e",
+    "source_page": 23
+  },
+  "scope_2_emissions_market_based": {
+    "value": 0.58,
+    "unit": "MtCO2e",
+    "source_page": 23
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "PwC provided limited assurance on carbon intensity of electricity generated (255 gCO2e/kWh) in 2020/21, as stated on page 22. Prior year (2019/20) carbon intensity (288 gCO2e/kWh) was also assured by PwC.",
+    "source_page": 22
+  },
+  "ghg_reduction_target": {
+    "target_value": "60% reduction in carbon intensity of electricity generation; 40% reduction in absolute scope 1 and 2 emissions",
+    "target_year": 2030,
+    "base_year": 2018,
+    "source_page": 19
+  },
+  "esg_action_plan_summary": {
+    "text": "SSE's strategy is focused on net zero, with four business goals aligned to UN SDGs for 2030: treble renewable output, cut carbon intensity by 60%, help accommodate 10 million EVs, and champion fair tax and real Living Wage (pages 17-19). SSE has committed to net zero by 2050 at the latest and set science-based targets approved by SBTi (pages 21-22). Major investments include \u00a37.5bn to March 2025, with nearly 90% in transmission, distribution, and renewables (pages 54-55). SSE published its Just Transition Strategy in November 2020 with 20 principles to ensure fairness (pages 66-69). The company is advancing carbon capture, hydrogen, and pumped storage projects to support decarbonization (pages 64-65).",
+    "source_pages": [
+      17,
+      18,
+      19,
+      21,
+      22,
+      54,
+      55,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ]
+  },
+  "data_notes": "Revenue not disclosed in Sustainability Report; refer to Annual Report 2021. Employee count stated as 'more than 10,000' on page 2. Scope 1 and 2 emissions calculated from page 23 breakdown: Scope 1 Generation = 7.06 MtCO2e; Scope 2 (purchased fuels, network distribution, and other) = 0.58 MtCO2e (sum of 0.47 + 0.09 + 0.02). Scope 2 market-based figure used as requested. Carbon intensity target baseline is 2017/18 per page 22, though report states 2018 levels on page 19. Total scope 1 and 2 = 7.64 MtCO2e per page 21."
+}

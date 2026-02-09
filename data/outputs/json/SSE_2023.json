@@ -1,0 +1,53 @@
+{
+  "company_name": "SSE",
+  "sector": "Electric Utilities / Energy",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 12000,
+    "source_page": 2
+  },
+  "scope_1_emissions": {
+    "value": 6.08,
+    "unit": "MtCO2e",
+    "source_page": 17
+  },
+  "scope_2_emissions_market_based": {
+    "value": 0.44,
+    "unit": "MtCO2e",
+    "source_page": 17
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "PricewaterhouseCoopers LLP (PwC) provided external independent limited assurance for SSE's selected sustainability data including scope 1, 2, and 3 GHG emissions. The results of the assurance are available in PwC's assurance report and SSE's GHG and Water Reporting Criteria 2023 on sse.com/sustainability.",
+    "source_page": 17
+  },
+  "ghg_reduction_target": {
+    "target_value": "80% reduction in scope 1 carbon intensity; 72.5% reduction in absolute scope 1 and 2 emissions; net zero for scope 1 and 2 by 2040; net zero for all scope 3 by 2050",
+    "target_year": 2030,
+    "base_year": 2017,
+    "source_page": 21
+  },
+  "esg_action_plan_summary": {
+    "text": "SSE's Net Zero Acceleration Programme Plus (NZAP Plus) involves \u00a318bn investment over five years to 2027, with around 90% focused on renewables and networks aligned to a 1.5\u00b0C pathway. The plan includes developing low-carbon thermal generation with carbon capture and hydrogen technologies, expanding renewable capacity to over 16GW by 2032, and enhancing transmission and distribution networks. SSE has set science-based targets for emissions reductions, engages suppliers to adopt science-based targets, and has published a Net Zero Transition Plan with 17 actions. The company is committed to a just transition, ensuring fair work, community investment, and sharing economic value.",
+    "source_pages": [
+      4,
+      5,
+      17,
+      20,
+      21,
+      22,
+      23,
+      25,
+      49,
+      61,
+      62
+    ]
+  },
+  "data_notes": "Revenue figure not explicitly stated in the report. Employee count is approximate ('around 12,000 people'). Scope 1 and 2 emissions figures are assured by PwC. GHG reduction targets include multiple interim and long-term goals aligned to science-based targets and a 1.5\u00b0C pathway."
+}
