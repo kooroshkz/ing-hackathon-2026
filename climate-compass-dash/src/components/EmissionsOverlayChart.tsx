@@ -1,12 +1,16 @@
 import { useState, useMemo } from "react";
-import { companies, formatEmissions } from "@/data/mockData";
+import { formatEmissions, type Company } from "@/data/mockData";
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from "recharts";
 import { Check, ChevronDown, Search, Settings2 } from "lucide-react";
 
 type ScopeMode = "scope1" | "scope2";
 
-export default function EmissionsOverlayChart() {
-  const [selectedIds, setSelectedIds] = useState<string[]>(["shell", "bp", "totalenergies"]);
+interface Props { companies: Company[] }
+
+export default function EmissionsOverlayChart({ companies }: Props) {
+  const [selectedIds, setSelectedIds] = useState<string[]>(() =>
+    companies.slice(0, 3).map(c => c.id)
+  );
   const [showTargets, setShowTargets] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [search, setSearch] = useState("");
