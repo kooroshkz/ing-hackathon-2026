@@ -1,0 +1,13 @@
+{
+  "name": "climate-compass",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd climate-compass-dash && npm run dev",
+    "build:db": "python3 build_frontend_db.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
