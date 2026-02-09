@@ -68,52 +68,71 @@ const calculateStrategicDirection = (years) => {
     
     const sortedYears = [...years].sort((a, b) => a.year - b.year);
     const latestYear = sortedYears[sortedYears.length - 1];
-    const target = latestYear.target;
+    const targets = latestYear.targets || [];
     
     let score = 0;
     let factors = [];
     
+    // Get the most ambitious target
+    const scope1Target = targets.find(t => t.type === 'scope1');
+    const scope2Target = targets.find(t => t.type === 'scope2');
+    const maxReduction = Math.max(
+        scope1Target?.reductionPercent || 0,
+        scope2Target?.reductionPercent || 0
+    );
+    
     // Target ambition (up to 50 points)
-    if (target.reductionPercent >= 30) {
+    if (maxReduction >= 30) {
         score += 50;
         factors.push("ambitious reduction target (30%+)");
-    } else if (target.reductionPercent >= 20) {
+    } else if (maxReduction >= 20) {
         score += 35;
         factors.push("moderate reduction target (20-29%)");
-    } else if (target.reductionPercent >= 10) {
+    } else if (maxReduction >= 10) {
         score += 20;
         factors.push("weak reduction target (10-19%)");
-    } else if (target.reductionPercent > 0) {
+    } else if (maxReduction > 0) {
         score += 10;
         factors.push("minimal reduction target (<10%)");
     } else {
         factors.push("no formal reduction target");
     }
     
-    // Action plan quality (up to 30 points)
+    // Bonus for having both scope targets
+    if (scope1Target && scope2Target) {
+        score += 10;
+        factors.push("targets both scope 1 and scope 2");
+    }
+    
+    // Action plan quality (up to 20 points)
     const actionPlanLength = latestYear.actionPlan?.length || 0;
     if (actionPlanLength > 150) {
-        score += 30;
+        score += 20;
         factors.push("detailed action plan");
     } else if (actionPlanLength > 80) {
-        score += 20;
+        score += 15;
         factors.push("moderate action plan");
     } else if (actionPlanLength > 0) {
         score += 10;
         factors.push("basic action plan");
     }
     
-    // Target year proximity (up to 20 points)
-    const yearsToTarget = target.targetYear - new Date().getFullYear();
-    if (yearsToTarget <= 5 && yearsToTarget > 0) {
-        score += 20;
-        factors.push("near-term target deadline");
-    } else if (yearsToTarget <= 10) {
-        score += 15;
-        factors.push("medium-term target deadline");
-    } else {
-        score += 5;
-        factors.push("long-term target deadline");
+    // Target year proximity (up to 20 points) - use earliest target year
+    const targetYears = targets.map(t => t.targetYear).filter(y => y);
+    const earliestTargetYear = targetYears.length > 0 ? Math.min(...targetYears) : null;
+    
+    if (earliestTargetYear) {
+        const yearsToTarget = earliestTargetYear - new Date().getFullYear();
+        if (yearsToTarget <= 5 && yearsToTarget > 0) {
+            score += 20;
+            factors.push("near-term target deadline");
+        } else if (yearsToTarget <= 10) {
+            score += 15;
+            factors.push("medium-term target deadline");
+        } else {
+            score += 5;
+            factors.push("long-term target deadline");
+        }
     }
     
     return {

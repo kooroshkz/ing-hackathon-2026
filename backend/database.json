@@ -7,12 +7,22 @@
         "scope1": { "value": 680000, "unit": "tCO2e" },
         "scope2": { "value": 85000, "unit": "tCO2e" },
         "assurance": true,
-        "target": {
-          "reductionPercent": 20,
-          "targetYear": 2030,
-          "baseYear": 2019,
-          "baseEmissions": 850000
-        },
+        "targets": [
+          {
+            "type": "scope1",
+            "reductionPercent": 20,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 750000
+          },
+          {
+            "type": "scope2",
+            "reductionPercent": 25,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 100000
+          }
+        ],
         "revenue": 261500000000,
         "employees": 82000,
         "actionPlan": "Focus on reducing flaring and methane emissions across upstream operations. Investing in carbon capture technology pilots."
@@ -22,12 +32,22 @@
         "scope1": { "value": 650000, "unit": "tCO2e" },
         "scope2": { "value": 82000, "unit": "tCO2e" },
         "assurance": true,
-        "target": {
-          "reductionPercent": 20,
-          "targetYear": 2030,
-          "baseYear": 2019,
-          "baseEmissions": 850000
-        },
+        "targets": [
+          {
+            "type": "scope1",
+            "reductionPercent": 20,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 750000
+          },
+          {
+            "type": "scope2",
+            "reductionPercent": 25,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 100000
+          }
+        ],
         "revenue": 381000000000,
         "employees": 82000,
         "actionPlan": "Expanding renewable energy portfolio. Deploying electric vehicle charging infrastructure. Continuing methane reduction program."
@@ -37,12 +57,22 @@
         "scope1": { "value": 600000, "unit": "tCO2e" },
         "scope2": { "value": 75000, "unit": "tCO2e" },
         "assurance": true,
-        "target": {
-          "reductionPercent": 30,
-          "targetYear": 2030,
-          "baseYear": 2019,
-          "baseEmissions": 850000
-        },
+        "targets": [
+          {
+            "type": "scope1",
+            "reductionPercent": 30,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 750000
+          },
+          {
+            "type": "scope2",
+            "reductionPercent": 35,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 100000
+          }
+        ],
         "revenue": 316000000000,
         "employees": 80000,
         "actionPlan": "Accelerating transition to low-carbon energy. Targeting 50% reduction in Scope 1 and 2 emissions by 2030. Investing $10B in clean energy solutions."
@@ -57,12 +87,7 @@
         "scope1": { "value": 420000, "unit": "tCO2e" },
         "scope2": { "value": 50000, "unit": "tCO2e" },
         "assurance": false,
-        "target": {
-          "reductionPercent": 0,
-          "targetYear": 2030,
-          "baseYear": 2019,
-          "baseEmissions": 500000
-        },
+        "targets": [],
         "revenue": 157700000000,
         "employees": 66800,
         "actionPlan": "Evaluating emission reduction strategies. Beginning assessment of renewable energy investments."
@@ -72,12 +97,15 @@
         "scope1": { "value": 430000, "unit": "tCO2e" },
         "scope2": { "value": 55000, "unit": "tCO2e" },
         "assurance": false,
-        "target": {
-          "reductionPercent": 5,
-          "targetYear": 2030,
-          "baseYear": 2019,
-          "baseEmissions": 500000
-        },
+        "targets": [
+          {
+            "type": "scope1",
+            "reductionPercent": 5,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 450000
+          }
+        ],
         "revenue": 241400000000,
         "employees": 67600,
         "actionPlan": "Launched offshore wind projects. Initiated hydrogen production feasibility studies. Reviewing operational efficiency."
@@ -87,12 +115,22 @@
         "scope1": { "value": 450000, "unit": "tCO2e" },
         "scope2": { "value": 60000, "unit": "tCO2e" },
         "assurance": false,
-        "target": {
-          "reductionPercent": 10,
-          "targetYear": 2030,
-          "baseYear": 2019,
-          "baseEmissions": 500000
-        },
+        "targets": [
+          {
+            "type": "scope1",
+            "reductionPercent": 10,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": 450000
+          },
+          {
+            "type": "scope2",
+            "reductionPercent": 15,
+            "targetYear": 2035,
+            "baseYear": 2020,
+            "baseEmissions": 55000
+          }
+        ],
         "revenue": 211000000000,
         "employees": 67600,
         "actionPlan": "Scaling up low-carbon investments. Planning third-party assurance for 2024. Targeting net zero by 2050 with interim milestones."

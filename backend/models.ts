@@ -1,4 +1,7 @@
+export type TargetType = 'scope1' | 'scope2';
+
 export interface CompanyTarget {
+  type: TargetType;
   reductionPercent: number;
   targetYear: number;
   baseYear: number;
@@ -10,7 +13,7 @@ export interface CompanyYear {
   scope1: { value: number; unit: string };
   scope2: { value: number; unit: string };
   assurance: boolean;
-  target: CompanyTarget;
+  targets: CompanyTarget[];
   revenue: number;
   employees: number;
   actionPlan: string;
