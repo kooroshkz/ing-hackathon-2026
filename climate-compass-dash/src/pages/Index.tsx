@@ -1,10 +1,19 @@
+import { useQuery } from "@tanstack/react-query";
 import Layout from "@/components/Layout";
 import EmissionsOverlayChart from "@/components/EmissionsOverlayChart";
 import ConclusionPanel from "@/components/ConclusionPanel";
-import { companies } from "@/data/mockData";
+import { fetchAllCompanies } from "@/services/api";
 import { Building2, Leaf, ShieldCheck, Target } from "lucide-react";
 
 const Dashboard = () => {
+  const { data: companies, isLoading, error } = useQuery({
+    queryKey: ["companies-all"],
+    queryFn: fetchAllCompanies,
+  });
+
+  if (isLoading) return <Layout><div className="flex items-center justify-center py-20"><p className="text-muted-foreground">Loading dashboard...</p></div></Layout>;
+  if (error || !companies) return <Layout><div className="flex items-center justify-center py-20"><p className="text-destructive">Failed to load data.</p></div></Layout>;
+
   const assuredCount = companies.filter((c) => c.years[c.years.length - 1].assurance).length;
   const avgScore = Math.round(companies.reduce((sum, c) => sum + c.scores.overall, 0) / companies.length);
   const totalReduction = companies.reduce((sum, c) => {
@@ -45,8 +54,8 @@ const Dashboard = () => {
           ))}
         </div>
 
-        <EmissionsOverlayChart />
-        <ConclusionPanel />
+        <EmissionsOverlayChart companies={companies} />
+        <ConclusionPanel companies={companies} />
       </div>
     </Layout>
   );

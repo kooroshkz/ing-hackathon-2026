@@ -1,16 +1,25 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
 import Layout from "@/components/Layout";
 import ScoreBadge, { ReliabilityDot } from "@/components/ScoreBadge";
-import { companies } from "@/data/mockData";
+import { fetchAllCompanies } from "@/services/api";
 import { Search, ArrowUpDown, ChevronRight } from "lucide-react";
 
 type SortKey = "name" | "overall" | "emission" | "strategicDirection" | "credibility";
 
 export default function CompanyRankings() {
+  const { data: companies, isLoading, error } = useQuery({
+    queryKey: ["companies-all"],
+    queryFn: fetchAllCompanies,
+  });
+
   const [search, setSearch] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("overall");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
+
+  if (isLoading) return <Layout><div className="flex items-center justify-center py-20"><p className="text-muted-foreground">Loading rankings...</p></div></Layout>;
+  if (error || !companies) return <Layout><div className="flex items-center justify-center py-20"><p className="text-destructive">Failed to load data.</p></div></Layout>;
 
   const toggleSort = (key: SortKey) => {
     if (sortKey === key) {

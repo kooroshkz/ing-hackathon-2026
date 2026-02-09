@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { useParams, Link } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
 import Layout from "@/components/Layout";
-import { companies, formatEmissions, getScoreColorHex } from "@/data/mockData";
+import { formatEmissions, getScoreColorHex } from "@/data/mockData";
+import { fetchCompany, fetchAllCompanies } from "@/services/api";
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend, LineChart, Line, CartesianGrid,
 } from "recharts";
@@ -26,11 +28,27 @@ function TrendLabel({ trend }: { trend: "improving" | "stagnant" | "deterioratin
 
 export default function CompanyDetail() {
   const { id } = useParams<{ id: string }>();
-  const company = companies.find((c) => c.id === id);
+  const { data: company, isLoading, error } = useQuery({
+    queryKey: ["company", id],
+    queryFn: () => fetchCompany(id!),
+    enabled: !!id,
+  });
+  const { data: allCompanies } = useQuery({
+    queryKey: ["companies-all"],
+    queryFn: fetchAllCompanies,
+  });
   const [showStrategy, setShowStrategy] = useState(false);
   const [showCredibility, setShowCredibility] = useState(false);
 
-  if (!company) {
+  if (isLoading) {
+    return (
+      <Layout>
+        <div className="flex items-center justify-center py-20"><p className="text-muted-foreground">Loading company...</p></div>
+      </Layout>
+    );
+  }
+
+  if (error || !company) {
     return (
       <Layout>
         <div className="flex flex-col items-center justify-center py-20">
@@ -42,8 +60,14 @@ export default function CompanyDetail() {
   }
 
   const target = company.years[0].target;
-  const targetEmission = target.baseEmissions * (1 - target.reductionPercent / 100);
-  const peerRank = [...companies].sort((a, b) => b.scores.overall - a.scores.overall).findIndex((c) => c.id === company.id) + 1;
+  const effectiveBaseEmissions = target.baseEmissions > 0
+    ? target.baseEmissions
+    : company.years[0].scope1.value + company.years[0].scope2.value;
+  const effectiveBaseYear = target.baseYear > 0 ? target.baseYear : company.years[0].year;
+  const targetEmission = effectiveBaseEmissions * (1 - target.reductionPercent / 100);
+  const peerRank = allCompanies
+    ? [...allCompanies].sort((a, b) => b.scores.overall - a.scores.overall).findIndex((c) => c.id === company.id) + 1
+    : 0;
 
   const scope1Values = company.years.map((y) => y.scope1.value);
   const scope2Values = company.years.map((y) => y.scope2.value);
@@ -51,8 +75,8 @@ export default function CompanyDetail() {
   const scope2Trend = getTrend(scope2Values);
 
   const latestYear = company.years[company.years.length - 1];
-  const intensity_revenue = latestYear.scope1.value / latestYear.revenue / 1000;
-  const intensity_employee = Math.round(latestYear.scope1.value / latestYear.employees);
+  const intensity_revenue = latestYear.revenue > 0 ? latestYear.scope1.value / latestYear.revenue / 1000 : 0;
+  const intensity_employee = latestYear.employees > 0 ? Math.round(latestYear.scope1.value / latestYear.employees) : 0;
 
   const emissionsData = company.years.map((y) => ({
     year: y.year,
@@ -60,18 +84,22 @@ export default function CompanyDetail() {
     "Scope 2": y.scope2.value,
   }));
 
-  const trajectoryData = [
-    { year: target.baseYear, target: target.baseEmissions },
+  const hasTrajectory = target.targetYear > 0 && target.reductionPercent > 0;
+  const trajectoryData = hasTrajectory ? [
+    ...(effectiveBaseYear < company.years[0].year ? [{ year: effectiveBaseYear, target: effectiveBaseEmissions }] : []),
     ...company.years.map((y) => {
-      const progress = (y.year - target.baseYear) / (target.targetYear - target.baseYear);
+      const progress = (y.year - effectiveBaseYear) / (target.targetYear - effectiveBaseYear);
       return {
         year: y.year,
         actual: y.scope1.value + y.scope2.value,
-        target: target.baseEmissions - (target.baseEmissions - targetEmission) * progress,
+        target: effectiveBaseEmissions - (effectiveBaseEmissions - targetEmission) * progress,
       };
     }),
     { year: target.targetYear, target: targetEmission },
-  ];
+  ] : company.years.map((y) => ({
+    year: y.year,
+    actual: y.scope1.value + y.scope2.value,
+  }));
 
   const scoreItems = [
     { label: "Emissions", value: company.scores.emission },
@@ -104,7 +132,7 @@ export default function CompanyDetail() {
                   <h1 className="text-xl font-bold text-foreground">{company.name}</h1>
                 </div>
                 <p className="text-sm text-muted-foreground">
-                  {company.sector} · ${(latestYear.revenue / 1000).toFixed(1)}B revenue · {(latestYear.employees / 1000).toFixed(0)}K employees
+                  {company.sector} · {latestYear.revenue ? `$${(latestYear.revenue / 1000).toFixed(1)}B revenue` : "N/A revenue"} · {latestYear.employees ? `${(latestYear.employees / 1000).toFixed(0)}K employees` : "N/A employees"}
                 </p>
               </div>
             </div>
@@ -319,7 +347,7 @@ export default function CompanyDetail() {
             <div className="mt-4 grid grid-cols-3 gap-3">
               <div className="rounded-lg bg-secondary p-2.5 text-center">
                 <div className="flex items-center justify-center gap-1 text-xs text-muted-foreground"><Calendar className="h-3 w-3" /> Base Year</div>
-                <p className="mt-0.5 text-sm font-bold text-foreground">{target.baseYear}</p>
+                <p className="mt-0.5 text-sm font-bold text-foreground">{effectiveBaseYear || "N/A"}</p>
               </div>
               <div className="rounded-lg bg-secondary p-2.5 text-center">
                 <div className="flex items-center justify-center gap-1 text-xs text-muted-foreground"><Target className="h-3 w-3" /> Reduction</div>

@@ -1,10 +1,24 @@
 import { Link } from "react-router-dom";
-import { getTopCompanies } from "@/data/mockData";
+import { useQuery } from "@tanstack/react-query";
+import { fetchAllCompanies } from "@/services/api";
 import ScoreBadge from "@/components/ScoreBadge";
 import { ArrowRight, TrendingUp, TrendingDown, Minus } from "lucide-react";
 
 export default function TopCompanies() {
-  const top5 = getTopCompanies(5);
+  const { data: companies, isLoading } = useQuery({
+    queryKey: ["companies-all"],
+    queryFn: fetchAllCompanies,
+  });
+
+  if (isLoading || !companies) {
+    return (
+      <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
+        <p className="text-muted-foreground">Loading...</p>
+      </div>
+    );
+  }
+
+  const top5 = [...companies].sort((a, b) => b.scores.overall - a.scores.overall).slice(0, 5);
 
   return (
     <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
