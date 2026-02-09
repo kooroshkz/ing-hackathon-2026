@@ -1,0 +1,56 @@
+[
+  {
+    "id": "shell_plc",
+    "name": "Shell PLC",
+    "reports": [
+      {
+        "year": 2021,
+        "scope_1": 680000,
+        "scope_2": 85000,
+        "target_reduction_percent": 20,
+        "assurance": true
+      },
+      {
+        "year": 2022,
+        "scope_1": 650000,
+        "scope_2": 82000,
+        "target_reduction_percent": 20,
+        "assurance": true
+      },
+      {
+        "year": 2023,
+        "scope_1": 600000,
+        "scope_2": 75000,
+        "target_reduction_percent": 30,
+        "assurance": true
+      }
+    ]
+  },
+  {
+    "id": "bp_plc",
+    "name": "BP",
+    "reports": [
+      {
+        "year": 2021,
+        "scope_1": 420000,
+        "scope_2": 50000,
+        "target_reduction_percent": 0,
+        "assurance": false
+      },
+      {
+        "year": 2022,
+        "scope_1": 430000,
+        "scope_2": 55000,
+        "target_reduction_percent": 5,
+        "assurance": false
+      },
+      {
+        "year": 2023,
+        "scope_1": 450000,
+        "scope_2": 60000,
+        "target_reduction_percent": 10,
+        "assurance": false
+      }
+    ]
+  }
+]
