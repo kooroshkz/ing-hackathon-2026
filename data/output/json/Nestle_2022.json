@@ -1,0 +1,51 @@
+{
+  "company_name": "Nestle",
+  "sector": "Food and Beverage",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": 94.4,
+    "unit": "billion",
+    "currency": "CHF",
+    "source_page": 2
+  },
+  "employees": {
+    "value": 275000,
+    "source_page": 2
+  },
+  "scope_1_emissions": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "scope_2_emissions_market_based": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "EY provided limited assurance for select 2022 KPIs on page 3. The EY limited assurance report and conclusion can be found at www.nestle.com/assurance-statement. Scope appears to cover specific KPIs including GHG emissions reductions, deforestation-free supply chains, regenerative agriculture sourcing, water use reduction, sustainable ingredient sourcing, affordable nutrition servings, plastic packaging designed for recycling, virgin plastic reduction, and young people with economic opportunities.",
+    "source_page": 3
+  },
+  "ghg_reduction_target": {
+    "target_value": "50% reduction by 2030, net zero by 2050",
+    "target_year": 2030,
+    "base_year": 2018,
+    "source_page": 3
+  },
+  "esg_action_plan_summary": {
+    "text": "Nestl\u00e9's ESG action plan focuses on advancing regenerative food systems at scale through its Net Zero Roadmap. Key priorities include achieving deforestation-free supply chains (99.1% achieved for primary supply chains by 2022), sourcing 50% of key ingredients through regenerative agriculture by 2030 (6.8% in 2022), reducing GHG emissions by 50% by 2030 from 2018 levels, and achieving 100% renewable electricity by 2025 (78.4% in 2022). The company also commits to sustainable packaging, reducing virgin plastics by one third by 2025 (10.5% reduction achieved), and designing 95% of plastic packaging for recycling by 2025 (81.9% achieved). Additional focus areas include supporting 10 million young people with economic opportunities by 2030, improving nutritional value of products, and ensuring human rights across the value chain through salient issue action plans.",
+    "source_pages": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      15,
+      34,
+      43,
+      47
+    ]
+  },
+  "data_notes": "Revenue and employee data found on page 2. GHG emissions data is presented as reductions compared to business-as-usual scenario (6.4 million tonnes CO2e reduction) rather than absolute Scope 1 and 2 figures, with total Scope 1, 2, and 3 emissions at 112.9 million tonnes. Individual Scope 1 and Scope 2 market-based values not separately disclosed in available pages. External assurance by EY covers selected metrics as listed on page 3."
+}

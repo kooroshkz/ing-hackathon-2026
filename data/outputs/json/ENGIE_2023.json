@@ -1,0 +1,52 @@
+{
+  "company_name": "ENGIE",
+  "sector": "Energy",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": 93.9,
+    "unit": "billion",
+    "currency": "EUR",
+    "source_page": 4
+  },
+  "employees": {
+    "value": 96400,
+    "source_page": 4
+  },
+  "scope_1_emissions": {
+    "value": 29.832,
+    "unit": "MtCO2e",
+    "source_page": 85
+  },
+  "scope_2_emissions_market_based": {
+    "value": 0.752,
+    "unit": "MtCO2e",
+    "source_page": 85
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "The Statutory Auditors have validated the compliance of certain indicators. Specific indicators subject to third-party verification are mentioned throughout the report (e.g., page 2 indicates validation by Statutory Auditors for compliance of certain indicators; page 85 shows emissions data audited; page 90 mentions verification by outside auditors for part of biodiversity results).",
+    "source_page": 2
+  },
+  "ghg_reduction_target": {
+    "target_value": "43 Mt CO2 eq. for energy production (scopes 1 and 3); 52 Mt CO2 eq. for gas end sales (scope 3); Net Zero Carbon by 2045",
+    "target_year": 2030,
+    "base_year": 2017,
+    "source_page": 16
+  },
+  "esg_action_plan_summary": {
+    "text": "ENGIE's ESG action plan centers on achieving Net Zero Carbon emissions by 2045 with interim 2030 targets certified by SBTi for a well-below 2\u00b0C trajectory. The plan includes phasing out coal by 2027, scaling renewable electricity capacity to 80 GW by 2030, developing 10 TWh/year of biomethane and 4 GW of renewable hydrogen production capacity, and deploying 10 GW of battery storage. Social commitments include gender parity (40-60% women in management), occupational safety targets, just transition initiatives for employees and communities, and sustainable supply chain management with 100% of top 250 suppliers SBT-certified or aligned by 2030.",
+    "source_pages": [
+      16,
+      17,
+      18,
+      19,
+      32,
+      33,
+      64,
+      65,
+      81,
+      83
+    ]
+  },
+  "data_notes": "Data for 2022 excludes EQUANS (disposed entity). Scope 2 emissions figure is the total from page 85 appendix table; the report does not separately label location-based vs. market-based, but given ENGIE's renewable procurement and assurance context, the 0.752 MtCO2e is treated as the reported Scope 2 figure. The company has set SBTi well-below 2\u00b0C targets validated in February 2023, including specific carbon intensity and absolute reduction goals for 2030. Emissions data on page 85 is reported in metric tons CO2 equivalent; converted to MtCO2e for consistency."
+}

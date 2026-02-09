@@ -1,0 +1,1122 @@
+{
+  "Amazon_2021": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net-zero carbon emissions across operations by 2040, 10 years ahead of the Paris Agreement"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Make 50% of Amazon shipments net-zero carbon by 2030"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": null,
+      "targetYear": 2025,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Power operations with 100% renewable energy by 2025, five years ahead of original 2030 target"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Reduce food waste by 50% across U.S. and Europe operations by 2030"
+    }
+  ],
+  "Amazon_2022": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero carbon by 2040"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": null,
+      "targetYear": 2025,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "100% renewable energy by 2025 (five years ahead of original 2030 target)"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Reduce food waste by 50% across U.S. and Europe operations by 2030"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Water positive by 2030"
+    }
+  ],
+  "Amazon_2023": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Reach net-zero carbon emissions by 2040 (The Climate Pledge), 10 years ahead of the Paris Agreement"
+    },
+    {
+      "type": "scope2",
+      "reductionPercent": null,
+      "targetYear": 2025,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Match 100% of electricity consumed by global operations with renewable energy by 2025 (originally 2030, achieved in 2023)"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2021,
+      "baseEmissions": null,
+      "description": "Reduce food waste by 50% across U.S. and Europe operations by 2030 compared to a 2021 baseline"
+    }
+  ],
+  "BP_2021": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 54400000,
+      "description": "Reduce operational Scope 1 and 2 emissions by 20% by 2025 against 2019 baseline (aim 1)"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 54400000,
+      "description": "Reduce operational Scope 1 and 2 emissions by 50% by 2030 against 2019 baseline (aim 1, updated from 30-35%)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": 54400000,
+      "description": "Net zero across operations (Scope 1 and 2) by 2050 or sooner (aim 1)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Reduce carbon in upstream oil and gas production by 20% by 2025 against 2019 baseline (aim 2)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 35,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Reduce carbon in upstream oil and gas production by 35-40% by 2030 against 2019 baseline (aim 2)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Net zero on absolute basis across carbon in upstream oil and gas production by 2050 or sooner (aim 2)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 5,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Reduce carbon intensity of energy products sold by 5% by 2025 against 2019 baseline (aim 3)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 15,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Reduce lifecycle carbon intensity of energy products sold by 15-20% by 2030 against 2019 baseline (aim 3)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Net zero carbon intensity of energy products sold by 2050 or sooner (aim 3, updated to include physically traded sales)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 50,
+      "targetYear": null,
+      "baseYear": 2023,
+      "baseEmissions": null,
+      "description": "Drive 50% reduction in methane intensity of operations (aim 4, after establishing measurement baseline by end 2023)"
+    }
+  ],
+  "BP_2022": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 54400000,
+      "description": "Aim 1: Net zero operations - 20% reduction in Scope 1 and 2 emissions by 2025"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 54400000,
+      "description": "Aim 1: Net zero operations - 50% reduction in Scope 1 and 2 emissions by 2030"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": 54400000,
+      "description": "Aim 1: Net zero across operations by 2050 or sooner"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 10,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Aim 2: Net zero production - 10-15% reduction in upstream oil and gas production emissions by 2025"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 20,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Aim 2: Net zero production - 20-30% reduction in upstream oil and gas production emissions by 2030"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Aim 2: Net zero across carbon in upstream oil and gas production by 2050 or sooner"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 5,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Aim 3: Net zero sales - 5% reduction in average carbon intensity of sold energy products by 2025"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 15,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Aim 3: Net zero sales - 15-20% reduction in average carbon intensity of sold energy products by 2030"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Aim 3: Net zero carbon intensity of sold energy products by 2050 or sooner"
+    }
+  ],
+  "BP_2023": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 54500000,
+      "description": "20% reduction in Scope 1 and 2 operational emissions by 2025 against 2019 baseline"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 54500000,
+      "description": "50% reduction in Scope 1 and 2 operational emissions by 2030 against 2019 baseline"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": 54500000,
+      "description": "Net zero across entire operations (Scope 1 and 2) by 2050 or sooner"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 10,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "10-15% reduction in Scope 3 emissions from upstream oil and gas production by 2025 (lower end)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 15,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "10-15% reduction in Scope 3 emissions from upstream oil and gas production by 2025 (upper end)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 20,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "20-30% reduction in Scope 3 emissions from upstream oil and gas production by 2030 (lower end)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 30,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "20-30% reduction in Scope 3 emissions from upstream oil and gas production by 2030 (upper end)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": 361000000,
+      "description": "Net zero across the carbon in upstream oil and gas production (Scope 3) by 2050 or sooner"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 5,
+      "targetYear": 2025,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "5% reduction in average lifecycle carbon intensity of sold energy products by 2025"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 15,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "15-20% reduction in average lifecycle carbon intensity of sold energy products by 2030 (lower end)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 20,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "15-20% reduction in average lifecycle carbon intensity of sold energy products by 2030 (upper end)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Net zero carbon intensity of sold energy products by 2050 or sooner"
+    }
+  ],
+  "Coca Cola_2021": [
+    {
+      "type": "absolute",
+      "reductionPercent": 25,
+      "targetYear": 2030,
+      "baseYear": 2015,
+      "baseEmissions": null,
+      "description": "Science-based target to reduce absolute scope 1, 2, and 3 GHG emissions by 25% by 2030 against a 2015 baseline"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Long-term ambition to be net zero carbon by 2050"
+    }
+  ],
+  "Coca Cola_2022": [
+    {
+      "type": "absolute",
+      "reductionPercent": 25,
+      "targetYear": 2030,
+      "baseYear": 2015,
+      "baseEmissions": null,
+      "description": "Reduce absolute greenhouse gas emissions by 25% by 2030 against a 2015 baseline"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Ambition to achieve net zero emissions by 2050"
+    }
+  ],
+  "Coca Cola_2023": [
+    {
+      "type": "absolute",
+      "reductionPercent": 25,
+      "targetYear": 2030,
+      "baseYear": 2015,
+      "baseEmissions": null,
+      "description": "Reduce absolute emissions by 25% by 2030 against a 2015 baseline"
+    }
+  ],
+  "ENGIE_2021": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 52,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": null,
+      "description": "52% reduction in the rate of emissions per kWh from the Group's energy production between 2017 and 2030"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 34,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": null,
+      "description": "34% reduction in emissions related to the Group's use of products sold between 2017 and 2030"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2045,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net Zero Carbon by 2045 for all emissions scopes (scopes 1, 2 and 3)"
+    },
+    {
+      "type": "scope1",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": 2020,
+      "baseEmissions": 68000000,
+      "description": "GHG emissions (scopes 1 and 3) related to energy production reduction from 68 mt CO2 eq in 2020 to 43 mt CO2 eq in 2030"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": 2020,
+      "baseEmissions": 62000000,
+      "description": "GHG emissions related to the use of products sold reduction from 62 mt CO2 eq in 2020 to 52 mt CO2 eq in 2030"
+    }
+  ],
+  "ENGIE_2022": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 52,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": null,
+      "description": "52% reduction in carbon intensity of energy production (scopes 1 and 3) from 348 gCO2eq/kWh in 2017 to 165 gCO2eq/kWh in 2030, certified by SBTi 2\u00b0C pathway"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": 106000000,
+      "description": "Reduce GHG emissions from electricity and heat generation to maximum 43 Mt CO2eq in 2030 (scopes 1 and 3), down from 106 Mt CO2eq in 2017"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": 79000000,
+      "description": "Carbon footprint related to gas sales reduced to 66 Mt CO2eq in 2030 (scope 3), down from 79 Mt CO2eq in 2017"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 100,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Decarbonization of work practices: GHG emissions after offsetting reduced to maximum 200 kt CO2 by 2030 (from 0.68 Mt CO2eq in 2019)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2045,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net Zero Carbon commitment by 2045 across all scopes (scopes 1, 2 and 3), following a 'well below 2\u00b0C' trajectory to be certified by SBTi"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": null,
+      "targetYear": 2025,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Coal phase-out by 2025 in Europe"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": null,
+      "targetYear": 2027,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Coal phase-out by 2027 worldwide (rest of the world)"
+    }
+  ],
+  "ENGIE_2023": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Carbon intensity of direct energy production (scope 1) and energy consumption (scope 2) must be lower than 110 g CO2 eq. per kWh"
+    },
+    {
+      "type": "scope1+3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": 343000000,
+      "description": "GHG emissions from energy production (scopes 1 and 3) to reach 43 Mt CO2 eq. by 2030"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": 79000000,
+      "description": "GHG emissions from final gas sales (scope 3) to reach 52 Mt CO2 eq. by 2030"
+    },
+    {
+      "type": "scope1+3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Carbon intensity of energy sales produced (scopes 1 and 3) and purchased (scope 3) must be lower than 153 g CO2 eq. per kWh"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Other GHG emissions, including scope 3 from procurement, capital goods and upstream of purchased fuels and electricity (scopes 3.1, 3.2, 3.3) should be less than 85 Mt CO2 eq."
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2045,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net Zero Carbon Emissions across all three scopes by 2045"
+    },
+    {
+      "type": "scope1+3",
+      "reductionPercent": 66,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": null,
+      "description": "Carbon intensity of energy production (scopes 1 and 3) reduction of 66% between 2017 and 2030"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Emissions avoided at customers' sites through Group's products and services: 45 Mt CO2 eq. per year by 2030"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 30,
+      "targetYear": 2030,
+      "baseYear": 2017,
+      "baseEmissions": null,
+      "description": "Direct methane emissions on gas networks: -30% vs 2017 or 1.45 Mt CO2 eq. by 2030"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 100,
+      "targetYear": 2025,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Coal phase-out by 2025 in continental Europe"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 100,
+      "targetYear": 2027,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Coal phase-out by 2027 worldwide"
+    }
+  ],
+  "Intel_2021": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net-zero greenhouse gas emissions across Intel's operations by 2040"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 10,
+      "targetYear": 2030,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Drive a 10% reduction in absolute Scope 1 and 2 GHG emissions as Intel grows, informed by climate science"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Increase product energy efficiency 10x for Intel client and server microprocessors to reduce Scope 3 emissions"
+    }
+  ],
+  "Intel_2022": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net-zero greenhouse gas emissions across global operations (Scope 1 and 2) by 2040"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 30,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Reduce supply chain GHG emissions 30% by 2030 from what they would be in the absence of investment and action"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 4,
+      "targetYear": 2022,
+      "baseYear": 2019,
+      "baseEmissions": null,
+      "description": "Absolute Scope 1 and 2 greenhouse gas emissions decreased 4% from 2019 baseline (achieved)"
+    }
+  ],
+  "Intel_2023": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net-zero greenhouse gas emissions (Scope 1 and 2) across global operations by 2040"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 30,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Reduce supply chain GHG emissions 30% by 2030 from what they would be in the absence of investment and action"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net-zero upstream Scope 3 GHG emissions by 2050"
+    }
+  ],
+  "Nestle_2021": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero greenhouse gas emissions no later than 2050"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2018,
+      "baseEmissions": 93000000,
+      "description": "Reduce absolute emissions by 20% from 2018 levels by 2025"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": 93000000,
+      "description": "Reduce absolute emissions by 50% from 2018 levels by 2030"
+    }
+  ],
+  "Nestle_2022": [
+    {
+      "type": "scope1+2+3",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2018,
+      "baseEmissions": 94300000,
+      "description": "20% reduction in GHG emissions by 2025 from 2018 levels"
+    },
+    {
+      "type": "scope1+2+3",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": 94300000,
+      "description": "50% reduction in GHG emissions by 2030 from 2018 levels"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero GHG emissions by 2050 at the latest"
+    }
+  ],
+  "Nestle_2023": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 20,
+      "targetYear": 2025,
+      "baseYear": 2018,
+      "baseEmissions": 91170000,
+      "description": "Reduce GHG emissions by 20% by 2025 from 2018 levels"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": 91170000,
+      "description": "Reduce GHG emissions by 50% by 2030 from 2018 levels"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2018,
+      "baseEmissions": 91170000,
+      "description": "Achieve net zero emissions by 2050 at the latest"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Reduce absolute Scope 3 FLAG GHG emissions by 50% by 2030"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 75,
+      "targetYear": 2050,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Reduce absolute Scope 3 FLAG GHG emissions by 75% by 2050"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Reduce absolute Scopes 1, 2 and 3 Energy/Industry GHG emissions by 50% by 2030"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 90,
+      "targetYear": 2050,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Reduce absolute Scopes 1, 2 and 3 Energy/Industry GHG emissions by 90% by 2050"
+    }
+  ],
+  "SSE_2021": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 40,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": 11070000,
+      "description": "Reduce scope 1 and 2 emissions by 40% by 2030, from a 2017/18 baseline (science-based target)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 60,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Cut carbon intensity of electricity generated by 60% by 2030, compared to 2018 levels, to around 120gCO2/kWh (science-based target)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 50,
+      "targetYear": 2034,
+      "baseYear": 2018,
+      "baseEmissions": 2540000,
+      "description": "Reduce absolute GHG emissions from use of products sold (gas sold to customers) by 50% by 2034, from a 2017/18 baseline (science-based target)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Achieve net zero carbon emissions across all operations (scope 1, 2 and 3) by 2050 at the latest"
+    }
+  ],
+  "SSE_2022": [
+    {
+      "type": "intensity",
+      "reductionPercent": 80,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Reduce Scope 1 carbon intensity by 80% by 2030, compared to 2017/18 levels, to 61gCO2e/kWh"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 72.5,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": 11070000,
+      "description": "Reduce absolute scope 1 and 2 GHG emissions by 72.5% by 2030 from a 2017/18 base year"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 50,
+      "targetYear": 2034,
+      "baseYear": 2018,
+      "baseEmissions": 2540000,
+      "description": "Reduce absolute GHG emissions from use of products sold by 50% by 2034 from a 2017/18 base year"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero across scope 1 and 2 emissions by 2040 at the latest (subject to security of supply requirements)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero for all remaining scope 3 emissions by 2050 at the latest"
+    }
+  ],
+  "SSE_2023": [
+    {
+      "type": "intensity",
+      "reductionPercent": 80,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": null,
+      "description": "Reduce scope 1 carbon intensity of electricity generated by 80% by 2030, compared to 2017/18 levels, to 61gCO2e/kWh"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 72.5,
+      "targetYear": 2030,
+      "baseYear": 2018,
+      "baseEmissions": 11070000,
+      "description": "Reduce absolute scope 1 and 2 GHG emissions by 72.5% by 2030 from a 2017/18 base year"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 50,
+      "targetYear": 2034,
+      "baseYear": 2018,
+      "baseEmissions": 2540000,
+      "description": "Reduce absolute GHG emissions from use of products sold by 50% by 2034 from a 2017/18 base year"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2040,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero for SSE's scope 1 and 2 emissions by 2040 (subject to security of supply requirements)"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net zero for all SSE's remaining scope 3 emissions by 2050 at the latest"
+    }
+  ],
+  "Shell_2021": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Become a net-zero emissions energy business by 2050, in step with society's progress in achieving the Paris climate goals"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2016,
+      "baseEmissions": 83000000,
+      "description": "Reduce absolute Scope 1 and Scope 2 emissions from operations by 50% by 2030, compared with 2016 levels on a net basis"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 3,
+      "targetYear": 2022,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity by 3-4% by 2022, compared with 2016"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 7,
+      "targetYear": 2023,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity by 6-8% by 2023, compared with 2016"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 10.5,
+      "targetYear": 2024,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity by 9-12% by 2024, compared with 2016"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 20,
+      "targetYear": 2030,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity by 20% by 2030, compared with 2016"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 45,
+      "targetYear": 2035,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity by 45% by 2035, compared with 2016"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity by 100% by 2050, compared with 2016, in step with society"
+    }
+  ],
+  "Shell_2022": [
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Become a net-zero emissions energy business by 2050"
+    },
+    {
+      "type": "scope1+2",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2016,
+      "baseEmissions": 83000000,
+      "description": "Reduce Scope 1 and 2 absolute emissions by 50% by 2030 compared with 2016 levels, on a net basis"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 6,
+      "targetYear": 2023,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 6-8% by 2023 (lower range)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 8,
+      "targetYear": 2023,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 6-8% by 2023 (upper range)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 9,
+      "targetYear": 2024,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 9-12% by 2024 (lower range)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 12,
+      "targetYear": 2024,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 9-12% by 2024 (upper range)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 9,
+      "targetYear": 2025,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 9-13% by 2025 (lower range)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 13,
+      "targetYear": 2025,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 9-13% by 2025 (upper range)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 20,
+      "targetYear": 2030,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 20% by 2030"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 45,
+      "targetYear": 2035,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 45% by 2035"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity of energy products sold by 100% by 2050"
+    }
+  ],
+  "Shell_2023": [
+    {
+      "type": "scope1+2",
+      "reductionPercent": 50,
+      "targetYear": 2030,
+      "baseYear": 2016,
+      "baseEmissions": 83000000,
+      "description": "Halve Scope 1 and 2 emissions by 2030 (2016 baseline) from assets and activities under operational control on a net basis"
+    },
+    {
+      "type": "net_zero",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Net-zero emissions by 2050 (Scope 1, 2 and 3)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 9,
+      "targetYear": 2024,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity (NCI) of energy products sold by 9-12% by 2024 (2016 baseline)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 9,
+      "targetYear": 2025,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity (NCI) of energy products sold by 9-13% by 2025 (2016 baseline)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 15,
+      "targetYear": 2030,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity (NCI) of energy products sold by 15-20% by 2030 (2016 baseline)"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": 100,
+      "targetYear": 2050,
+      "baseYear": 2016,
+      "baseEmissions": null,
+      "description": "Reduce net carbon intensity (NCI) of energy products sold by 100% by 2050 (2016 baseline)"
+    },
+    {
+      "type": "scope3",
+      "reductionPercent": 15,
+      "targetYear": 2030,
+      "baseYear": 2021,
+      "baseEmissions": 569000000,
+      "description": "Ambition to reduce customer emissions from the use of oil products by 15-20% by 2030 (Scope 3, Category 11) (2021 baseline)"
+    },
+    {
+      "type": "absolute",
+      "reductionPercent": 100,
+      "targetYear": 2025,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Eliminate routine flaring from Upstream operations by 2025"
+    },
+    {
+      "type": "intensity",
+      "reductionPercent": null,
+      "targetYear": 2030,
+      "baseYear": null,
+      "baseEmissions": null,
+      "description": "Maintain methane emissions intensity below 0.2% and achieve near-zero methane emissions by 2030"
+    }
+  ]
+}

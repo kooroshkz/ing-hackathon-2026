@@ -1,1388 +1,706 @@
 [
   {
+    "id": "amazon",
     "name": "Amazon",
+    "sector": "Technology",
+    "color": "#FF9900",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 12110000,
-          "unit": "tCO2e"
+          "value": 12110000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 4070000,
-          "unit": "tCO2e"
+          "value": 4070000.0,
+          "unit": "tCO₂e"
         },
         "assurance": false,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": 2019,
-            "baseEmissions": 51170000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 51170000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 51170000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 51170000
-          }
-        ],
-        "revenue": 469800000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2019,
+          "baseEmissions": 51170000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 469800.0,
         "employees": 1600000,
-        "actionPlan": "Amazon co-founded The Climate Pledge in 2019, committing to net-zero carbon by 2040\u201410 years ahead of the Paris Agreement. The company is on a path to 100% renewable energy by 2025, five years ahead of the original 2030 target, and aims to make 50% of shipments net-zero carbon by 2030. Amazon is investing in decarbonization through renewable energy projects (274 global projects announced by end of 2021), electric vehicles (ordered 100,000 custom EVs from Rivian), sustainable buildings, and The Climate Pledge Fund ($2 billion for sustainable technologies). The company is also focused on nature-based solutions through the $100 million Right Now Climate Fund and supporting employees through upskilling programs, diversity initiatives, and comprehensive benefits."
+        "actionPlan": "Amazon co-founded The Climate Pledge in 2019, committing to net-zero carbon by 2040—10 years ahead of the Paris Agreement. The company is on a path to 100% renewable energy by 2025, five years ahead of the original 2030 target, and aims to make 50% of shipments net-zero carbon by 2030. Amazon is investing in decarbonization through renewable energy projects (274 global projects announced by end of 2021), electric vehicles (ordered 100,000 custom EVs from Rivian), sustainable buildings, and The Climate Pledge Fund ($2 billion for sustainable technologies). The company is also focused on nature-based solutions through the $100 million Right Now Climate Fund and supporting employees through upskilling programs, diversity initiatives, and comprehensive benefits."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": null,
-          "unit": "tCO2e"
+          "value": 0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": null,
-          "unit": "tCO2e"
+          "value": 0,
+          "unit": "tCO₂e"
         },
-        "assurance": null,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": null,
-            "targetYear": 2025,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": null,
-        "employees": null,
+        "assurance": false,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 0,
+          "baseEmissions": 0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 0,
+        "employees": 0,
         "actionPlan": "Amazon is working toward net zero carbon by 2040 with a multifaceted decarbonization approach. The company is accelerating renewable energy adoption, aiming to power operations with 100% renewable energy by 2025, five years ahead of the original 2030 target, with 401 renewable energy projects announced. Amazon is decarbonizing delivery and logistics through electrification, including deploying electric vehicles (over 2,600 Rivian EVs and thousands of other EVs globally), and reducing packaging waste. The company has committed to becoming water positive by 2030 and is investing in circular economy initiatives including waste reduction, reuse, and recycling programs across operations."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 14270000,
-          "unit": "tCO2e"
+          "value": 14270000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 2790000,
-          "unit": "tCO2e"
+          "value": 2790000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": 2019,
-            "baseEmissions": 51170000
-          },
-          {
-            "type": "scope2",
-            "reductionPercent": 100,
-            "targetYear": 2025,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2021,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": null,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2021,
+          "baseEmissions": 0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 0,
         "employees": 1500000,
         "actionPlan": "Amazon committed to The Climate Pledge to reach net-zero carbon emissions by 2040, 10 years ahead of the Paris Agreement. The company achieved 100% renewable energy matching for global operations in 2023, seven years ahead of its 2030 goal. Amazon is decarbonizing its transportation network with over 19,000 electric delivery vans deployed and regionalizing its U.S. operations to reduce miles traveled. The company invests in breakthrough technologies through The Climate Pledge Fund and supports suppliers in decarbonization through the Amazon Sustainability Exchange. Amazon also focuses on waste reduction, packaging optimization, water stewardship, and community impact initiatives including affordable housing and education programs."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 0.0,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 50.0,
+        "explanation": "Specificity: The 2040 net-zero target is clear but lacks detailed scope definition, base year specification, and interim science-based milestones. Measurability: Inconsistent emissions reporting across years, missing Scope 3 data, and no explicit baseline year significantly hamper measurability despite having a clear target year. Market alignment: While the 2040 target is ahead of Paris Agreement timelines, rising Scope 1 emissions and lack of SBTi validation raise concerns about true 1.5°C pathway alignment. Year-over-year progress: Despite progress in renewable energy and EV deployment, Scope 1 emissions increased 18% between 2021-2023, indicating inadequate overall decarbonization progress."
+      },
+      "credibility": {
+        "score": 66.7,
+        "explanation": "Concreteness: Highly concrete action plan with specific projects, quantified deployments, clear financial commitments, and detailed initiatives across multiple decarbonization levers. Feasibility: Individual initiatives are feasible and showing progress, but rising Scope 1 emissions and unclear Scope 3 strategies raise doubts about overall 2040 net-zero feasibility. Target support: Actions logically support sub-targets like renewable energy but insufficiently address absolute emissions reductions and Scope 3, creating gaps in net-zero target support."
+      },
+      "overall": 48
+    },
+    "conclusion": "Weak ESG performance with significant transition risk. Standard financing terms recommended with enhanced monitoring."
   },
   {
+    "id": "bp",
     "name": "BP",
+    "sector": "Energy",
+    "color": "#007A33",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 33200000,
-          "unit": "tCO2e"
+          "value": 33200000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 2400000,
-          "unit": "tCO2e"
+          "value": 2400000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 35,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 5,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 15,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 50,
-            "targetYear": null,
-            "baseYear": 2023,
-            "baseEmissions": 54400000
-          }
-        ],
-        "revenue": 167100000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2019,
+          "baseEmissions": 54400000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 167100.0,
         "employees": 65900,
         "actionPlan": "BP has launched a comprehensive sustainability frame with 20 aims across getting to net zero, improving people's lives, and caring for the planet. The company increased its net zero ambition in 2022, now targeting 50% operational emissions reduction by 2030 (up from 30-35%) and net zero across sales by 2050 (up from 50% reduction). BP expects more than 40% of capex in transition growth businesses by 2025 and around 50% by 2030, focusing on five transition growth engines: bioenergy, convenience, EV charging, renewables, and hydrogen. The company aims to develop 50GW of renewable energy capacity by 2030, support over 1 million people in building sustainable livelihoods, achieve water positivity by 2035, and implement net positive impact on biodiversity for new projects from 2022."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 30400000,
-          "unit": "tCO2e"
+          "value": 30400000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 1500000,
-          "unit": "tCO2e"
+          "value": 1500000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 54400000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 10,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 20,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 5,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 15,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 1638000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 1638000000
-          }
-        ],
-        "revenue": 246700000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2019,
+          "baseEmissions": 54400000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 246700.0,
         "employees": 67600,
-        "actionPlan": "BP's sustainability frame comprises 20 aims organized around three focus areas: getting to net zero, improving people's lives, and caring for our planet. They are working to achieve net zero across operations, production, and sales by 2050 or sooner, with interim targets including a 50% reduction in Scope 1 and 2 emissions by 2030 and a 20-30% reduction in upstream oil and gas production emissions by 2030 (both from 2019 baseline). BP is increasing investment in transition growth engines such as bioenergy, EV charging, renewables, and hydrogen\u2014targeting around 50% of capital expenditure by 2030. On people, they aim to develop 50GW of renewable energy, support a just transition, ensure fair wages, and improve diversity and equity. For the planet, they are enhancing biodiversity, working toward water positivity, championing nature-based solutions, and increasing circularity."
+        "actionPlan": "BP's sustainability frame comprises 20 aims organized around three focus areas: getting to net zero, improving people's lives, and caring for our planet. They are working to achieve net zero across operations, production, and sales by 2050 or sooner, with interim targets including a 50% reduction in Scope 1 and 2 emissions by 2030 and a 20-30% reduction in upstream oil and gas production emissions by 2030 (both from 2019 baseline). BP is increasing investment in transition growth engines such as bioenergy, EV charging, renewables, and hydrogen—targeting around 50% of capital expenditure by 2030. On people, they aim to develop 50GW of renewable energy, support a just transition, ensure fair wages, and improve diversity and equity. For the planet, they are enhancing biodiversity, working toward water positivity, championing nature-based solutions, and increasing circularity."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 31100000,
-          "unit": "tCO2e"
+          "value": 31100000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 1000000,
-          "unit": "tCO2e"
+          "value": 1000000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 54500000
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 54500000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 54500000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 10,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 15,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 20,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 30,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": 361000000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 5,
-            "targetYear": 2025,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 15,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 20,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2019,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 215200000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2019,
+          "baseEmissions": 54500000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 215200.0,
         "employees": 87800,
         "actionPlan": "BP's sustainability frame focuses on three pillars: get to net zero, improve people's lives, and care for our planet, comprising 20 aims. In 2023, BP achieved a 41% reduction in Scope 1 and 2 absolute emissions against 2019 baseline, exceeding its 2025 target of 20%. BP completed methane measurement deployment across operated upstream oil and gas assets and maintained 0.05% methane intensity. The company invested $3.8 billion in transition growth engines including bioenergy, convenience, EV charging, hydrogen, and renewables & power. BP is embedding sustainability into operations through its Operating Management System and working toward net positive impact for biodiversity, water positivity by 2035, and circularity across its value chain."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 100.0,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 65.0,
+        "explanation": "Specificity: Targets are generally specific with clear percentages and scopes, but shifting target parameters across years reduce overall specificity. Measurability: Targets have clear base years (2019) and target years (2030, 2050), but emissions data is only provided for 2023, limiting historical measurability. Market alignment: While the 2050 net zero timeline matches Paris Agreement goals, interim reduction rates and limited Scope 3 commitments fall short of 1.5°C pathway requirements. Year-over-year progress: Strong emissions reduction achievement of 41% by 2023 and increased operational targets demonstrate progress, though some upstream targets were lowered and early-year data is missing."
+      },
+      "credibility": {
+        "score": 70.0,
+        "explanation": "Concreteness: Action plans include specific initiatives with quantified targets, capital commitments, and operational measures across multiple transition areas. Feasibility: Actions are feasible for a company of BP's scale with demonstrated investment capacity, though the fundamental energy transition challenge remains significant. Target support: Actions adequately support operational emissions targets but lack concrete measures for addressing Scope 3 sales emissions, which are critical for net zero achievement."
+      },
+      "overall": 79
+    },
+    "conclusion": "Strong ESG performer with significant energy transition investments and commitments. Recommended for green/sustainability-linked financing with favorable terms."
   },
   {
-    "name": "The Coca-Cola Company",
+    "id": "coca-cola",
+    "name": "Coca-Cola",
+    "sector": "Food & Beverage",
+    "color": "#C8102E",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 1610000,
-          "unit": "tCO2e"
+          "value": 1610000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 3560000,
-          "unit": "tCO2e"
+          "value": 3560000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "absolute",
-            "reductionPercent": 25,
-            "targetYear": 2030,
-            "baseYear": 2015,
-            "baseEmissions": null
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 38700000000,
+        "target": {
+          "reductionPercent": 25.0,
+          "targetYear": 2030,
+          "baseYear": 2015,
+          "baseEmissions": 0,
+          "description": "25.0% reduction by 2030"
+        },
+        "revenue": 38700.0,
         "employees": 79000,
         "actionPlan": "The company's ESG strategy focuses on water leadership through a 2030 Water Security Strategy achieving 167% replenishment; World Without Waste packaging initiative targeting 100% recyclable packaging by 2025, 50% recycled content by 2030, and a new goal of 25% of beverages in reusable packaging by 2030; climate action with science-based targets to reduce absolute emissions 25% by 2030 and net zero ambition by 2050; sustainable agriculture for 12 priority ingredients with 61% sustainably sourced; human rights through supplier audits achieving 93% compliance; and diversity, equity, and inclusion with goals to mirror markets served by 2030."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 1650000,
-          "unit": "tCO2e"
+          "value": 1650000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 3330000,
-          "unit": "tCO2e"
+          "value": 3330000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "absolute",
-            "reductionPercent": 25,
-            "targetYear": 2030,
-            "baseYear": 2015,
-            "baseEmissions": 70000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2015,
-            "baseEmissions": 70000000
-          }
-        ],
-        "revenue": 43000000000,
+        "target": {
+          "reductionPercent": 25.0,
+          "targetYear": 2030,
+          "baseYear": 2015,
+          "baseEmissions": 70000000.0,
+          "description": "25.0% reduction by 2030"
+        },
+        "revenue": 43000.0,
         "employees": 82500,
         "actionPlan": "The Coca-Cola Company's 2030 Water Security Strategy focuses on achieving 100% regenerative water use across 175 high water-stress facilities, improving the health of 60 critical watersheds, and returning 2 trillion liters of water to nature and communities between 2021-2030 (page 8). The World Without Waste packaging strategy targets making 100% of packaging recyclable globally by 2025, using at least 50% recycled content in packaging by 2030, collecting and recycling a bottle or can for each one sold by 2030, and reducing virgin plastic from non-renewable sources by a cumulative 3 million metric tons between 2020-2025 (pages 7, 9, 36-37). Climate action includes reducing absolute GHG emissions by 25% by 2030 against a 2015 baseline with a net zero ambition by 2050, increasing renewable electricity usage (from 12% in 2021 to 21% in 2022), and engaging suppliers through initiatives like the Supplier Leadership on Climate Transition (pages 4, 9, 22). Sustainable agriculture efforts aim to source 100% of priority ingredients sustainably over time, with 64% achieved in 2022, guided by the Principles for Sustainable Agriculture introduced in 2021 (pages 7, 10). People and communities initiatives aspire to 50% women in global senior leadership by 2030 (39% in 2022), align U.S. race/ethnicity representation to census data across all job levels, and support economic empowerment programs across markets (pages 7, 10-11, 56-62)."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 1610000,
-          "unit": "tCO2e"
+          "value": 1610000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 3340000,
-          "unit": "tCO2e"
+          "value": 3340000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "absolute",
-            "reductionPercent": 25,
-            "targetYear": 2030,
-            "baseYear": 2015,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": null,
-        "employees": null,
+        "target": {
+          "reductionPercent": 25.0,
+          "targetYear": 2030,
+          "baseYear": 2015,
+          "baseEmissions": 0,
+          "description": "25.0% reduction by 2030"
+        },
+        "revenue": 0,
+        "employees": 0,
         "actionPlan": "The Coca-Cola Company's sustainability strategy focuses on four key areas: water, packaging, climate, and agriculture. For water, they aim to reduce water use ratio by 20% by 2030 and continue replenishing 100% of water used in beverages. Their World Without Waste packaging strategy targets making 100% of packaging recyclable by 2025, using 50% recycled content by 2030, and collecting a bottle or can for each one sold by 2030. Climate action includes reducing absolute emissions by 25% by 2030 against 2015 baseline, with renewable electricity usage increasing to 24% in 2023. For agriculture, they aim to source 100% of priority agricultural ingredients according to their Principles for Sustainable Agriculture, achieving 64% sustainably sourced in 2023."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 0,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 65.0,
+        "explanation": "Specificity: Targets are well-defined with clear percentages, base years, and target years across multiple ESG areas, though net zero ambition could be more precisely articulated. Measurability: Targets are fully quantified with base/target years and actual emissions data is consistently reported with detailed progress metrics across multiple dimensions. Market alignment: The 25% reduction by 2030 is insufficient for Paris 1.5°C alignment which requires ~50% cuts, positioning the target closer to a 2°C pathway despite claims of science-based targets. Year-over-year progress: Total emissions decreased only 4.3% over 2021-2023, indicating a ~2% annual reduction rate that is insufficient to achieve the 25% target by 2030 without acceleration."
+      },
+      "credibility": {
+        "score": 66.7,
+        "explanation": "Concreteness: Action plans specify measurable initiatives across packaging, water, agriculture, and renewable energy, but lack detailed implementation roadmaps and capital allocation specifics. Feasibility: Actions are feasible given company scale and demonstrated progress in renewable energy and water, though current emissions trajectory suggests actions are insufficiently scaled to meet 2030 GHG targets. Target support: Actions logically support targets in water and packaging, but insufficient scaling for GHG goals and notable absence of detailed Scope 3 strategies which represent majority of emissions."
+      },
+      "overall": 53
+    },
+    "conclusion": "Moderate ESG performance. Suitable for sustainability-linked financing with KPIs tied to emission reduction targets."
   },
   {
+    "id": "engie",
     "name": "ENGIE",
+    "sector": "Energy",
+    "color": "#009FE3",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 38600000,
-          "unit": "tCO2e"
+          "value": 38600000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 2300000,
-          "unit": "tCO2e"
+          "value": 2300000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 52,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 75000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 34,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 62000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2045,
-            "baseYear": 2017,
-            "baseEmissions": 137000000
-          },
-          {
-            "type": "scope1",
-            "reductionPercent": 52,
-            "targetYear": 2030,
-            "baseYear": 2020,
-            "baseEmissions": 68000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 34,
-            "targetYear": 2030,
-            "baseYear": 2020,
-            "baseEmissions": 62000000
-          }
-        ],
-        "revenue": 61380000000,
+        "target": {
+          "reductionPercent": 52.0,
+          "targetYear": 2030,
+          "baseYear": 2017,
+          "baseEmissions": 75000000.0,
+          "description": "52.0% reduction by 2030"
+        },
+        "revenue": 61380.0,
         "employees": 172703,
         "actionPlan": "ENGIE has refocused its strategy on renewables and energy solutions to accelerate the transition to a carbon-neutral economy. The Group aims to achieve Net Zero Carbon by 2045 for all scopes and has set ambitious interim targets, including a 52% reduction in CO2 emissions from energy production compared to 2012, withdrawing from coal by 2027, and increasing renewable capacity to 80 GW by 2030. ENGIE has committed to helping customers avoid 45 Mt of CO2 emissions by 2030 and achieving 100% gender parity in management by 2030. The strategy includes significant investments in renewables, green gases, decentralized networks, and sustainable finance, while ensuring a just transition and strong stakeholder dialogue."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 35800000,
-          "unit": "tCO2e"
+          "value": 35800000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 1900000,
-          "unit": "tCO2e"
+          "value": 1900000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 52,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 106000000
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 52,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 106000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": null,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 79000000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 100,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2045,
-            "baseYear": 2017,
-            "baseEmissions": 106000000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 100,
-            "targetYear": 2025,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": null,
-            "targetYear": 2027,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 63690000000,
+        "target": {
+          "reductionPercent": 52.0,
+          "targetYear": 2030,
+          "baseYear": 2017,
+          "baseEmissions": 106000000.0,
+          "description": "52.0% reduction by 2030"
+        },
+        "revenue": 63690.0,
         "employees": 101504,
-        "actionPlan": "ENGIE's ESG action plan centers on achieving Net Zero Carbon by 2045 following a 'well below 2\u00b0C' trajectory. The Group is accelerating investment in renewables, targeting 50 GW by 2025 and 80 GW by 2030, while phasing out coal by 2027 globally. ENGIE is developing renewable gases (biomethane and green hydrogen) with a target of 4 GW of green hydrogen production capacity by 2030. The company focuses on customer decarbonization, aiming to help customers avoid 45 Mt CO2eq by 2030, and supplier engagement with 100% of preferred suppliers certified or aligned with Science Based Targets by 2030. The plan includes strong commitments to diversity (50% women in management by 2030), health and safety, and biodiversity protection."
+        "actionPlan": "ENGIE's ESG action plan centers on achieving Net Zero Carbon by 2045 following a 'well below 2°C' trajectory. The Group is accelerating investment in renewables, targeting 50 GW by 2025 and 80 GW by 2030, while phasing out coal by 2027 globally. ENGIE is developing renewable gases (biomethane and green hydrogen) with a target of 4 GW of green hydrogen production capacity by 2030. The company focuses on customer decarbonization, aiming to help customers avoid 45 Mt CO2eq by 2030, and supplier engagement with 100% of preferred suppliers certified or aligned with Science Based Targets by 2030. The plan includes strong commitments to diversity (50% women in management by 2030), health and safety, and biodiversity protection."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 29832000,
-          "unit": "tCO2e"
+          "value": 29832000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 752000,
-          "unit": "tCO2e"
+          "value": 752000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 66,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 106000000
-          },
-          {
-            "type": "scope1+3",
-            "reductionPercent": 66,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 343000000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": null,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 79000000
-          },
-          {
-            "type": "scope1+3",
-            "reductionPercent": 66,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 34,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": 79000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2045,
-            "baseYear": 2017,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope1+3",
-            "reductionPercent": 66,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": null,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 30,
-            "targetYear": 2030,
-            "baseYear": 2017,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 100,
-            "targetYear": 2025,
-            "baseYear": 2025,
-            "baseEmissions": null
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 100,
-            "targetYear": 2027,
-            "baseYear": 2027,
-            "baseEmissions": 7200000
-          }
-        ],
-        "revenue": 103290000000,
+        "target": {
+          "reductionPercent": 66.0,
+          "targetYear": 2030,
+          "baseYear": 2017,
+          "baseEmissions": 106000000.0,
+          "description": "66.0% reduction by 2030"
+        },
+        "revenue": 103290.0,
         "employees": 96400,
-        "actionPlan": "ENGIE's ESG action plan centers on achieving Net Zero Carbon emissions by 2045 with interim 2030 targets certified by SBTi for a well-below 2\u00b0C trajectory. The plan includes phasing out coal by 2027, scaling renewable electricity capacity to 80 GW by 2030, developing 10 TWh/year of biomethane and 4 GW of renewable hydrogen production capacity, and deploying 10 GW of battery storage. Social commitments include gender parity (40-60% women in management), occupational safety targets, just transition initiatives for employees and communities, and sustainable supply chain management with 100% of top 250 suppliers SBT-certified or aligned by 2030."
+        "actionPlan": "ENGIE's ESG action plan centers on achieving Net Zero Carbon emissions by 2045 with interim 2030 targets certified by SBTi for a well-below 2°C trajectory. The plan includes phasing out coal by 2027, scaling renewable electricity capacity to 80 GW by 2030, developing 10 TWh/year of biomethane and 4 GW of renewable hydrogen production capacity, and deploying 10 GW of battery storage. Social commitments include gender parity (40-60% women in management), occupational safety targets, just transition initiatives for employees and communities, and sustainable supply chain management with 100% of top 250 suppliers SBT-certified or aligned by 2030."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 77.188,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 90.0,
+        "explanation": "Specificity: Targets are highly specific with clear metrics, timelines, and interim milestones, though base year changes create minor inconsistencies. Measurability: Targets are fully quantified with clear base years, target years, and actual emissions data demonstrating strong measurability across all reporting periods. Market alignment: Targets are SBTi-certified for well-below 2°C trajectory with Net Zero by 2045, demonstrating strong Paris Agreement alignment with independent validation. Year-over-year progress: Outstanding emissions reductions of 23% Scope 1 and 67% Scope 2 over two years, significantly exceeding linear pathway requirements for 2030 targets."
+      },
+      "credibility": {
+        "score": 86.7,
+        "explanation": "Concreteness: Action plans contain highly specific, quantified initiatives across technology deployment, capacity targets, timelines, and social commitments with clear operational details. Feasibility: Actions are ambitious yet realistic for a major energy company, supported by demonstrated execution capability and alignment with sector technology trajectories. Target support: Actions comprehensively support targets across all emission scopes with clear causal links between initiatives and emission reduction goals, validated by actual results."
+      },
+      "overall": 87
+    },
+    "conclusion": "Strong ESG performer with significant energy transition investments and commitments. Recommended for green/sustainability-linked financing with favorable terms."
   },
   {
+    "id": "intel",
     "name": "Intel",
+    "sector": "Technology",
+    "color": "#0071C5",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 2180000,
-          "unit": "tCO2e"
+          "value": 2180000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 1090000,
-          "unit": "tCO2e"
+          "value": 1090000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": 2040,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 10,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": null,
-            "targetYear": 2030,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 79000000000,
+        "target": {
+          "reductionPercent": 10.0,
+          "targetYear": 2030,
+          "baseYear": 2019,
+          "baseEmissions": 0,
+          "description": "10.0% reduction by 2030"
+        },
+        "revenue": 79000.0,
         "employees": 121100,
         "actionPlan": "Intel's 2030 RISE strategy focuses on being responsible, inclusive, sustainable, and enabling. Key initiatives include achieving net-zero greenhouse gas emissions in operations by 2040, reaching net positive water use globally (achieved 99% progress with net positive in US, India, and Costa Rica), implementing zero waste to landfill goals, doubling diverse supplier spending to $2 billion annually, increasing representation of women and underrepresented minorities in leadership, and delivering 10 million employee volunteer hours. Intel is investing significantly in manufacturing expansion while committing to reduce environmental impact through renewable energy (80% globally in 2021), conservation projects, and circular economy strategies."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 1190000,
-          "unit": "tCO2e"
+          "value": 1190000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 350000,
-          "unit": "tCO2e"
+          "value": 350000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 30,
-            "targetYear": 2030,
-            "baseYear": 2019,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 4,
-            "targetYear": 2022,
-            "baseYear": 2019,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 63100000000,
+        "target": {
+          "reductionPercent": 4.0,
+          "targetYear": 2022,
+          "baseYear": 2019,
+          "baseEmissions": 0,
+          "description": "4.0% reduction by 2022"
+        },
+        "revenue": 63100.0,
         "employees": 131900,
         "actionPlan": "Intel's RISE strategy focuses on achieving net-zero Scope 1 and 2 greenhouse gas emissions by 2040, with a 10% reduction target by 2030 from 2019 baseline. They are pursuing 100% renewable electricity globally (93% achieved in 2022), net positive water, and zero waste to landfill by 2030. Intel is also working to reduce supply chain Scope 3 emissions by 30% from what they would be without intervention, and increase product energy efficiency 10X for client and server microprocessors. The company has committed to double women and underrepresented minorities in senior leadership and expand supplier diversity spending, which reached $2.2 billion in 2022."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 845000,
-          "unit": "tCO2e"
+          "value": 845000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 48000,
-          "unit": "tCO2e"
+          "value": 48000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": 2020,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 30,
-            "targetYear": 2030,
-            "baseYear": 2020,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2020,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 54200000000,
+        "target": {
+          "reductionPercent": 100.0,
+          "targetYear": 2040,
+          "baseYear": 2020,
+          "baseEmissions": 0,
+          "description": "Net zero by 2040"
+        },
+        "revenue": 54200.0,
         "employees": 124800,
         "actionPlan": "Intel's RISE strategy focuses on creating a more responsible, inclusive, and sustainable world enabled by technology. Key initiatives include achieving net-zero Scope 1 and 2 GHG emissions by 2040, net-zero upstream Scope 3 emissions by 2050, achieving net positive water by conserving 60 billion gallons and funding external restoration projects, and delivering 10 million volunteer hours by 2030. The company is building Intel Foundry as the world's most sustainable foundry designed for the AI era. Intel is also advancing workforce diversity with goals for women and underrepresented minorities in leadership positions and expanding supplier diversity spending."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 100.0,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 85.0,
+        "explanation": "Specificity: Targets are well-defined with clear scope coverage and timelines, though some Scope 3 specifications use counterfactual baselines that reduce precision. Measurability: Targets are highly quantified with clear baselines and timelines, supported by comprehensive emissions tracking data across all reporting years. Market alignment: The 2040 net-zero target for Scope 1 and 2 is ambitious and Paris-aligned, but the 2030 interim target of only 10% reduction is modest compared to science-based pathways. Year-over-year progress: Exceptional emissions reductions achieved—73% decline in total Scope 1 and 2 emissions over two years, far exceeding the 10% target by 2030."
+      },
+      "credibility": {
+        "score": 73.3,
+        "explanation": "Concreteness: Action plans include several specific initiatives with quantified targets, though details on key decarbonization technologies and capital allocation are limited. Feasibility: Actions are feasible for Intel's sector and scale, evidenced by strong execution to date, though Scope 3 targets depend on external supplier cooperation. Target support: Actions logically support emissions targets, particularly for Scope 2 through renewable energy, but lack detail on addressing hard-to-abate Scope 1 and comprehensive Scope 3 strategies."
+      },
+      "overall": 87
+    },
+    "conclusion": "Strong ESG performer with robust technology-driven sustainability initiatives. Recommended for green/sustainability-linked financing with favorable terms."
   },
   {
-    "name": "Nestl\u00e9",
+    "id": "nestle",
+    "name": "Nestlé",
+    "sector": "Food & Beverage",
+    "color": "#7B6F63",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 3000000,
-          "unit": "tCO2e"
+          "value": 3000000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 1100000,
-          "unit": "tCO2e"
+          "value": 1100000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2018,
-            "baseEmissions": 93000000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2018,
-            "baseEmissions": 93000000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 93000000
-          }
-        ],
-        "revenue": 97552000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2018,
+          "baseEmissions": 93000000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 97552.0,
         "employees": 276000,
-        "actionPlan": "Nestl\u00e9 is advancing regenerative food systems at scale to protect, renew and restore natural resources while improving farmer livelihoods and community well-being. The company committed CHF 1.2 billion by 2025 to invest in regenerative agriculture practices and aims to source 50% of key ingredients through such methods by 2030. This contributes to the ambition to halve greenhouse gas emissions by 2030 and reach net zero by 2050. In December 2021, Nestl\u00e9 released its Human Rights Framework and Roadmap to enhance due diligence and address salient human rights issues. The company is also working to eliminate deforestation in primary supply chains by 2022 and in coffee and cocoa by 2025."
+        "actionPlan": "Nestlé is advancing regenerative food systems at scale to protect, renew and restore natural resources while improving farmer livelihoods and community well-being. The company committed CHF 1.2 billion by 2025 to invest in regenerative agriculture practices and aims to source 50% of key ingredients through such methods by 2030. This contributes to the ambition to halve greenhouse gas emissions by 2030 and reach net zero by 2050. In December 2021, Nestlé released its Human Rights Framework and Roadmap to enhance due diligence and address salient human rights issues. The company is also working to eliminate deforestation in primary supply chains by 2022 and in coffee and cocoa by 2025."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 760000,
-          "unit": "tCO2e"
+          "value": 760000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 3240000,
-          "unit": "tCO2e"
+          "value": 3240000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2+3",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2018,
-            "baseEmissions": 94300000
-          },
-          {
-            "type": "scope1+2+3",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 94300000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 105728000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2018,
+          "baseEmissions": 94300000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 105728.0,
         "employees": 275000,
-        "actionPlan": "Nestl\u00e9's ESG action plan focuses on advancing regenerative food systems at scale through its Net Zero Roadmap. Key priorities include achieving deforestation-free supply chains (99.1% achieved for primary supply chains by 2022), sourcing 50% of key ingredients through regenerative agriculture by 2030 (6.8% in 2022), reducing GHG emissions by 50% by 2030 from 2018 levels, and achieving 100% renewable electricity by 2025 (78.4% in 2022). The company also commits to sustainable packaging, reducing virgin plastics by one third by 2025 (10.5% reduction achieved), and designing 95% of plastic packaging for recycling by 2025 (81.9% achieved). Additional focus areas include supporting 10 million young people with economic opportunities by 2030, improving nutritional value of products, and ensuring human rights across the value chain through salient issue action plans."
+        "actionPlan": "Nestlé's ESG action plan focuses on advancing regenerative food systems at scale through its Net Zero Roadmap. Key priorities include achieving deforestation-free supply chains (99.1% achieved for primary supply chains by 2022), sourcing 50% of key ingredients through regenerative agriculture by 2030 (6.8% in 2022), reducing GHG emissions by 50% by 2030 from 2018 levels, and achieving 100% renewable electricity by 2025 (78.4% in 2022). The company also commits to sustainable packaging, reducing virgin plastics by one third by 2025 (10.5% reduction achieved), and designing 95% of plastic packaging for recycling by 2025 (81.9% achieved). Additional focus areas include supporting 10 million young people with economic opportunities by 2030, improving nutritional value of products, and ensuring human rights across the value chain through salient issue action plans."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 3160000,
-          "unit": "tCO2e"
+          "value": 3160000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 310000,
-          "unit": "tCO2e"
+          "value": 310000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 20,
-            "targetYear": 2025,
-            "baseYear": 2018,
-            "baseEmissions": 91170000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 91170000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2018,
-            "baseEmissions": 91170000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 75,
-            "targetYear": 2050,
-            "baseYear": 2018,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 90,
-            "targetYear": 2050,
-            "baseYear": 2018,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 104160000000,
+        "target": {
+          "reductionPercent": 100.0,
+          "targetYear": 2050,
+          "baseYear": 2018,
+          "baseEmissions": 91170000.0,
+          "description": "Net zero by 2050"
+        },
+        "revenue": 104160.0,
         "employees": 270000,
-        "actionPlan": "Nestl\u00e9's ESG strategy focuses on achieving net zero emissions by 2050 through its Net Zero Roadmap, with intermediate targets of 20% reduction by 2025 and 50% by 2030 from 2018 baseline. The company aims to source 20% of key ingredients from farmers adopting regenerative agricultural practices by 2025 and 50% by 2030. Nestl\u00e9 is committed to 100% deforestation-free primary supply chains, 95% recyclable plastic packaging by 2025, reducing virgin plastics by one-third, and supporting 10 million young people with economic opportunities by 2030. Water stewardship includes reducing factory water use by 6 million m3 between 2021-2023, while advancing human rights through Salient Issue Action Plans."
+        "actionPlan": "Nestlé's ESG strategy focuses on achieving net zero emissions by 2050 through its Net Zero Roadmap, with intermediate targets of 20% reduction by 2025 and 50% by 2030 from 2018 baseline. The company aims to source 20% of key ingredients from farmers adopting regenerative agricultural practices by 2025 and 50% by 2030. Nestlé is committed to 100% deforestation-free primary supply chains, 95% recyclable plastic packaging by 2025, reducing virgin plastics by one-third, and supporting 10 million young people with economic opportunities by 2030. Water stewardship includes reducing factory water use by 6 million m3 between 2021-2023, while advancing human rights through Salient Issue Action Plans."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 50.0,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 60.0,
+        "explanation": "Specificity: Targets are well-defined with clear timelines and baseline year, but lack explicit Scope 3 detail despite this being the largest emission source for food companies. Measurability: Targets have clear quantification and timeframes, but missing baseline emissions data and Scope 3 figures prevent full verification of progress. Market alignment: Targets align with Paris Agreement and SBTi benchmarks in stated ambition, but lack of comprehensive Scope 3 data limits verification of full alignment. Year-over-year progress: Insufficient emissions data across reporting periods prevents verification of actual decarbonization progress, though supporting metrics show partial advancement."
+      },
+      "credibility": {
+        "score": 66.7,
+        "explanation": "Concreteness: Action plans include specific financial commitments, quantified interim targets, and detailed progress metrics across multiple emission sources. Feasibility: Most individual initiatives appear feasible with adequate resources, but overall target achievement requires significant acceleration in key areas like regenerative agriculture and plastic reduction. Target support: Actions address relevant emission sources but lack quantitative linkage showing how specific initiatives sum to the overall 50% reduction target, particularly for Scope 3."
+      },
+      "overall": 64
+    },
+    "conclusion": "Moderate ESG performance. Suitable for sustainability-linked financing with KPIs tied to emission reduction targets."
   },
   {
-    "name": "SSE PLC",
+    "id": "sse",
+    "name": "SSE",
+    "sector": "Energy",
+    "color": "#003366",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 7060000,
-          "unit": "tCO2e"
+          "value": 7060000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 580000,
-          "unit": "tCO2e"
+          "value": 580000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 40,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 11070000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 60,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 50,
-            "targetYear": 2034,
-            "baseYear": 2018,
-            "baseEmissions": 2540000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 9398000000,
+        "target": {
+          "reductionPercent": 40.0,
+          "targetYear": 2030,
+          "baseYear": 2018,
+          "baseEmissions": 11070000.0,
+          "description": "40.0% reduction by 2030"
+        },
+        "revenue": 9398.0,
         "employees": 10000,
-        "actionPlan": "SSE's strategy is focused on net zero, with four business goals aligned to UN SDGs for 2030: treble renewable output, cut carbon intensity by 60%, help accommodate 10 million EVs, and champion fair tax and real Living Wage (pages 17-19). SSE has committed to net zero by 2050 at the latest and set science-based targets approved by SBTi (pages 21-22). Major investments include \u00a37.5bn to March 2025, with nearly 90% in transmission, distribution, and renewables (pages 54-55). SSE published its Just Transition Strategy in November 2020 with 20 principles to ensure fairness (pages 66-69). The company is advancing carbon capture, hydrogen, and pumped storage projects to support decarbonization (pages 64-65)."
+        "actionPlan": "SSE's strategy is focused on net zero, with four business goals aligned to UN SDGs for 2030: treble renewable output, cut carbon intensity by 60%, help accommodate 10 million EVs, and champion fair tax and real Living Wage (pages 17-19). SSE has committed to net zero by 2050 at the latest and set science-based targets approved by SBTi (pages 21-22). Major investments include £7.5bn to March 2025, with nearly 90% in transmission, distribution, and renewables (pages 54-55). SSE published its Just Transition Strategy in November 2020 with 20 principles to ensure fairness (pages 66-69). The company is advancing carbon capture, hydrogen, and pumped storage projects to support decarbonization (pages 64-65)."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 5750000,
-          "unit": "tCO2e"
+          "value": 5750000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 490000,
-          "unit": "tCO2e"
+          "value": 490000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "intensity",
-            "reductionPercent": 80,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 72.5,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 11070000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 50,
-            "targetYear": 2034,
-            "baseYear": 2018,
-            "baseEmissions": 2540000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 9708007000,
+        "target": {
+          "reductionPercent": 72.5,
+          "targetYear": 2030,
+          "baseYear": 2018,
+          "baseEmissions": 11070000.0,
+          "description": "72.5% reduction by 2030"
+        },
+        "revenue": 9708.007,
         "employees": 11000,
-        "actionPlan": "SSE's Net Zero Transition Plan, published in March 2022, sets out targets and actions to achieve net zero ambitions, including science-based targets aligned to a 1.5\u00b0C pathway. The plan involves accelerating renewables growth, building network infrastructure for net zero, developing low-carbon thermal generation with carbon capture and storage and hydrogen, and championing a fair and just transition. SSE's 2030 Goals include cutting carbon intensity by 80%, increasing renewable energy output fivefold, enabling low-carbon generation and demand, and championing fair work, fair tax, and sharing economic value. The company is investing \u00a312.5bn between 2021-2026 in net zero infrastructure."
+        "actionPlan": "SSE's Net Zero Transition Plan, published in March 2022, sets out targets and actions to achieve net zero ambitions, including science-based targets aligned to a 1.5°C pathway. The plan involves accelerating renewables growth, building network infrastructure for net zero, developing low-carbon thermal generation with carbon capture and storage and hydrogen, and championing a fair and just transition. SSE's 2030 Goals include cutting carbon intensity by 80%, increasing renewable energy output fivefold, enabling low-carbon generation and demand, and championing fair work, fair tax, and sharing economic value. The company is investing £12.5bn between 2021-2026 in net zero infrastructure."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 6080000,
-          "unit": "tCO2e"
+          "value": 6080000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 440000,
-          "unit": "tCO2e"
+          "value": 440000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "intensity",
-            "reductionPercent": 80,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 11070000
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 72.5,
-            "targetYear": 2030,
-            "baseYear": 2018,
-            "baseEmissions": 11070000
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 50,
-            "targetYear": 2034,
-            "baseYear": 2018,
-            "baseEmissions": 2540000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2040,
-            "baseYear": 2018,
-            "baseEmissions": 11070000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2018,
-            "baseEmissions": 2540000
-          }
-        ],
-        "revenue": null,
+        "target": {
+          "reductionPercent": 72.5,
+          "targetYear": 2030,
+          "baseYear": 2018,
+          "baseEmissions": 11070000.0,
+          "description": "72.5% reduction by 2030"
+        },
+        "revenue": 0,
         "employees": 12000,
-        "actionPlan": "SSE's Net Zero Acceleration Programme Plus (NZAP Plus) involves \u00a318bn investment over five years to 2027, with around 90% focused on renewables and networks aligned to a 1.5\u00b0C pathway. The plan includes developing low-carbon thermal generation with carbon capture and hydrogen technologies, expanding renewable capacity to over 16GW by 2032, and enhancing transmission and distribution networks. SSE has set science-based targets for emissions reductions, engages suppliers to adopt science-based targets, and has published a Net Zero Transition Plan with 17 actions. The company is committed to a just transition, ensuring fair work, community investment, and sharing economic value."
+        "actionPlan": "SSE's Net Zero Acceleration Programme Plus (NZAP Plus) involves £18bn investment over five years to 2027, with around 90% focused on renewables and networks aligned to a 1.5°C pathway. The plan includes developing low-carbon thermal generation with carbon capture and hydrogen technologies, expanding renewable capacity to over 16GW by 2032, and enhancing transmission and distribution networks. SSE has set science-based targets for emissions reductions, engages suppliers to adopt science-based targets, and has published a Net Zero Transition Plan with 17 actions. The company is committed to a just transition, ensuring fair work, community investment, and sharing economic value."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 3.146,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 87.5,
+        "explanation": "Specificity: Targets are highly specific with clear metrics, scopes, base years, and target years, though base year changes slightly reduce comparability. Measurability: Targets are fully quantified with specific percentages, absolute values, base years, target years, and consistent emissions data reported annually. Market alignment: Targets are SBTi-approved, aligned to 1.5°C pathways, and include net zero commitments ahead of Paris Agreement timelines, representing sector leadership. Year-over-year progress: Scope 2 emissions show consistent decline and investment commitments are increasing, but scope 1 emissions rose in 2023, creating uncertainty about trajectory toward ambitious 2030 targets."
+      },
+      "credibility": {
+        "score": 90.0,
+        "explanation": "Concreteness: Action plans include specific investment amounts, technology types, capacity targets, infrastructure categories, and detailed initiatives across all reporting years. Feasibility: Actions are realistic for SSE's scale and sector, with proven technologies, appropriate investment levels, and achievable timelines for a major UK energy infrastructure company. Target support: Actions directly and logically support targets through renewable capacity expansion, network enablement, low-carbon thermal generation, and supplier engagement aligned to emission reduction pathways."
+      },
+      "overall": 68
+    },
+    "conclusion": "Moderate ESG performance. Suitable for sustainability-linked financing with KPIs tied to emission reduction targets."
   },
   {
-    "name": "Shell PLC",
+    "id": "shell",
+    "name": "Shell",
+    "sector": "Energy",
+    "color": "#DD1D21",
     "years": [
       {
         "year": 2021,
         "scope1": {
-          "value": 60000000,
-          "unit": "tCO2e"
+          "value": 60000000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 8000000,
-          "unit": "tCO2e"
+          "value": 8000000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2016,
-            "baseEmissions": 83000000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 3,
-            "targetYear": 2022,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 7,
-            "targetYear": 2023,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 10.5,
-            "targetYear": 2024,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 20,
-            "targetYear": 2030,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 45,
-            "targetYear": 2035,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2016,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 261500000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2016,
+          "baseEmissions": 83000000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 261500.0,
         "employees": 82000,
         "actionPlan": "Shell's Powering Progress strategy focuses on accelerating the transition to net-zero emissions by 2050, in step with society. Key actions include reducing Scope 1 and 2 absolute emissions by 50% by 2030 (compared to 2016), reducing net carbon intensity by targets of 3-4% by 2022, 6-8% by 2023, 20% by 2030, 45% by 2035, and 100% by 2050 (all vs. 2016). The strategy encompasses achieving net-zero emissions, respecting nature (biodiversity, water conservation, circular economy, and waste reduction), powering lives (access to energy, diversity and inclusion), and generating shareholder value. Shell aims to increase power sales to 560 TWh by 2030, produce around 2 million tonnes of sustainable aviation fuel annually by 2025, operate over 500,000 EV charge points by 2025, and use nature-based solutions to mitigate around 120 million tonnes of CO2 per year by 2030."
       },
       {
         "year": 2022,
         "scope1": {
-          "value": 51000000,
-          "unit": "tCO2e"
+          "value": 51000000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 7000000,
-          "unit": "tCO2e"
+          "value": 7000000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope1+2",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2016,
-            "baseEmissions": 83000000
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 6,
-            "targetYear": 2023,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 8,
-            "targetYear": 2023,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 9,
-            "targetYear": 2024,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 12,
-            "targetYear": 2024,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 9,
-            "targetYear": 2025,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 13,
-            "targetYear": 2025,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 20,
-            "targetYear": 2030,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 45,
-            "targetYear": 2035,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2016,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": 381300000000,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2016,
+          "baseEmissions": 83000000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 381300.0,
         "employees": 93000,
         "actionPlan": "Shell's Powering Progress strategy aims to become a net-zero emissions energy business by 2050. The company targets a 50% reduction in absolute Scope 1 and 2 emissions by 2030 (compared to 2016) and a reduction in net carbon intensity of energy products sold by 9-12% by 2024, 20% by 2030, 45% by 2035, and 100% by 2050. Shell is investing in lower-carbon energy including biofuels, hydrogen, electric vehicle charging, and renewable power. In 2022, Shell invested $4.3 billion in low-carbon energy solutions, an 89% increase from the previous year. The company has also set targets to eliminate routine flaring by 2025 and keep methane emissions intensity below 0.2% by 2025. Shell is working on biodiversity with net positive impact targets for new projects and nature-based solutions starting in 2021."
       },
       {
         "year": 2023,
         "scope1": {
-          "value": 50000000,
-          "unit": "tCO2e"
+          "value": 50000000.0,
+          "unit": "tCO₂e"
         },
         "scope2": {
-          "value": 7000000,
-          "unit": "tCO2e"
+          "value": 7000000.0,
+          "unit": "tCO₂e"
         },
         "assurance": true,
-        "targets": [
-          {
-            "type": "scope1+2",
-            "reductionPercent": 50,
-            "targetYear": 2030,
-            "baseYear": 2016,
-            "baseEmissions": 83000000
-          },
-          {
-            "type": "net_zero",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 9,
-            "targetYear": 2024,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 9,
-            "targetYear": 2025,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 15,
-            "targetYear": 2030,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": 100,
-            "targetYear": 2050,
-            "baseYear": 2016,
-            "baseEmissions": null
-          },
-          {
-            "type": "scope3",
-            "reductionPercent": 15,
-            "targetYear": 2030,
-            "baseYear": 2021,
-            "baseEmissions": 569000000
-          },
-          {
-            "type": "absolute",
-            "reductionPercent": 100,
-            "targetYear": 2025,
-            "baseYear": null,
-            "baseEmissions": null
-          },
-          {
-            "type": "intensity",
-            "reductionPercent": null,
-            "targetYear": 2030,
-            "baseYear": null,
-            "baseEmissions": null
-          }
-        ],
-        "revenue": null,
+        "target": {
+          "reductionPercent": 50.0,
+          "targetYear": 2030,
+          "baseYear": 2016,
+          "baseEmissions": 83000000.0,
+          "description": "50.0% reduction by 2030"
+        },
+        "revenue": 0,
         "employees": 103000,
         "actionPlan": "Shell's Powering Progress strategy aims to achieve net-zero emissions by 2050 through four pillars: generating shareholder value, achieving net-zero emissions, powering lives, and respecting nature. The company is reducing operational emissions (Scope 1 and 2) by improving energy efficiency, deploying renewable electricity, managing flaring and reducing methane emissions. Shell is transforming its portfolio by investing in low-carbon energy solutions ($5.6 billion in 2023) including biofuels, hydrogen, electric vehicle charging, and renewable power, while continuing to deliver oil and gas with lower emissions intensity. The company has set targets to reduce net carbon intensity of energy products by 15-20% by 2030, maintain methane emissions below 0.2%, eliminate routine flaring by 2025, and achieve a 15-20% reduction in customer emissions from oil products by 2030."
       }
-    ]
+    ],
+    "scores": {
+      "emission": 0.0,
+      "dataReliability": true,
+      "strategicDirection": {
+        "score": 67.5,
+        "explanation": "Specificity: Targets are well-defined with specific percentages and timelines, though some inconsistencies exist in net carbon intensity targets across reporting years and 'net basis' terminology reduces clarity. Measurability: Targets are highly quantified with clear base years, target years, and annual emissions reporting, though 'net basis' measurement introduces some ambiguity around actual versus offset reductions. Market alignment: While Shell's 2050 net-zero timeline matches Paris goals, the 50% reduction by 2030 on a 'net basis' and continued fossil fuel expansion are misaligned with 1.5°C pathways requiring absolute deep cuts and no new oil and gas development. Year-over-year progress: Strong year-over-year emissions reductions (16% decrease in Scope 1+2 from 2021 to 2023) and increasing low-carbon investments demonstrate solid progress, though 'net basis' accounting limits transparency on actual versus offset-based reductions."
+      },
+      "credibility": {
+        "score": 63.3,
+        "explanation": "Concreteness: Action plans include numerous specific initiatives with quantified targets and substantial investment commitments, though some implementation details and the heavy reliance on nature-based offsets reduce overall concreteness. Feasibility: While Shell has resources and capability for many initiatives, some targets like SAF production and nature-based solutions scale are highly ambitious, and the pace of transformation relative to total capital allocation raises feasibility concerns. Target support: Actions logically support targets with operational improvements and portfolio shifts, but heavy reliance on offsets for 'net' targets and insufficient detail on Scope 3 reductions indicate gaps between stated actions and achieving stated targets through actual emissions reductions."
+      },
+      "overall": 53
+    },
+    "conclusion": "Moderate ESG performance. Suitable for sustainability-linked financing with KPIs tied to emission reduction targets."
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "company_name": "Amazon",
+  "sector": "Technology/Retail",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": null,
+    "source_page": null
+  },
+  "scope_1_emissions": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "scope_2_emissions_market_based": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "external_assurance": {
+    "value": null,
+    "detail": null,
+    "source_page": null
+  },
+  "ghg_reduction_target": {
+    "target_value": "Net zero carbon by 2040",
+    "target_year": 2040,
+    "base_year": null,
+    "source_page": 14
+  },
+  "esg_action_plan_summary": {
+    "text": "Amazon is working toward net zero carbon by 2040 with a multifaceted decarbonization approach. The company is accelerating renewable energy adoption, aiming to power operations with 100% renewable energy by 2025, five years ahead of the original 2030 target, with 401 renewable energy projects announced. Amazon is decarbonizing delivery and logistics through electrification, including deploying electric vehicles (over 2,600 Rivian EVs and thousands of other EVs globally), and reducing packaging waste. The company has committed to becoming water positive by 2030 and is investing in circular economy initiatives including waste reduction, reuse, and recycling programs across operations.",
+    "source_pages": [
+      9,
+      14,
+      15,
+      16,
+      17,
+      22,
+      23,
+      26,
+      27,
+      29,
+      30,
+      35,
+      37
+    ]
+  },
+  "data_notes": "The report does not contain specific numerical values for revenue, total employees, Scope 1 emissions, or Scope 2 market-based emissions. The report mentions 90% of electricity consumed was from renewable sources (page 23), 401 renewable energy projects (page 22), and various operational metrics, but absolute GHG emissions figures are not disclosed in the provided pages. The 2025 renewable energy target and 2040 net zero target are clearly stated. No external assurance information was found in the report."
+}

@@ -1,0 +1,48 @@
+{
+  "company_name": "Coca Cola",
+  "sector": "Beverages",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": 38.7,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 10
+  },
+  "employees": {
+    "value": 79000,
+    "source_page": 76
+  },
+  "scope_1_emissions": {
+    "value": 1.61,
+    "unit": "MtCO2e",
+    "source_page": 74
+  },
+  "scope_2_emissions_market_based": {
+    "value": 3.56,
+    "unit": "MtCO2e",
+    "source_page": 74
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Ernst & Young LLP provided limited assurance over select sustainability metrics including GHG emissions (manufacturing activities, location-based method), lost time incident rate, water replenished, water use ratio, percent of recycled material in select packaging, collection rate for bottles and cans, global gender representation, and US ethnic/racial representation. The assurance covered The Coca-Cola Company and The Coca-Cola System depending on the indicator. The equivalent volume for 100% water replenishment rate (175 billion liters) was externally assured.",
+    "source_page": 80
+  },
+  "ghg_reduction_target": {
+    "target_value": "Reduce absolute greenhouse gas emissions by 25%",
+    "target_year": 2030,
+    "base_year": 2015,
+    "source_page": 7
+  },
+  "esg_action_plan_summary": {
+    "text": "The company's ESG strategy focuses on water leadership through a 2030 Water Security Strategy achieving 167% replenishment; World Without Waste packaging initiative targeting 100% recyclable packaging by 2025, 50% recycled content by 2030, and a new goal of 25% of beverages in reusable packaging by 2030; climate action with science-based targets to reduce absolute emissions 25% by 2030 and net zero ambition by 2050; sustainable agriculture for 12 priority ingredients with 61% sustainably sourced; human rights through supplier audits achieving 93% compliance; and diversity, equity, and inclusion with goals to mirror markets served by 2030.",
+    "source_pages": [
+      6,
+      7,
+      8,
+      9,
+      22,
+      32
+    ]
+  },
+  "data_notes": "The report covers The Coca-Cola Company and the broader Coca-Cola system (approximately 225 bottling partners). Some metrics apply only to The Coca-Cola Company while others cover the entire system, as indicated. Newly acquired entities (Costa, fairlife, BODYARMOR, CHI Limited) are excluded from some metrics. GHG emissions data uses both location-based and market-based methodologies; market-based figures account for renewable energy usage. Due to joint venture activities 2019-2021, certain brands may not be accounted for in some company-specific metrics."
+}

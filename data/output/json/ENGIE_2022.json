@@ -1,0 +1,56 @@
+{
+  "company_name": "ENGIE",
+  "sector": "Energy",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": 57.9,
+    "unit": "billion",
+    "currency": "EUR",
+    "source_page": 51
+  },
+  "employees": {
+    "value": 101504,
+    "source_page": 52
+  },
+  "scope_1_emissions": {
+    "value": 35.8,
+    "unit": "MtCO2e",
+    "source_page": 52
+  },
+  "scope_2_emissions_market_based": {
+    "value": 1.9,
+    "unit": "MtCO2e",
+    "source_page": 52
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Deloitte & Associ\u00e9s and Ernst & Young et Autres provided assurance. Moderate assurance (limited) was provided for indicators marked with one 'n' symbol, and reasonable assurance for indicators marked with 'nn' symbol. Assurance covered selected social, environmental, and health & safety indicators published in the integrated report. The assurance engagement was conducted in accordance with ISAE 3000 (revised) and French professional standards.",
+    "source_page": 50
+  },
+  "ghg_reduction_target": {
+    "target_value": "43 Mt CO2eq for energy production (scopes 1 and 3); Net Zero Carbon across all scopes",
+    "target_year": 2030,
+    "base_year": 2017,
+    "source_page": 21
+  },
+  "esg_action_plan_summary": {
+    "text": "ENGIE's ESG action plan centers on achieving Net Zero Carbon by 2045 following a 'well below 2\u00b0C' trajectory. The Group is accelerating investment in renewables, targeting 50 GW by 2025 and 80 GW by 2030, while phasing out coal by 2027 globally. ENGIE is developing renewable gases (biomethane and green hydrogen) with a target of 4 GW of green hydrogen production capacity by 2030. The company focuses on customer decarbonization, aiming to help customers avoid 45 Mt CO2eq by 2030, and supplier engagement with 100% of preferred suppliers certified or aligned with Science Based Targets by 2030. The plan includes strong commitments to diversity (50% women in management by 2030), health and safety, and biodiversity protection.",
+    "source_pages": [
+      8,
+      9,
+      10,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      26,
+      27,
+      28,
+      30,
+      31
+    ]
+  },
+  "data_notes": "Data excludes EQUANS, the disposal of which was finalized in 2022. Scope 1 and Scope 2 emissions are reported for 2021 data without EQUANS. The GHG reduction targets are certified by SBTi for a 2\u00b0C pathway, with ENGIE pursuing a more ambitious 'well below 2\u00b0C' trajectory. Revenue and employee figures are for fiscal year 2021, reported in the 2022 Integrated Report."
+}

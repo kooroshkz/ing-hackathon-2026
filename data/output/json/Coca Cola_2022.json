@@ -1,0 +1,58 @@
+{
+  "company_name": "The Coca-Cola Company",
+  "sector": "Beverages",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": 43.0,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 17
+  },
+  "employees": {
+    "value": 82500,
+    "source_page": 80
+  },
+  "scope_1_emissions": {
+    "value": 1.65,
+    "unit": "MtCO2e",
+    "source_page": 78
+  },
+  "scope_2_emissions_market_based": {
+    "value": 3.33,
+    "unit": "MtCO2e",
+    "source_page": 78
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Ernst & Young LLP provided limited assurance under AICPA attestation standards over select sustainability metrics (as indicated in the Independent Accountant's Review Report on page 86). Substantially all replenish data is internally validated and verified; the equivalent volume for 100% Replenish rate (182.9 Billion litres) is externally assured. Peer-reviewed methodologies were used to calculate volumetric benefits for externally assured data.",
+    "source_page": 69
+  },
+  "ghg_reduction_target": {
+    "target_value": "25% absolute reduction",
+    "target_year": 2030,
+    "base_year": 2015,
+    "source_page": 4
+  },
+  "esg_action_plan_summary": {
+    "text": "The Coca-Cola Company's 2030 Water Security Strategy focuses on achieving 100% regenerative water use across 175 high water-stress facilities, improving the health of 60 critical watersheds, and returning 2 trillion liters of water to nature and communities between 2021-2030 (page 8). The World Without Waste packaging strategy targets making 100% of packaging recyclable globally by 2025, using at least 50% recycled content in packaging by 2030, collecting and recycling a bottle or can for each one sold by 2030, and reducing virgin plastic from non-renewable sources by a cumulative 3 million metric tons between 2020-2025 (pages 7, 9, 36-37). Climate action includes reducing absolute GHG emissions by 25% by 2030 against a 2015 baseline with a net zero ambition by 2050, increasing renewable electricity usage (from 12% in 2021 to 21% in 2022), and engaging suppliers through initiatives like the Supplier Leadership on Climate Transition (pages 4, 9, 22). Sustainable agriculture efforts aim to source 100% of priority ingredients sustainably over time, with 64% achieved in 2022, guided by the Principles for Sustainable Agriculture introduced in 2021 (pages 7, 10). People and communities initiatives aspire to 50% women in global senior leadership by 2030 (39% in 2022), align U.S. race/ethnicity representation to census data across all job levels, and support economic empowerment programs across markets (pages 7, 10-11, 56-62).",
+    "source_pages": [
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      22,
+      36,
+      37,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ]
+  },
+  "data_notes": "Reporting scope: The Coca-Cola Company and the Coca-Cola system (company and bottling partners), as applicable. Some sustainability goals are dependent on actions of bottling partners, suppliers and third parties outside direct control (page 69). Manufacturing emissions reported in Business & Sustainability report represent Coca-Cola system manufacturing emissions including both company operational control and franchise bottler emissions; CDP reporting follows operational control approach categorizing franchise bottler emissions as Scope 3 (page 78). The 7% reduction in absolute emissions since 2015 is calculated using market-based method and includes purchased renewable electricity (page 9). Achievement of certain sustainability goals dependent on bottling partners and third-party actions (page 69)."
+}

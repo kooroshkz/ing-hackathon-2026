@@ -1,0 +1,52 @@
+{
+  "company_name": "ENGIE",
+  "sector": "Energy / Utilities",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": 55.8,
+    "unit": "billion",
+    "currency": "EUR",
+    "source_page": 52
+  },
+  "employees": {
+    "value": 172703,
+    "source_page": 4
+  },
+  "scope_1_emissions": {
+    "value": 38.6,
+    "unit": "MtCO2e",
+    "source_page": 56
+  },
+  "scope_2_emissions_market_based": {
+    "value": 2.3,
+    "unit": "MtCO2e",
+    "source_page": 56
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Assurance provided by Deloitte & Associ\u00e9s and Ernst & Young et Autres. Reasonable assurance provided on selected social, health and safety, societal, and environmental indicators identified by n n in the report. Limited assurance provided on additional selected indicators identified by n. Assurance covers data preparation in accordance with the Group's Reporting Criteria. Specific indicators and scope of assurance detailed in the report on page 54.",
+    "source_page": 54
+  },
+  "ghg_reduction_target": {
+    "target_value": "52% reduction in scope 1-specific CO2 emissions for energy production compared to 2012; Net Zero Carbon by 2045 for all scopes",
+    "target_year": 2045,
+    "base_year": 2012,
+    "source_page": 10
+  },
+  "esg_action_plan_summary": {
+    "text": "ENGIE has refocused its strategy on renewables and energy solutions to accelerate the transition to a carbon-neutral economy. The Group aims to achieve Net Zero Carbon by 2045 for all scopes and has set ambitious interim targets, including a 52% reduction in CO2 emissions from energy production compared to 2012, withdrawing from coal by 2027, and increasing renewable capacity to 80 GW by 2030. ENGIE has committed to helping customers avoid 45 Mt of CO2 emissions by 2030 and achieving 100% gender parity in management by 2030. The strategy includes significant investments in renewables, green gases, decentralized networks, and sustainable finance, while ensuring a just transition and strong stakeholder dialogue.",
+    "source_pages": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      40,
+      41,
+      42
+    ]
+  },
+  "data_notes": "All GHG emissions data refer to market-based Scope 2 where specified. 2019 GHG data restated for steel gases emissions. The report includes both 2020 results and forward-looking 2030 targets. Revenue, employees, and emissions data are for 2020. Scope 1 emissions include energy production (36.4 Mt CO2e) and other sources. External assurance was partial, covering selected indicators with different levels of assurance (reasonable vs. limited). GHG reduction target includes both the 2012 baseline for energy production and the new Net Zero Carbon 2045 commitment."
+}

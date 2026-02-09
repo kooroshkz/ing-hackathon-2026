@@ -1,0 +1,53 @@
+{
+  "company_name": "Amazon",
+  "sector": "E-commerce, Cloud Computing, Consumer Goods, Food and Beverage, Logistics",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 1500000,
+    "source_page": 3
+  },
+  "scope_1_emissions": {
+    "value": 14.27,
+    "unit": "MtCO2e",
+    "source_page": 11
+  },
+  "scope_2_emissions_market_based": {
+    "value": 2.79,
+    "unit": "MtCO2e",
+    "source_page": 11
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Amazon assures carbon and renewable energy data. Assurance statements provided for: Amazon Scopes 1 and 2, Amazon Scope 3, Amazon Renewable Energy, and Devices Renewable Energy. Links provided on page 96.",
+    "source_page": 96
+  },
+  "ghg_reduction_target": {
+    "target_value": "Net-zero carbon emissions",
+    "target_year": 2040,
+    "base_year": null,
+    "source_page": 3
+  },
+  "esg_action_plan_summary": {
+    "text": "Amazon committed to The Climate Pledge to reach net-zero carbon emissions by 2040, 10 years ahead of the Paris Agreement. The company achieved 100% renewable energy matching for global operations in 2023, seven years ahead of its 2030 goal. Amazon is decarbonizing its transportation network with over 19,000 electric delivery vans deployed and regionalizing its U.S. operations to reduce miles traveled. The company invests in breakthrough technologies through The Climate Pledge Fund and supports suppliers in decarbonization through the Amazon Sustainability Exchange. Amazon also focuses on waste reduction, packaging optimization, water stewardship, and community impact initiatives including affordable housing and education programs.",
+    "source_pages": [
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      69,
+      70,
+      71
+    ]
+  },
+  "data_notes": "Revenue data not found in the report. Employees described as 'approximately 1.5 million full- and part-time employees worldwide.' Scope 1 includes fossil fuels and refrigerants. Scope 2 and 3 calculated using market-based method. Carbon footprint data also available in table on page 11 showing MMT CO2e values."
+}

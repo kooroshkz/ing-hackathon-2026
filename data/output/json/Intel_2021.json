@@ -1,0 +1,51 @@
+{
+  "company_name": "Intel",
+  "sector": "Semiconductors",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": 79.0,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 17
+  },
+  "employees": {
+    "value": 121100,
+    "source_page": 90
+  },
+  "scope_1_emissions": {
+    "value": 2.18,
+    "unit": "MtCO2e",
+    "source_page": 91
+  },
+  "scope_2_emissions_market_based": {
+    "value": 1.09,
+    "unit": "MtCO2e",
+    "source_page": 70
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Apex Companies LLC provided limited assurance for selected environmental, safety, supplier, and diversity data for calendar year 2021. Assurance covered: Global GHG emissions (Scope 1, Scope 2 location-based and market-based, and Scope 3 Category 5), renewable energy percentage, water conservation, energy conservation, number of RBA VAP supplier audits, priority/major findings by category for RBA VAP supplier audits, recordable injury and illness rate, CTD cases as percent of total cases, percent of underrepresented minorities in senior leadership, percent of women in senior leadership, global employee turnover rate, volunteer hours, charitable contributions methodology, and supplier diversity spend.",
+    "source_page": 89
+  },
+  "ghg_reduction_target": {
+    "target_value": "Net-zero greenhouse gas emissions across operations by 2040; 10% reduction in absolute Scope 1 and 2 GHG emissions",
+    "target_year": 2040,
+    "base_year": 2019,
+    "source_page": 3
+  },
+  "esg_action_plan_summary": {
+    "text": "Intel's 2030 RISE strategy focuses on being responsible, inclusive, sustainable, and enabling. Key initiatives include achieving net-zero greenhouse gas emissions in operations by 2040, reaching net positive water use globally (achieved 99% progress with net positive in US, India, and Costa Rica), implementing zero waste to landfill goals, doubling diverse supplier spending to $2 billion annually, increasing representation of women and underrepresented minorities in leadership, and delivering 10 million employee volunteer hours. Intel is investing significantly in manufacturing expansion while committing to reduce environmental impact through renewable energy (80% globally in 2021), conservation projects, and circular economy strategies.",
+    "source_pages": [
+      3,
+      5,
+      7,
+      8,
+      68,
+      69,
+      72,
+      73,
+      74
+    ]
+  },
+  "data_notes": "Financial data and employee counts are as of fiscal year end December 26, 2021. Scope 1 emissions data on page 91 shows 2.18 MtCO2e. Scope 2 market-based emissions calculated from page 70 total of 3.27 MtCO2e (Scope 1+2) minus 2.18 MtCO2e Scope 1 = 1.09 MtCO2e. The GHG reduction target includes both a net-zero by 2040 goal and a 10% absolute reduction goal for Scope 1 and 2 emissions versus 2019 baseline."
+}

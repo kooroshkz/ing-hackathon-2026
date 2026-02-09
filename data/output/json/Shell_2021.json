@@ -1,0 +1,50 @@
+{
+  "company_name": "Shell",
+  "sector": "Oil and Gas",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 82000,
+    "source_page": 83
+  },
+  "scope_1_emissions": {
+    "value": 60,
+    "unit": "MtCO2e",
+    "source_page": 24
+  },
+  "scope_2_emissions_market_based": {
+    "value": 8,
+    "unit": "MtCO2e",
+    "source_page": 24
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "LRQA Limited provided limited assurance on net carbon intensity (measured and reported using the Net Carbon Footprint methodology), Scope 1 and Scope 2 greenhouse gas emissions data under operational control for 2021, and Scope 3 greenhouse gas emissions from energy products included in net carbon intensity. Limited assurance means nothing has come to the auditor's attention that would indicate that the greenhouse gas data and information as presented in the Greenhouse Gas Assertion were not materially correct.",
+    "source_page": 65
+  },
+  "ghg_reduction_target": {
+    "target_value": "50% reduction in Scope 1 and 2 absolute emissions from 2016 levels on a net basis",
+    "target_year": 2030,
+    "base_year": 2016,
+    "source_page": 21
+  },
+  "esg_action_plan_summary": {
+    "text": "Shell's Powering Progress strategy focuses on accelerating the transition to net-zero emissions by 2050, in step with society. Key actions include reducing Scope 1 and 2 absolute emissions by 50% by 2030 (compared to 2016), reducing net carbon intensity by targets of 3-4% by 2022, 6-8% by 2023, 20% by 2030, 45% by 2035, and 100% by 2050 (all vs. 2016). The strategy encompasses achieving net-zero emissions, respecting nature (biodiversity, water conservation, circular economy, and waste reduction), powering lives (access to energy, diversity and inclusion), and generating shareholder value. Shell aims to increase power sales to 560 TWh by 2030, produce around 2 million tonnes of sustainable aviation fuel annually by 2025, operate over 500,000 EV charge points by 2025, and use nature-based solutions to mitigate around 120 million tonnes of CO2 per year by 2030.",
+    "source_pages": [
+      4,
+      5,
+      21,
+      22,
+      23,
+      32,
+      67,
+      68
+    ]
+  },
+  "data_notes": "Revenue data not found in the Sustainability Report 2021. Employees figure is 82,000 (thousands) as stated on page 83. Scope 1 and 2 emissions are reported under operational control. Scope 2 figure is market-based. The assurance is limited assurance covering net carbon intensity, Scope 1, Scope 2, and Scope 3 emissions from energy products included in NCI. GHG emissions are expressed in million tonnes CO2 equivalent (MtCO2e). Total Scope 1 emissions for 2021 were 60 million tonnes CO2e, and market-based Scope 2 emissions were 8 million tonnes CO2e, representing an 18% reduction from 2016 combined levels."
+}

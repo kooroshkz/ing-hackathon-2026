@@ -1,0 +1,46 @@
+{
+  "company_name": "Nestle",
+  "sector": "Food and Beverage",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": 87.1,
+    "unit": "billion",
+    "currency": "CHF",
+    "source_page": 4
+  },
+  "employees": {
+    "value": 276000,
+    "source_page": 4
+  },
+  "scope_1_emissions": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "scope_2_emissions_market_based": {
+    "value": null,
+    "unit": null,
+    "source_page": null
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Bureau Veritas has long provided independent assurance of the information included in this report. EY has also provided independent assurance of selected key performance indicators (KPIs), as shown in the performance summary. The EY limited assurance report and conclusion can be found at www.nestle.com/assurance-statement",
+    "source_page": 2
+  },
+  "ghg_reduction_target": {
+    "target_value": "50% reduction by 2030, net zero by 2050",
+    "target_year": 2050,
+    "base_year": 2018,
+    "source_page": 2
+  },
+  "esg_action_plan_summary": {
+    "text": "Nestl\u00e9 is advancing regenerative food systems at scale to protect, renew and restore natural resources while improving farmer livelihoods and community well-being. The company committed CHF 1.2 billion by 2025 to invest in regenerative agriculture practices and aims to source 50% of key ingredients through such methods by 2030. This contributes to the ambition to halve greenhouse gas emissions by 2030 and reach net zero by 2050. In December 2021, Nestl\u00e9 released its Human Rights Framework and Roadmap to enhance due diligence and address salient human rights issues. The company is also working to eliminate deforestation in primary supply chains by 2022 and in coffee and cocoa by 2025.",
+    "source_pages": [
+      2,
+      5,
+      6,
+      7
+    ]
+  },
+  "data_notes": "Scope 1 and Scope 2 emissions data are not explicitly broken down in the provided pages. The report mentions 4.0 million tonnes of GHG reductions achieved through Nestl\u00e9 projects since 2018 and additional removals initiated in 2021, but does not provide separate Scope 1 and market-based Scope 2 emissions figures."
+}

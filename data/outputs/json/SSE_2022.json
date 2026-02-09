@@ -1,0 +1,50 @@
+{
+  "company_name": "SSE",
+  "sector": "Electric Utilities / Energy",
+  "reporting_year": 2022,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 11000,
+    "source_page": 2
+  },
+  "scope_1_emissions": {
+    "value": 5.75,
+    "unit": "MtCO2e",
+    "source_page": 23
+  },
+  "scope_2_emissions_market_based": {
+    "value": 0.49,
+    "unit": "MtCO2e",
+    "source_page": 27
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "External independent assurance was provided for Scope 1 and 2 GHG emissions and water data. Limited assurance opinion is provided on page 104 (as stated on page 2). Scope 1 GHG intensity data for 2021/22 was subject to external independent assurance in 2022 (page 24).",
+    "source_page": 2
+  },
+  "ghg_reduction_target": {
+    "target_value": "Reduce Scope 1 carbon intensity by 80% by 2030, compared to 2017/18 levels, to 61gCO2e/kWh. Net zero for scope 1 and 2 emissions by 2040. Net zero for all scope 3 emissions by 2050.",
+    "target_year": 2030,
+    "base_year": 2017,
+    "source_page": 23
+  },
+  "esg_action_plan_summary": {
+    "text": "SSE's Net Zero Transition Plan, published in March 2022, sets out targets and actions to achieve net zero ambitions, including science-based targets aligned to a 1.5\u00b0C pathway. The plan involves accelerating renewables growth, building network infrastructure for net zero, developing low-carbon thermal generation with carbon capture and storage and hydrogen, and championing a fair and just transition. SSE's 2030 Goals include cutting carbon intensity by 80%, increasing renewable energy output fivefold, enabling low-carbon generation and demand, and championing fair work, fair tax, and sharing economic value. The company is investing \u00a312.5bn between 2021-2026 in net zero infrastructure.",
+    "source_pages": [
+      3,
+      8,
+      9,
+      10,
+      22,
+      23,
+      25,
+      26
+    ]
+  },
+  "data_notes": "The report covers the period 1 April 2021 to 31 March 2022. Revenue data was not found in the provided excerpt. Scope 1 and 2 emissions are reported as combined 6.24 MtCO2e on page 27, with scope 1 at 5.75 MtCO2e on page 23. Scope 2 is calculated as the difference (0.49 MtCO2e). External assurance covered GHG and water data. The report reflects structural changes including disposal of Contracting and Rail business, formation of NEOS Networks joint venture, and sale of stake in SGN."
+}
