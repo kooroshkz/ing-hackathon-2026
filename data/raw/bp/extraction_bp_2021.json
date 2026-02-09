@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "BP",
+    "report_year": 2021,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2021/annual_report.pdf",
+    "pdf_size_mb": 10.91,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:39:37.492509+00:00",
+    "extraction_duration_seconds": 49.2,
+    "prompt_tokens": 53753,
+    "completion_tokens": 877
+  },
+  "extracted_data": {
+    "reporting_year": 2021,
+    "scope_1_emissions": {
+      "value": 33.2,
+      "unit": "MtCO2e",
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 33.2MtCO2e in 2021",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 2.4,
+      "unit": "MtCO2e",
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "Scope 2 (indirect) emissions decreased by 1.4MtCO2e, to 2.4MtCO2e in 2021",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 57,
+        "section_title": "Independent assurance statement by Deloitte LLP",
+        "source_type": "text",
+        "exact_quote": "We have provided independent limited assurance, in accordance with the International Standard for Assurance Engagements",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "50% reduction",
+          "target_year": 2030,
+          "base_year": 2019
+        }
+      ],
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "We\u2019re targeting a 20% reduction in our aim 1 operational emissions by 2025 and will aim for a 50% reduction by 2030 against our 2019 baseline.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+      "source": {
+        "page_number": 26,
+        "section_title": "More $ for new energies",
+        "source_type": "text",
+        "exact_quote": "As we continue towards our net zero ambition, we target increasing our low carbon investment to $3-4 billion per year in 2025",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2020,
+        "value": 41.7,
+        "unit": "MtCO2e",
+        "source": {
+          "page_number": 22,
+          "section_title": "Net zero operations",
+          "source_type": "text",
+          "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 33.2MtCO2e in 2021, a decrease of 20% from 41.7MtCO2e in 2020.",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2020,
+        "value": 3.8,
+        "unit": "MtCO2e",
+        "source": {
+          "page_number": 22,
+          "section_title": "Net zero operations",
+          "source_type": "text",
+          "exact_quote": "Scope 2 (indirect) emissions decreased by 1.4MtCO2e, to 2.4MtCO2e in 2021, a 37% reduction compared with 2020.",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

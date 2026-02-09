@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "ENGIE",
+    "report_year": 2021,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/ENGIE/2021/annual_report.pdf",
+    "pdf_size_mb": 3.86,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:46:18.777124+00:00",
+    "extraction_duration_seconds": 67.7,
+    "prompt_tokens": 41809,
+    "completion_tokens": 804
+  },
+  "extracted_data": {
+    "reporting_year": 2021,
+    "scope_1_emissions": {
+      "value": 38.6,
+      "unit": "mt CO2 eq",
+      "source": {
+        "page_number": 56,
+        "section_title": "Environmental indicators",
+        "source_type": "table",
+        "exact_quote": "Total GHG emissions \u2013 Scope 1 (mt CO2 eq) 57.2 46.2 38.6",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 2.3,
+      "unit": "mt CO2 eq",
+      "source": {
+        "page_number": 56,
+        "section_title": "Environmental indicators",
+        "source_type": "table",
+        "exact_quote": "Total GHG emissions \u2013 Scope 2 (mt CO2 eq) 2.9 2.5 2.3",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 54,
+        "section_title": "Statutory Auditors\u2019 Assurance Report",
+        "source_type": "text",
+        "exact_quote": "we performed a review with the aim of providing limited and reasonable assurance",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "Net Zero Carbon by 2045",
+          "target_year": 2045,
+          "base_year": null
+        }
+      ],
+      "source": {
+        "page_number": 10,
+        "section_title": "Moving Toward Net Zero Carbon by 2045",
+        "source_type": "text",
+        "exact_quote": "Achieving carbon neutrality by 2045",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Accelerating growth in renewables and networks, focusing on decarbonization and energy efficiency.",
+      "source": {
+        "page_number": 50,
+        "section_title": "Promoting Sustainable and Responsible Financing",
+        "source_type": "text",
+        "exact_quote": "the Group pursued its strategy of sustained value creation shared with its shareholders through the increased use of green finance and responsible investment",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2019,
+        "value": 46.2,
+        "unit": "mt CO2 eq",
+        "source": {
+          "page_number": 56,
+          "section_title": "Environmental indicators",
+          "source_type": "table",
+          "exact_quote": "Total GHG emissions \u2013 Scope 1 (mt CO2 eq) 57.2 46.2 38.6",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2019,
+        "value": 2.5,
+        "unit": "mt CO2 eq",
+        "source": {
+          "page_number": 56,
+          "section_title": "Environmental indicators",
+          "source_type": "table",
+          "exact_quote": "Total GHG emissions \u2013 Scope 2 (mt CO2 eq) 2.9 2.5 2.3",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

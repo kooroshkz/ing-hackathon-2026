@@ -1,0 +1,247 @@
+{
+  "cross_verification_metadata": {
+    "company": "Intel",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.380186+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2019": {
+        "status": "mismatch",
+        "description": "MISMATCH: 3 conflicting value(s) found for scope_1_emissions in 2019. This needs investigation.",
+        "entries": [
+          {
+            "value": 2880000,
+            "unit": "tCO2e",
+            "normalized": 2880000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 69,
+            "exact_quote": "Our combined Scope 1 and Scope 2 GHG emissions in 2019 were 2.88 million metric tons of CO2e.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2021/annual_report.pdf"
+          },
+          {
+            "value": 1610000,
+            "unit": "tCO2e",
+            "normalized": 1610000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 71,
+            "exact_quote": "Our combined Scope 1 and Scope 2 GHG emissions in 2019 were 1.61 million metric tons of carbon dioxide equivalent (CO2e).",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2022/annual_report.pdf"
+          },
+          {
+            "value": 1570000,
+            "unit": "tCO2e",
+            "normalized": 1570000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 75,
+            "exact_quote": "Our combined Scope 1 and Scope 2 GHG emissions in 2019 were approximately 1.57 million metric tons of carbon dioxide equivalent (CO2e).",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2021,
+              "source_type": "historical",
+              "value": 2880000,
+              "unit": "tCO2e",
+              "page": 69,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2021/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 1610000,
+              "unit": "tCO2e",
+              "page": 71,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2022/annual_report.pdf"
+            },
+            "difference_percent": 44.1
+          },
+          {
+            "report_a": {
+              "source_report_year": 2021,
+              "source_type": "historical",
+              "value": 2880000,
+              "unit": "tCO2e",
+              "page": 69,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2021/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 1570000,
+              "unit": "tCO2e",
+              "page": 75,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2023/annual_report.pdf"
+            },
+            "difference_percent": 45.49
+          },
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 1610000,
+              "unit": "tCO2e",
+              "page": 71,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 1570000,
+              "unit": "tCO2e",
+              "page": 75,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2023/annual_report.pdf"
+            },
+            "difference_percent": 2.48
+          }
+        ]
+      },
+      "2021": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 2181000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 2181000,
+            "unit": "tCO2e",
+            "normalized": 2181000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 70,
+            "exact_quote": "Scope 1 (Direct) Emissions 2,181,000",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2022": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2022 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 1190900,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 1190900,
+            "unit": "tCO2e",
+            "normalized": 1190900.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 109,
+            "exact_quote": "Scope 1 (Direct) Emissions 1,190,900",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2022/annual_report.pdf"
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 845000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 845000,
+            "unit": "tCO2e",
+            "normalized": 845000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 116,
+            "exact_quote": "Scope 1 (Direct) Emissions 845,000 Manufacturing process, on-site fuel combustion, refrigerants, on-site fleet/air travel.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2019": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 1300000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 1300000,
+            "unit": "tCO2e",
+            "normalized": 1300000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 69,
+            "exact_quote": "Scope 2 (Electricity \u2013 Market Based) 1.30",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 1093000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 1093000,
+            "unit": "tCO2e",
+            "normalized": 1093000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 70,
+            "exact_quote": "Scope 2 (Indirect, Electricity) 1,093,000 Market-based method",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2022": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2022 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 347600,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 347600,
+            "unit": "tCO2e",
+            "normalized": 347600.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 109,
+            "exact_quote": "Scope 2 (Indirect, Electricity) 347,600 Market-based method",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2022/annual_report.pdf"
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 47800,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 47800,
+            "unit": "tCO2e",
+            "normalized": 47800.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 116,
+            "exact_quote": "Scope 2 (Indirect, Electricity) 47,800 Market-based method; includes renewable electricity purchases.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 0,
+    "mismatches": 1,
+    "unverified": 7,
+    "no_data": 0,
+    "cross_verification_rate": 0.0,
+    "has_contradictions": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "Amazon",
+    "report_year": 2023,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2023/annual_report.pdf",
+    "pdf_size_mb": 15.02,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:38:48.202389+00:00",
+    "extraction_duration_seconds": 57.9,
+    "prompt_tokens": 102213,
+    "completion_tokens": 809
+  },
+  "extracted_data": {
+    "reporting_year": 2023,
+    "scope_1_emissions": {
+      "value": 14270000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 11,
+        "section_title": "Our Progress",
+        "source_type": "table",
+        "exact_quote": "Emissions from Direct Operations (Scope 1) 5.76 9.62 12.11 13.32 14.27 7%",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 2790000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 11,
+        "section_title": "Our Progress",
+        "source_type": "table",
+        "exact_quote": "Emissions from Purchased Electricity (Scope 2)* 5.50 5.27 4.07 3.14 2.79 -11%",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 96,
+        "section_title": "Assurance Statements",
+        "source_type": "text",
+        "exact_quote": "Amazon assures carbon and renewable energy data. Please see our 2023 assurance statements...",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "Net-zero carbon emissions",
+          "target_year": 2040,
+          "base_year": null
+        }
+      ],
+      "source": {
+        "page_number": 9,
+        "section_title": "Carbon",
+        "source_type": "text",
+        "exact_quote": "Goal Reach net-zero carbon emissions by 2040\u201410 years ahead of the Paris Agreement",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+      "source": {
+        "page_number": 10,
+        "section_title": "Our Approach",
+        "source_type": "text",
+        "exact_quote": "We focus on four crosscutting initiatives to decarbonize our business...",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2022,
+        "value": 13320000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 11,
+          "section_title": "Our Progress",
+          "source_type": "table",
+          "exact_quote": "Emissions from Direct Operations (Scope 1) 5.76 9.62 12.11 13.32 14.27 7%",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2022,
+        "value": 3140000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 11,
+          "section_title": "Our Progress",
+          "source_type": "table",
+          "exact_quote": "Emissions from Purchased Electricity (Scope 2)* 5.50 5.27 4.07 3.14 2.79 -11%",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

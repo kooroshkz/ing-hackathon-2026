@@ -1,0 +1,286 @@
+{
+  "cross_verification_metadata": {
+    "company": "SSE",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.385718+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 8.26,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 8.26,
+            "unit": "MtCO2e",
+            "normalized": 8260000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 98,
+            "exact_quote": "Scope 1 emissions 8.26 MtCO2e",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "mismatch",
+        "description": "MISMATCH: 2 conflicting value(s) found for scope_1_emissions in 2021. This needs investigation.",
+        "entries": [
+          {
+            "value": 7.1,
+            "unit": "MtCO2e",
+            "normalized": 7100000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 98,
+            "exact_quote": "Scope 1 emissions 7.10 MtCO2e",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2021/annual_report.pdf"
+          },
+          {
+            "value": 6240000,
+            "unit": "tCO2e",
+            "normalized": 6240000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 24,
+            "exact_quote": "Scope 1 and 2 emissions 6.24",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+          },
+          {
+            "value": 7.1,
+            "unit": "MtCO2e",
+            "normalized": 7100000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 16,
+            "exact_quote": "2020/21 7.10 (C)",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2021,
+              "source_type": "primary",
+              "value": 7.1,
+              "unit": "MtCO2e",
+              "page": 98,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2021/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 6240000,
+              "unit": "tCO2e",
+              "page": 24,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+            },
+            "difference_percent": 12.11
+          },
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 6240000,
+              "unit": "tCO2e",
+              "page": 24,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 7.1,
+              "unit": "MtCO2e",
+              "page": 16,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2023/annual_report.pdf"
+            },
+            "difference_percent": 12.11
+          }
+        ]
+      },
+      "2022": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2022 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 5750000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 5750000,
+            "unit": "tCO2e",
+            "normalized": 5750000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 104,
+            "exact_quote": "Scope 1 carbon emissions mtCO2e 5.75",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 6.08,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 6.08,
+            "unit": "MtCO2e",
+            "normalized": 6080000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 16,
+            "exact_quote": "Scope 1 GHG emissions 6.08 (A)",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 0.64,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 0.64,
+            "unit": "MtCO2e",
+            "normalized": 640000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 98,
+            "exact_quote": "Scope 2 emissions 0.64 MtCO2e",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "mismatch",
+        "description": "MISMATCH: 2 conflicting value(s) found for scope_2_emissions_market_based in 2021. This needs investigation.",
+        "entries": [
+          {
+            "value": 0.54,
+            "unit": "MtCO2e",
+            "normalized": 540000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 98,
+            "exact_quote": "Scope 2 emissions 0.54 MtCO2e",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2021/annual_report.pdf"
+          },
+          {
+            "value": 2290000,
+            "unit": "tCO2e",
+            "normalized": 2290000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 24,
+            "exact_quote": "GHG emissions from gas sold (scope 3 carbon emissions) 2.29",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+          },
+          {
+            "value": 0.54,
+            "unit": "MtCO2e",
+            "normalized": 540000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 16,
+            "exact_quote": "2020/21 0.54 (C)",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2021,
+              "source_type": "primary",
+              "value": 0.54,
+              "unit": "MtCO2e",
+              "page": 98,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2021/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 2290000,
+              "unit": "tCO2e",
+              "page": 24,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+            },
+            "difference_percent": 76.42
+          },
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 2290000,
+              "unit": "tCO2e",
+              "page": 24,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 0.54,
+              "unit": "MtCO2e",
+              "page": 16,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2023/annual_report.pdf"
+            },
+            "difference_percent": 76.42
+          }
+        ]
+      },
+      "2022": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2022 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 490000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 490000,
+            "unit": "tCO2e",
+            "normalized": 490000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 104,
+            "exact_quote": "Scope 2 carbon emissions mtCO2e 0.49",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf"
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 0.44,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 0.44,
+            "unit": "MtCO2e",
+            "normalized": 440000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 16,
+            "exact_quote": "Scope 2 GHG emissions 0.44 (A)",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 0,
+    "mismatches": 2,
+    "unverified": 6,
+    "no_data": 0,
+    "cross_verification_rate": 0.0,
+    "has_contradictions": true
+  }
+}

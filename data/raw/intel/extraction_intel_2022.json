@@ -1,0 +1,99 @@
+{
+  "extraction_metadata": {
+    "company": "Intel",
+    "report_year": 2022,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Intel/2022/annual_report.pdf",
+    "pdf_size_mb": 11.48,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:51:45.615251+00:00",
+    "extraction_duration_seconds": 87.9,
+    "prompt_tokens": 102665,
+    "completion_tokens": 836
+  },
+  "extracted_data": {
+    "reporting_year": 2022,
+    "scope_1_emissions": {
+      "value": 1190900,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 109,
+        "section_title": "2022 Scope 1 and Scope 2 Greenhouse Gas Inventory by Location",
+        "source_type": "table",
+        "exact_quote": "Scope 1 (Direct) Emissions 1,190,900",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 347600,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 109,
+        "section_title": "2022 Scope 1 and Scope 2 Greenhouse Gas Inventory by Location",
+        "source_type": "table",
+        "exact_quote": "Scope 2 (Indirect, Electricity) 347,600 Market-based method",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 96,
+        "section_title": "Independent Limited Assurance Statement",
+        "source_type": "text",
+        "exact_quote": "Apex Companies, LLC (Apex) has been engaged by Intel Corporation (Intel) to provide limited assurance of its selected environmental, safety, supplier, and diversity data.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "10% reduction in absolute Scope 1 and 2 GHG emissions",
+          "target_year": 2030,
+          "base_year": 2019
+        },
+        {
+          "target": "Net-zero Scope 1 and 2 GHG emissions",
+          "target_year": 2040,
+          "base_year": null
+        }
+      ],
+      "source": {
+        "page_number": 71,
+        "section_title": "2030 and 2040 Goals: Net-Zero Scope 1 and 2 GHG Emissions",
+        "source_type": "text",
+        "exact_quote": "Achieve a 10% reduction in our absolute Scope 1 and 2 GHG emissions by 2030 and reach net-zero Scope 1 and 2 GHG emissions by 2040.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Intel aims to achieve net-zero GHG emissions by 2040 through significant innovation and investment, collaborating with the industry to achieve this critical mission.",
+      "source": {
+        "page_number": 72,
+        "section_title": "Sustainable Manufacturing",
+        "source_type": "text",
+        "exact_quote": "Intel has been a leader in sustainability results for decades. With leadership comes responsibility. We\u2019re now raising the bar and entering an exciting era to achieve net-zero GHG emissions across our operations by 2040.",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2019,
+        "value": 1610000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 71,
+          "section_title": "Scope 1 + 2 GHG Emissions",
+          "source_type": "text",
+          "exact_quote": "Our combined Scope 1 and Scope 2 GHG emissions in 2019 were 1.61 million metric tons of carbon dioxide equivalent (CO2e).",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

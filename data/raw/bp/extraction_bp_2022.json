@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "BP",
+    "report_year": 2022,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2022/annual_report.pdf",
+    "pdf_size_mb": 11.07,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:40:34.670131+00:00",
+    "extraction_duration_seconds": 57.1,
+    "prompt_tokens": 63109,
+    "completion_tokens": 853
+  },
+  "extracted_data": {
+    "reporting_year": 2022,
+    "scope_1_emissions": {
+      "value": 30.4,
+      "unit": "MtCO2e",
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 30.4MtCO2e",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 1.5,
+      "unit": "MtCO2e",
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "Scope 2 (indirect) emissions decreased by 0.9MtCO2e, to 1.5MtCO2e",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 61,
+        "section_title": "Assurance statement",
+        "source_type": "text",
+        "exact_quote": "We ask Deloitte to provide limited external assurance for several key sustainability metrics",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "50% reduction",
+          "target_year": 2030,
+          "base_year": 2019
+        }
+      ],
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "We are targeting a 20% reduction in our aim 1 operational emissions by 2025 and will aim for a 50% reduction by 2030",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Implementing energy efficiency measures, electrifying facilities, reducing flaring and venting, and managing methane.",
+      "source": {
+        "page_number": 22,
+        "section_title": "Net zero operations",
+        "source_type": "text",
+        "exact_quote": "We are implementing energy efficiency measures, electrifying our centralized facilities, reducing flaring and venting, and managing methane across our operations.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2021,
+        "value": 33.2,
+        "unit": "MtCO2e",
+        "source": {
+          "page_number": 22,
+          "section_title": "Net zero operations",
+          "source_type": "text",
+          "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 30.4MtCO2e \u2013 a decrease of 8% from 33.2MtCO2e in 2021.",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2021,
+        "value": 2.4,
+        "unit": "MtCO2e",
+        "source": {
+          "page_number": 22,
+          "section_title": "Net zero operations",
+          "source_type": "text",
+          "exact_quote": "Scope 2 (indirect) emissions decreased by 0.9MtCO2e, to 1.5MtCO2e, a 38% reduction compared with 2021.",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

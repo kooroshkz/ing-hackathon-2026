@@ -1,0 +1,232 @@
+{
+  "cross_verification_metadata": {
+    "company": "Amazon",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.364640+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 9620000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 9620000,
+            "unit": "tCO2e",
+            "normalized": 9620000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 97,
+            "exact_quote": "Emissions from Direct Operations (Scope 1) 9.62",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.97), historical from 2022 report (p.12)",
+        "value": 12110000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 12110000,
+            "unit": "tCO2e",
+            "normalized": 12110000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 97,
+            "exact_quote": "Emissions from Direct Operations (Scope 1) 12.11",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2021/annual_report.pdf"
+          },
+          {
+            "value": 12.11,
+            "unit": "MMT CO2e",
+            "normalized": 12110000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 12,
+            "exact_quote": "Emissions from Direct Operations (Scope 1) 5.76 9.62 12.11 13.40 11%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2022 report (p.12), historical from 2023 report (p.11)",
+        "value": 13.4,
+        "unit": "MMT CO2e",
+        "entries": [
+          {
+            "value": 13.4,
+            "unit": "MMT CO2e",
+            "normalized": 13400000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 12,
+            "exact_quote": "Emissions from Direct Operations (Scope 1) 5.76 9.62 12.11 13.40 11%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2022/annual_report.pdf"
+          },
+          {
+            "value": 13320000,
+            "unit": "tCO2e",
+            "normalized": 13320000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 11,
+            "exact_quote": "Emissions from Direct Operations (Scope 1) 5.76 9.62 12.11 13.32 14.27 7%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2023/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 14270000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 14270000,
+            "unit": "tCO2e",
+            "normalized": 14270000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 11,
+            "exact_quote": "Emissions from Direct Operations (Scope 1) 5.76 9.62 12.11 13.32 14.27 7%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 5270000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 5270000,
+            "unit": "tCO2e",
+            "normalized": 5270000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 97,
+            "exact_quote": "Emissions from Purchased Electricity (Scope 2) 5.27",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.97), historical from 2022 report (p.12)",
+        "value": 4070000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 4070000,
+            "unit": "tCO2e",
+            "normalized": 4070000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 97,
+            "exact_quote": "Emissions from Purchased Electricity (Scope 2) 4.07",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2021/annual_report.pdf"
+          },
+          {
+            "value": 4.07,
+            "unit": "MMT CO2e",
+            "normalized": 4070000.0000000005,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 12,
+            "exact_quote": "Emissions from Purchased Electricity (Scope 2)* 5.50 5.27 4.07 2.89 -29%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_2_emissions_market_based in 2022. This needs investigation.",
+        "entries": [
+          {
+            "value": 2.89,
+            "unit": "MMT CO2e",
+            "normalized": 2890000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 12,
+            "exact_quote": "Emissions from Purchased Electricity (Scope 2)* 5.50 5.27 4.07 2.89 -29%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2022/annual_report.pdf"
+          },
+          {
+            "value": 3140000,
+            "unit": "tCO2e",
+            "normalized": 3140000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 11,
+            "exact_quote": "Emissions from Purchased Electricity (Scope 2)* 5.50 5.27 4.07 3.14 2.79 -11%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "primary",
+              "value": 2.89,
+              "unit": "MMT CO2e",
+              "page": 12,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 3140000,
+              "unit": "tCO2e",
+              "page": 11,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2023/annual_report.pdf"
+            },
+            "difference_percent": 7.96
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 2790000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 2790000,
+            "unit": "tCO2e",
+            "normalized": 2790000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 11,
+            "exact_quote": "Emissions from Purchased Electricity (Scope 2)* 5.50 5.27 4.07 3.14 2.79 -11%",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 3,
+    "mismatches": 1,
+    "unverified": 4,
+    "no_data": 0,
+    "cross_verification_rate": 0.375,
+    "has_contradictions": true
+  }
+}

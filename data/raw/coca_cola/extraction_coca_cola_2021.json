@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "Coca Cola",
+    "report_year": 2021,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2021/annual_report.pdf",
+    "pdf_size_mb": 26.13,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:42:58.438852+00:00",
+    "extraction_duration_seconds": 88.6,
+    "prompt_tokens": 72320,
+    "completion_tokens": 830
+  },
+  "extracted_data": {
+    "reporting_year": 2021,
+    "scope_1_emissions": {
+      "value": 1610000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 74,
+        "section_title": "Greenhouse Gas Emissions & Waste",
+        "source_type": "table",
+        "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 3560000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 74,
+        "section_title": "Greenhouse Gas Emissions & Waste",
+        "source_type": "table",
+        "exact_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) (metric tons) (in millions) 3.56",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 80,
+        "section_title": "Independent Accountants\u2019 Review Report",
+        "source_type": "text",
+        "exact_quote": "Limited assurance over select sustainability metrics was obtained from Ernst & Young LLP",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "25% reduction",
+          "target_year": 2030,
+          "base_year": 2015
+        }
+      ],
+      "source": {
+        "page_number": 38,
+        "section_title": "Climate",
+        "source_type": "text",
+        "exact_quote": "25% SCIENCE-BASED TARGET absolute greenhouse gas (GHG) emissions reduction by 2030, against a 2015 baseline",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+      "source": {
+        "page_number": 40,
+        "section_title": "Transitioning to a Low-Carbon Economy",
+        "source_type": "text",
+        "exact_quote": "Investments in Renewable Energy for Manufacturing... More HFC-Free & Intelligent Connected Coolers",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2020,
+        "value": 1490000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 74,
+          "section_title": "Greenhouse Gas Emissions & Waste",
+          "source_type": "table",
+          "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.49",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2020,
+        "value": 3280000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 74,
+          "section_title": "Greenhouse Gas Emissions & Waste",
+          "source_type": "table",
+          "exact_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) (metric tons) (in millions) 3.28",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

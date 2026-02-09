@@ -1,0 +1,268 @@
+{
+  "cross_verification_metadata": {
+    "company": "Coca Cola",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.373692+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 1490000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 1490000,
+            "unit": "tCO2e",
+            "normalized": 1490000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 74,
+            "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.49",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.74), historical from 2022 report (p.78)",
+        "value": 1610000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 1610000,
+            "unit": "tCO2e",
+            "normalized": 1610000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 74,
+            "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2021/annual_report.pdf"
+          },
+          {
+            "value": 1610000,
+            "unit": "metric tons",
+            "normalized": 1610000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 78,
+            "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_1_emissions in 2022. This needs investigation.",
+        "entries": [
+          {
+            "value": 4400000,
+            "unit": "metric tons",
+            "normalized": 4400000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 44,
+            "exact_quote": "In 2022, our scope 1 emissions were 4.4 million metric tons",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+          },
+          {
+            "value": 304144,
+            "unit": "MT CO2e",
+            "normalized": 304144000000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 10,
+            "exact_quote": "Scope 1 \u2013 Direct Manufacturing per CDP C7.3c 325,833 304,144 292,106",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "primary",
+              "value": 4400000,
+              "unit": "metric tons",
+              "page": 44,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 304144,
+              "unit": "MT CO2e",
+              "page": 10,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2023/annual_report.pdf"
+            },
+            "difference_percent": 100.0
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 292106,
+        "unit": "MT CO2e",
+        "entries": [
+          {
+            "value": 292106,
+            "unit": "MT CO2e",
+            "normalized": 292106000000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 10,
+            "exact_quote": "Scope 1 \u2013 Direct Manufacturing per CDP C7.3c 325,833 304,144 292,106",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 3280000,
+        "unit": "tCO2e",
+        "entries": [
+          {
+            "value": 3280000,
+            "unit": "tCO2e",
+            "normalized": 3280000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 74,
+            "exact_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) (metric tons) (in millions) 3.28",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_2_emissions_market_based in 2021. This needs investigation.",
+        "entries": [
+          {
+            "value": 3560000,
+            "unit": "tCO2e",
+            "normalized": 3560000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 74,
+            "exact_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) (metric tons) (in millions) 3.56",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2021/annual_report.pdf"
+          },
+          {
+            "value": 3280000,
+            "unit": "metric tons",
+            "normalized": 3280000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 78,
+            "exact_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) 3.28",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2021,
+              "source_type": "primary",
+              "value": 3560000,
+              "unit": "tCO2e",
+              "page": 74,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2021/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 3280000,
+              "unit": "metric tons",
+              "page": 78,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+            },
+            "difference_percent": 7.87
+          }
+        ]
+      },
+      "2022": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_2_emissions_market_based in 2022. This needs investigation.",
+        "entries": [
+          {
+            "value": 3500000,
+            "unit": "metric tons",
+            "normalized": 3500000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 44,
+            "exact_quote": "scope 2 emissions were 3.5 million metric tons",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+          },
+          {
+            "value": 3330000,
+            "unit": "MT CO2e",
+            "normalized": 3330000000000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 10,
+            "exact_quote": "Indirect, from electricity purchased and consumed (using GHG Protocol market-based method)2 (metric tons) (in millions) 3.56 3.33 3.34",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "primary",
+              "value": 3500000,
+              "unit": "metric tons",
+              "page": 44,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 3330000,
+              "unit": "MT CO2e",
+              "page": 10,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2023/annual_report.pdf"
+            },
+            "difference_percent": 100.0
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 3340000,
+        "unit": "MT CO2e",
+        "entries": [
+          {
+            "value": 3340000,
+            "unit": "MT CO2e",
+            "normalized": 3340000000000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 10,
+            "exact_quote": "Indirect, from electricity purchased and consumed (using GHG Protocol market-based method)2 (metric tons) (in millions) 3.56 3.33 3.34",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 1,
+    "mismatches": 3,
+    "unverified": 4,
+    "no_data": 0,
+    "cross_verification_rate": 0.125,
+    "has_contradictions": true
+  }
+}

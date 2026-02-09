@@ -1,0 +1,190 @@
+{
+  "verification_metadata": {
+    "company": "Shell",
+    "report_year": 2021,
+    "verification_timestamp": "2026-02-09T15:34:39.723503+00:00",
+    "verification_model": "gpt-4o"
+  },
+  "reactive_validation": {
+    "results": {
+      "scope_1_emissions": {
+        "field": "scope_1_emissions",
+        "verification_status": "wrong_page",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "wrong_page",
+            "severity": "critical",
+            "description": "The page does not contain any information related to Scope 1 GHG emissions."
+          }
+        ],
+        "confidence": 1.0,
+        "notes": "The page is about security data, not emissions.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_scope_1_emissions_p73.png",
+        "verification_duration_seconds": 5.6
+      },
+      "scope_2_emissions_market_based": {
+        "field": "scope_2_emissions_market_based",
+        "verification_status": "hallucination",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "hallucination",
+            "severity": "critical",
+            "description": "The claimed data for scope 2 emissions market-based method is not present on the page."
+          }
+        ],
+        "confidence": 0.95,
+        "notes": "The page contains data related to Scope 1 emissions but not Scope 2 emissions.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_scope_2_emissions_market_based_p75.png",
+        "verification_duration_seconds": 8.9
+      },
+      "assurance": {
+        "field": "assurance",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "True",
+        "actual_quote": "LRQA Limited has provided limited assurance of our net carbon intensity...",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted quote matches the text found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_assurance_p67.png",
+        "verification_duration_seconds": 6.7
+      },
+      "targets": {
+        "field": "targets",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "50% reduction by 2030 (base year 2016)",
+        "actual_quote": "In October 2021, we announced an absolute emissions reduction target of 50% by 2030, compared with 2016 levels on a net basis.",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted data matches the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_targets_p69.png",
+        "verification_duration_seconds": 7.6
+      },
+      "action_plans": {
+        "field": "action_plans",
+        "verification_status": "value_mismatch",
+        "found_on_page": true,
+        "value_correct": false,
+        "quote_found": true,
+        "actual_value_on_page": "We are also working with our customers and across sectors to help them find their own pathways to achieve net-zero emissions.",
+        "actual_quote": "We are also working with our customers and across sectors to help them find their own pathways to achieve net-zero emissions.",
+        "issues": [
+          {
+            "issue_type": "numeric_mismatch",
+            "severity": "high",
+            "description": "The extracted value 'Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.' does not match the actual text found on the page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The claimed section and quote are correct, but the extracted value does not match the content on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_action_plans_p5.png",
+        "verification_duration_seconds": 10.6
+      }
+    },
+    "summary": {
+      "total_fields_checked": 5,
+      "confirmed": 2,
+      "issues_found": 3,
+      "accuracy_rate": 0.4
+    }
+  },
+  "proactive_validation": {
+    "missed_data": [
+      {
+        "field": "scope_1_emissions",
+        "missed_value": "68 million tonnes CO2e",
+        "page_number": 23,
+        "section_title": "Delivering Our Climate Targets",
+        "source_type": "text",
+        "exact_quote": "In 2021, our total combined Scope 1 and 2 absolute greenhouse gas emissions... were 68 million tonnes on a CO\u2082 equivalent basis.",
+        "importance": "high",
+        "reason_likely_missed": "The extraction system may have focused on a different section or format.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_missed_scope_1_emissions_p23.png"
+      },
+      {
+        "field": "assurance",
+        "missed_value": "LRQA Limited",
+        "page_number": 67,
+        "section_title": "About Our Data",
+        "source_type": "text",
+        "exact_quote": "LRQA Limited has provided limited assurance of our net carbon intensity...",
+        "importance": "medium",
+        "reason_likely_missed": "Assurance provider details might have been overlooked.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_missed_assurance_p67.png"
+      }
+    ],
+    "completeness_assessment": {
+      "reporting_year": "complete",
+      "scope_1_emissions": "incomplete",
+      "scope_2_emissions_market_based": "complete",
+      "assurance": "incomplete",
+      "targets": "complete",
+      "action_plans": "complete"
+    },
+    "overall_completeness_score": 0.83,
+    "verification_duration_seconds": 32.7
+  },
+  "overall_verdict": {
+    "quality_score": 0.572,
+    "reactive_accuracy": 0.4,
+    "proactive_completeness": 0.83,
+    "critical_issues_count": 4,
+    "critical_issues": [
+      {
+        "field": "scope_1_emissions",
+        "issue": {
+          "issue_type": "wrong_page",
+          "severity": "critical",
+          "description": "The page does not contain any information related to Scope 1 GHG emissions."
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "issue": {
+          "issue_type": "hallucination",
+          "severity": "critical",
+          "description": "The claimed data for scope 2 emissions market-based method is not present on the page."
+        }
+      },
+      {
+        "field": "action_plans",
+        "issue": {
+          "issue_type": "numeric_mismatch",
+          "severity": "high",
+          "description": "The extracted value 'Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.' does not match the actual text found on the page."
+        }
+      },
+      {
+        "field": "scope_1_emissions",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_1_emissions",
+          "missed_value": "68 million tonnes CO2e",
+          "page_number": 23,
+          "section_title": "Delivering Our Climate Targets",
+          "source_type": "text",
+          "exact_quote": "In 2021, our total combined Scope 1 and 2 absolute greenhouse gas emissions... were 68 million tonnes on a CO\u2082 equivalent basis.",
+          "importance": "high",
+          "reason_likely_missed": "The extraction system may have focused on a different section or format.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_missed_scope_1_emissions_p23.png"
+        }
+      }
+    ],
+    "recommendation": "NEEDS_REVISION"
+  }
+}

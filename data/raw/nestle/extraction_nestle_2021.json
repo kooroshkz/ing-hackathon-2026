@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "Nestle",
+    "report_year": 2021,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2021/annual_report.pdf",
+    "pdf_size_mb": 16.06,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:54:33.130553+00:00",
+    "extraction_duration_seconds": 88.6,
+    "prompt_tokens": 67886,
+    "completion_tokens": 832
+  },
+  "extracted_data": {
+    "reporting_year": 2021,
+    "scope_1_emissions": {
+      "value": 3.37,
+      "unit": "million tonnes of CO2e",
+      "source": {
+        "page_number": 21,
+        "section_title": "Climate and nature",
+        "source_type": "text",
+        "exact_quote": "GHG emissions for Scope 1: emitted directly (million tonnes of CO2e) 3.26 3.37",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 1.61,
+      "unit": "million tonnes of CO2e",
+      "source": {
+        "page_number": 21,
+        "section_title": "Climate and nature",
+        "source_type": "text",
+        "exact_quote": "GHG emissions for Scope 2: emitted indirectly (market-based) (million tonnes of CO2e) 1.91 1.61",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 59,
+        "section_title": "About this report",
+        "source_type": "text",
+        "exact_quote": "EY has also provided independent assurance of selected key performance indicators (KPIs)",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "50% reduction",
+          "target_year": 2030,
+          "base_year": 2018
+        }
+      ],
+      "source": {
+        "page_number": 21,
+        "section_title": "Climate and nature",
+        "source_type": "text",
+        "exact_quote": "By 2030, we will reduce absolute emissions by 50% from 2018 levels",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Advancing regenerative food systems at scale, investing in regenerative agriculture, and achieving net zero by 2050.",
+      "source": {
+        "page_number": 2,
+        "section_title": "A message from our Chairman and CEO",
+        "source_type": "text",
+        "exact_quote": "We continued to accelerate our sustainability efforts in 2021, even though the COVID-19 pandemic meant it was another challenging year.",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2020,
+        "value": 3.26,
+        "unit": "million tonnes of CO2e",
+        "source": {
+          "page_number": 21,
+          "section_title": "Climate and nature",
+          "source_type": "text",
+          "exact_quote": "GHG emissions for Scope 1: emitted directly (million tonnes of CO2e) 3.26 3.37",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2020,
+        "value": 1.91,
+        "unit": "million tonnes of CO2e",
+        "source": {
+          "page_number": 21,
+          "section_title": "Climate and nature",
+          "source_type": "text",
+          "exact_quote": "GHG emissions for Scope 2: emitted indirectly (market-based) (million tonnes of CO2e) 1.91 1.61",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

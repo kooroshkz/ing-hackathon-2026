@@ -1,0 +1,214 @@
+{
+  "cross_verification_metadata": {
+    "company": "Shell",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.388196+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 63,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 63,
+            "unit": "million tonnes CO2e",
+            "normalized": 63000000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 73,
+            "exact_quote": "Direct GHG emissions (Scope 1) million tonnes CO2e 63",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.73), historical from 2022 report (p.72)",
+        "value": 60,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 60,
+            "unit": "million tonnes CO2e",
+            "normalized": 60000000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 73,
+            "exact_quote": "Direct GHG emissions (Scope 1) million tonnes CO2e 60",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2021/annual_report.pdf"
+          },
+          {
+            "value": 60,
+            "unit": "million tonnes CO2e",
+            "normalized": 60000000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 72,
+            "exact_quote": "Direct GHG emissions (Scope 1) Million tonnes CO2e 60",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2022 report (p.72), historical from 2023 report (p.77)",
+        "value": 51,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 51,
+            "unit": "million tonnes CO2e",
+            "normalized": 51000000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 72,
+            "exact_quote": "Direct GHG emissions (Scope 1) Million tonnes CO2e 51",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2022/annual_report.pdf"
+          },
+          {
+            "value": 51,
+            "unit": "million tonnes CO2e",
+            "normalized": 51000000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 77,
+            "exact_quote": "Direct GHG emissions (Scope 1) Million tonnes CO2e 51",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2023/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 50,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 50,
+            "unit": "million tonnes CO2e",
+            "normalized": 50000000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 77,
+            "exact_quote": "Direct GHG emissions (Scope 1) Million tonnes CO2e 50",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 8,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 8,
+            "unit": "million tonnes CO2e",
+            "normalized": 8000000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 75,
+            "exact_quote": "Scope 2 emissions - market-based method million tonnes CO2e 8",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.75), historical from 2022 report (p.74)",
+        "value": 8,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 8,
+            "unit": "million tonnes CO2e",
+            "normalized": 8000000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 75,
+            "exact_quote": "Scope 2 emissions - market-based method million tonnes CO2e 8",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2021/annual_report.pdf"
+          },
+          {
+            "value": 8,
+            "unit": "million tonnes CO2e",
+            "normalized": 8000000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 74,
+            "exact_quote": "Scope 2 emissions - market-based method Million tonnes CO2e 8",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2022 report (p.74), historical from 2023 report (p.79)",
+        "value": 7,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 7,
+            "unit": "million tonnes CO2e",
+            "normalized": 7000000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 74,
+            "exact_quote": "Scope 2 emissions - market-based method Million tonnes CO2e 7",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2022/annual_report.pdf"
+          },
+          {
+            "value": 7,
+            "unit": "million tonnes CO2e",
+            "normalized": 7000000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 79,
+            "exact_quote": "Scope 2 emissions - market-based method Million tonnes CO2e 7",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2023/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 7,
+        "unit": "million tonnes CO2e",
+        "entries": [
+          {
+            "value": 7,
+            "unit": "million tonnes CO2e",
+            "normalized": 7000000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 79,
+            "exact_quote": "Scope 2 emissions - market-based method Million tonnes CO2e 7",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 4,
+    "mismatches": 0,
+    "unverified": 4,
+    "no_data": 0,
+    "cross_verification_rate": 0.5,
+    "has_contradictions": false
+  }
+}

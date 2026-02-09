@@ -1,0 +1,183 @@
+{
+  "verification_metadata": {
+    "company": "Intel",
+    "report_year": 2023,
+    "verification_timestamp": "2026-02-09T15:25:20.823556+00:00",
+    "verification_model": "gpt-4o"
+  },
+  "reactive_validation": {
+    "results": {
+      "scope_1_emissions": {
+        "field": "scope_1_emissions",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": false,
+        "actual_value_on_page": "845,000",
+        "actual_quote": null,
+        "issues": [],
+        "confidence": 0.95,
+        "notes": "The value for Scope 1 emissions is confirmed as 845,000 tCO2e in the table. However, the exact quote provided was not found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_scope_1_emissions_p116.png",
+        "verification_duration_seconds": 6.4
+      },
+      "scope_2_emissions_market_based": {
+        "field": "scope_2_emissions_market_based",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "48,000 tCO2e",
+        "actual_quote": "Scope 2 (Indirect, Electricity) 48,000 Market-based method; includes renewable electricity purchases.",
+        "issues": [],
+        "confidence": 0.95,
+        "notes": "The extracted value and quote are confirmed as accurate based on the table on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_scope_2_emissions_market_based_p116.png",
+        "verification_duration_seconds": 6.2
+      },
+      "assurance": {
+        "field": "assurance",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "True",
+        "actual_quote": "Apex Companies, LLC (Apex) has been engaged by Intel Corporation (Intel) to provide limited assurance of its selected environmental, safety, supplier, and diversity data.",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted quote matches the text found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_assurance_p103.png",
+        "verification_duration_seconds": 5.6
+      },
+      "targets": {
+        "field": "targets",
+        "verification_status": "wrong_page",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "wrong_page",
+            "severity": "high",
+            "description": "The claimed targets and quote regarding net-zero GHG emissions are not found on this page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The page focuses on RISE Goals Progress related to employee health, safety, wellness, supply chain human rights, workforce inclusion, and supplier diversity, but does not mention GHG emissions targets.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_targets_p104.png",
+        "verification_duration_seconds": 7.8
+      },
+      "action_plans": {
+        "field": "action_plans",
+        "verification_status": "partial_match",
+        "found_on_page": true,
+        "value_correct": false,
+        "quote_found": true,
+        "actual_value_on_page": "Intel has set aggressive greenhouse gas (GHG) reduction goals. We invest in GHG reduction through chemical substitution, GHG abatement, energy conservation, process optimization, and renewable and alternative electricity.",
+        "actual_quote": "We focus on reducing our own climate impact\u2014the emissions resulting from our own operations, our supply chain, and our products.",
+        "issues": [
+          {
+            "issue_type": "value_mismatch",
+            "severity": "medium",
+            "description": "The extracted value mentions renewable energy purchases and collaboration with suppliers, which are not explicitly stated on the page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The page discusses GHG reduction and energy conservation but does not explicitly mention renewable energy purchases or supplier collaboration.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_action_plans_p73.png",
+        "verification_duration_seconds": 9.1
+      }
+    },
+    "summary": {
+      "total_fields_checked": 5,
+      "confirmed": 3,
+      "issues_found": 2,
+      "accuracy_rate": 0.6
+    }
+  },
+  "proactive_validation": {
+    "missed_data": [
+      {
+        "field": "scope_1_emissions",
+        "missed_value": "297,000 metric tons CO2e from fluorinated GHGs",
+        "page_number": 116,
+        "section_title": "2023 Scope 1 and 2 Greenhouse Gas Inventory by Location and Category",
+        "source_type": "table",
+        "exact_quote": "Fluorinated GHGs: 297,000 metric tons CO2e",
+        "importance": "high",
+        "reason_likely_missed": "Specific breakdown of emissions categories not captured.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_missed_scope_1_emissions_p116.png"
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "missed_value": "48,000 metric tons CO2e",
+        "page_number": 116,
+        "section_title": "2023 Scope 1 and 2 Greenhouse Gas Inventory by Location and Category",
+        "source_type": "table",
+        "exact_quote": "Scope 2 Total: 48,000 metric tons CO2e",
+        "importance": "high",
+        "reason_likely_missed": "Specific breakdown of emissions categories not captured.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_missed_scope_2_emissions_market_based_p116.png"
+      }
+    ],
+    "completeness_assessment": {
+      "reporting_year": "complete",
+      "scope_1_emissions": "incomplete",
+      "scope_2_emissions_market_based": "incomplete",
+      "assurance": "complete",
+      "targets": "complete",
+      "action_plans": "complete"
+    },
+    "overall_completeness_score": 0.83,
+    "verification_duration_seconds": 57.0
+  },
+  "overall_verdict": {
+    "quality_score": 0.692,
+    "reactive_accuracy": 0.6,
+    "proactive_completeness": 0.83,
+    "critical_issues_count": 3,
+    "critical_issues": [
+      {
+        "field": "targets",
+        "issue": {
+          "issue_type": "wrong_page",
+          "severity": "high",
+          "description": "The claimed targets and quote regarding net-zero GHG emissions are not found on this page."
+        }
+      },
+      {
+        "field": "scope_1_emissions",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_1_emissions",
+          "missed_value": "297,000 metric tons CO2e from fluorinated GHGs",
+          "page_number": 116,
+          "section_title": "2023 Scope 1 and 2 Greenhouse Gas Inventory by Location and Category",
+          "source_type": "table",
+          "exact_quote": "Fluorinated GHGs: 297,000 metric tons CO2e",
+          "importance": "high",
+          "reason_likely_missed": "Specific breakdown of emissions categories not captured.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_missed_scope_1_emissions_p116.png"
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_2_emissions_market_based",
+          "missed_value": "48,000 metric tons CO2e",
+          "page_number": 116,
+          "section_title": "2023 Scope 1 and 2 Greenhouse Gas Inventory by Location and Category",
+          "source_type": "table",
+          "exact_quote": "Scope 2 Total: 48,000 metric tons CO2e",
+          "importance": "high",
+          "reason_likely_missed": "Specific breakdown of emissions categories not captured.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_missed_scope_2_emissions_market_based_p116.png"
+        }
+      }
+    ],
+    "recommendation": "NEEDS_REVISION"
+  }
+}

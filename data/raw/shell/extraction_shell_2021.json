@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "Shell",
+    "report_year": 2021,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Shell/2021/annual_report.pdf",
+    "pdf_size_mb": 3.84,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T15:01:56.367329+00:00",
+    "extraction_duration_seconds": 73.2,
+    "prompt_tokens": 63137,
+    "completion_tokens": 791
+  },
+  "extracted_data": {
+    "reporting_year": 2021,
+    "scope_1_emissions": {
+      "value": 60,
+      "unit": "million tonnes CO2e",
+      "source": {
+        "page_number": 73,
+        "section_title": "Scope 1 GHG emissions (operational control)",
+        "source_type": "table",
+        "exact_quote": "Direct GHG emissions (Scope 1) million tonnes CO2e 60",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 8,
+      "unit": "million tonnes CO2e",
+      "source": {
+        "page_number": 75,
+        "section_title": "Scope 2 GHG emissions (operational control)",
+        "source_type": "table",
+        "exact_quote": "Scope 2 emissions - market-based method million tonnes CO2e 8",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 67,
+        "section_title": "ABOUT OUR DATA",
+        "source_type": "text",
+        "exact_quote": "LRQA Limited has provided limited assurance of our net carbon intensity...",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "50% reduction",
+          "target_year": 2030,
+          "base_year": 2016
+        }
+      ],
+      "source": {
+        "page_number": 69,
+        "section_title": "OUR POWERING PROGRESS TARGETS",
+        "source_type": "text",
+        "exact_quote": "In October 2021, we announced an absolute emissions reduction target of 50% by 2030...",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+      "source": {
+        "page_number": 5,
+        "section_title": "ACCELERATING TOWARDS NET ZERO",
+        "source_type": "text",
+        "exact_quote": "We are also working with our customers and across sectors to help them find their own pathways to achieve net-zero emissions.",
+        "confidence_score": 0.8
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2020,
+        "value": 63,
+        "unit": "million tonnes CO2e",
+        "source": {
+          "page_number": 73,
+          "section_title": "Scope 1 GHG emissions (operational control)",
+          "source_type": "table",
+          "exact_quote": "Direct GHG emissions (Scope 1) million tonnes CO2e 63",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2020,
+        "value": 8,
+        "unit": "million tonnes CO2e",
+        "source": {
+          "page_number": 75,
+          "section_title": "Scope 2 GHG emissions (operational control)",
+          "source_type": "table",
+          "exact_quote": "Scope 2 emissions - market-based method million tonnes CO2e 8",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

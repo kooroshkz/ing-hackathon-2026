@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "Coca Cola",
+    "report_year": 2022,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Coca Cola/2022/annual_report.pdf",
+    "pdf_size_mb": 23.05,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:44:31.869380+00:00",
+    "extraction_duration_seconds": 93.3,
+    "prompt_tokens": 80262,
+    "completion_tokens": 789
+  },
+  "extracted_data": {
+    "reporting_year": 2022,
+    "scope_1_emissions": {
+      "value": 4400000,
+      "unit": "metric tons",
+      "source": {
+        "page_number": 44,
+        "section_title": "2030 SCIENCE-BASED TARGET",
+        "source_type": "text",
+        "exact_quote": "In 2022, our scope 1 emissions were 4.4 million metric tons",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 3500000,
+      "unit": "metric tons",
+      "source": {
+        "page_number": 44,
+        "section_title": "2030 SCIENCE-BASED TARGET",
+        "source_type": "text",
+        "exact_quote": "scope 2 emissions were 3.5 million metric tons",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 69,
+        "section_title": "ABOUT THIS REPORT",
+        "source_type": "text",
+        "exact_quote": "Limited assurance under attestation standards... was obtained from Ernst & Young LLP",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "25% reduction",
+          "target_year": 2030,
+          "base_year": 2015
+        }
+      ],
+      "source": {
+        "page_number": 9,
+        "section_title": "CLIMATE",
+        "source_type": "text",
+        "exact_quote": "Reduce absolute emissions by 25% by 2030 against a 2015 baseline",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Incorporating more recycled material, lightweighting packaging, investing in recycling infrastructure, and using more reusable packaging.",
+      "source": {
+        "page_number": 44,
+        "section_title": "2030 SCIENCE-BASED TARGET",
+        "source_type": "text",
+        "exact_quote": "A circular economy helps reduce GHG emissions. We are incorporating more recycled material...",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2021,
+        "value": 1610000,
+        "unit": "metric tons",
+        "source": {
+          "page_number": 78,
+          "section_title": "GREENHOUSE GAS EMISSIONS & WASTE",
+          "source_type": "table",
+          "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2021,
+        "value": 3280000,
+        "unit": "metric tons",
+        "source": {
+          "page_number": 78,
+          "section_title": "GREENHOUSE GAS EMISSIONS & WASTE",
+          "source_type": "table",
+          "exact_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) 3.28",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

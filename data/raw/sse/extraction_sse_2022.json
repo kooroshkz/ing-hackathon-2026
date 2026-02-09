@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "company": "SSE",
+    "report_year": 2022,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/SSE/2022/annual_report.pdf",
+    "pdf_size_mb": 12.96,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:59:33.281712+00:00",
+    "extraction_duration_seconds": 68.3,
+    "prompt_tokens": 79125,
+    "completion_tokens": 808
+  },
+  "extracted_data": {
+    "reporting_year": 2022,
+    "scope_1_emissions": {
+      "value": 5750000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 104,
+        "section_title": "Limited Assurance opinion on GHG and water data",
+        "source_type": "text",
+        "exact_quote": "Scope 1 carbon emissions mtCO2e 5.75",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 490000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 104,
+        "section_title": "Limited Assurance opinion on GHG and water data",
+        "source_type": "text",
+        "exact_quote": "Scope 2 carbon emissions mtCO2e 0.49",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 104,
+        "section_title": "Limited Assurance opinion on GHG and water data",
+        "source_type": "text",
+        "exact_quote": "Independent Limited Assurance Report to the Directors of SSE plc on selected non-financial metrics",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "80% reduction",
+          "target_year": 2030,
+          "base_year": 2017
+        }
+      ],
+      "source": {
+        "page_number": 26,
+        "section_title": "Performance against the Net Zero Transition Plan",
+        "source_type": "text",
+        "exact_quote": "Reduce the carbon intensity of scope 1 GHG emissions by 80% by 2030, from 2017/18 baseline.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "SSE's Net Zero Transition Plan sets out a clear plan of action it will take to accelerate clean energy development alongside reducing emissions from thermal sources of electricity generation.",
+      "source": {
+        "page_number": 30,
+        "section_title": "Targeted action to address GHG emissions",
+        "source_type": "text",
+        "exact_quote": "SSE's Net Zero Transition Plan sets out a clear plan of action it will take to accelerate clean energy development alongside reducing emissions from thermal sources of electricity generation.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2021,
+        "value": 6240000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 24,
+          "section_title": "Performance summary",
+          "source_type": "text",
+          "exact_quote": "Scope 1 and 2 emissions 6.24",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2021,
+        "value": 2290000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 24,
+          "section_title": "Performance summary",
+          "source_type": "text",
+          "exact_quote": "GHG emissions from gas sold (scope 3 carbon emissions) 2.29",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

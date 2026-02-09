@@ -1,0 +1,137 @@
+{
+  "verification_metadata": {
+    "company": "Coca Cola",
+    "report_year": 2023,
+    "verification_timestamp": "2026-02-09T15:17:20.594374+00:00",
+    "verification_model": "gpt-4o"
+  },
+  "reactive_validation": {
+    "results": {
+      "scope_1_emissions": {
+        "field": "scope_1_emissions",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "292106 MT CO2e",
+        "actual_quote": "Scope 1 \u2013 Direct Manufacturing per CDP C7.3c 325,833 304,144 292,106",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted data matches the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_scope_1_emissions_p10.png",
+        "verification_duration_seconds": 5.9
+      },
+      "scope_2_emissions_market_based": {
+        "field": "scope_2_emissions_market_based",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "3340000 MT CO2e",
+        "actual_quote": "Indirect, from electricity purchased and consumed (using GHG Protocol market-based method)2 (metric tons) (in millions) 3.56 3.33 3.34",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted value and quote match the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_scope_2_emissions_market_based_p10.png",
+        "verification_duration_seconds": 7.1
+      },
+      "assurance": {
+        "field": "assurance",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "True",
+        "actual_quote": "2023 Selected Greenhouse Gas Emissions (GHG) Independent Accountants\u2019 Review Report",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted value and quote match the content on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_assurance_p12.png",
+        "verification_duration_seconds": 5.4
+      },
+      "targets": {
+        "field": "targets",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "25% reduction by 2030 (base year 2015)",
+        "actual_quote": "Reduce absolute emissions by 25% by 2030 against a 2015 baseline.",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted data matches the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_targets_p6.png",
+        "verification_duration_seconds": 6.6
+      },
+      "action_plans": {
+        "field": "action_plans",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "Invest in solutions and partner across our value chain to help achieve our climate goal.",
+        "actual_quote": "We will continue to invest in solutions and partner across our value chain to help us achieve our climate goal.",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted value and quote match the text found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_action_plans_p6.png",
+        "verification_duration_seconds": 5.8
+      }
+    },
+    "summary": {
+      "total_fields_checked": 5,
+      "confirmed": 5,
+      "issues_found": 0,
+      "accuracy_rate": 1.0
+    }
+  },
+  "proactive_validation": {
+    "missed_data": [
+      {
+        "field": "assurance",
+        "missed_value": "Ernst & Young LLP",
+        "page_number": 3,
+        "section_title": "About This Update",
+        "source_type": "text",
+        "exact_quote": "Review level of assurance under attestation standards of the American Institute of Certified Public Accountants over select sustainability metrics was obtained from Ernst & Young LLP.",
+        "importance": "high",
+        "reason_likely_missed": "The extraction system may have overlooked the specific provider of assurance.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_missed_assurance_p3.png"
+      }
+    ],
+    "completeness_assessment": {
+      "reporting_year": "complete",
+      "scope_1_emissions": "complete",
+      "scope_2_emissions_market_based": "complete",
+      "assurance": "incomplete",
+      "targets": "complete",
+      "action_plans": "complete"
+    },
+    "overall_completeness_score": 0.83,
+    "verification_duration_seconds": 10.7
+  },
+  "overall_verdict": {
+    "quality_score": 0.932,
+    "reactive_accuracy": 1.0,
+    "proactive_completeness": 0.83,
+    "critical_issues_count": 1,
+    "critical_issues": [
+      {
+        "field": "assurance",
+        "type": "missed_data",
+        "missed": {
+          "field": "assurance",
+          "missed_value": "Ernst & Young LLP",
+          "page_number": 3,
+          "section_title": "About This Update",
+          "source_type": "text",
+          "exact_quote": "Review level of assurance under attestation standards of the American Institute of Certified Public Accountants over select sustainability metrics was obtained from Ernst & Young LLP.",
+          "importance": "high",
+          "reason_likely_missed": "The extraction system may have overlooked the specific provider of assurance.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_missed_assurance_p3.png"
+        }
+      }
+    ],
+    "recommendation": "APPROVED_WITH_NOTES"
+  }
+}

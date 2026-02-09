@@ -1,0 +1,112 @@
+{
+  "extraction_metadata": {
+    "company": "Nestle",
+    "report_year": 2023,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2023/annual_report.pdf",
+    "pdf_size_mb": 18.86,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:57:12.448176+00:00",
+    "extraction_duration_seconds": 66.9,
+    "prompt_tokens": 90726,
+    "completion_tokens": 866
+  },
+  "extracted_data": {
+    "reporting_year": 2023,
+    "scope_1_emissions": {
+      "value": 3.16,
+      "unit": "million tonnes",
+      "source": {
+        "page_number": 78,
+        "section_title": "On the road to net zero",
+        "source_type": "table",
+        "exact_quote": "Gross direct (Scope 1) GHG emissions (CO2e) Million tonnes 3.16",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 0.31,
+      "unit": "million tonnes",
+      "source": {
+        "page_number": 78,
+        "section_title": "On the road to net zero",
+        "source_type": "table",
+        "exact_quote": "Gross market-based indirect (Scope 2) GHG emissions (CO2e) Million tonnes 0.31",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 71,
+        "section_title": "About this report",
+        "source_type": "text",
+        "exact_quote": "The EY limited assurance report and conclusion can be found at www.nestle.com/assurance-statement.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "20% reduction",
+          "target_year": 2025,
+          "base_year": 2018
+        },
+        {
+          "target": "50% reduction",
+          "target_year": 2030,
+          "base_year": 2018
+        }
+      ],
+      "source": {
+        "page_number": 78,
+        "section_title": "On the road to net zero",
+        "source_type": "text",
+        "exact_quote": "Our Net Zero Roadmap to reduce Nestl\u00e9\u2019s in scope emissions: \u2013 by 20% by 2025 compared to 2018 baseline \u2013 by 50% by 2030 compared to 2018 baseline",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Implementing regenerative agriculture, reducing GHG emissions, and improving farmers\u2019 livelihoods.",
+      "source": {
+        "page_number": 19,
+        "section_title": "Looking at the whole landscape",
+        "source_type": "text",
+        "exact_quote": "Nestl\u00e9 is well positioned to implement nature-based solutions for less resource-intense and more resilient food production, as it has direct access to more than 500000 farmers.",
+        "confidence_score": 0.9
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2022,
+        "value": 3.27,
+        "unit": "million tonnes",
+        "source": {
+          "page_number": 79,
+          "section_title": "On the road to net zero",
+          "source_type": "table",
+          "exact_quote": "Gross direct (Scope 1) GHG emissions (CO2e) Million tonnes 3.27",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2022,
+        "value": 0.74,
+        "unit": "million tonnes",
+        "source": {
+          "page_number": 79,
+          "section_title": "On the road to net zero",
+          "source_type": "table",
+          "exact_quote": "Gross market-based indirect (Scope 2) GHG emissions (CO2e) Million tonnes 0.74",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

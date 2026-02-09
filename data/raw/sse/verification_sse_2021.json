@@ -1,0 +1,119 @@
+{
+  "verification_metadata": {
+    "company": "SSE",
+    "report_year": 2021,
+    "verification_timestamp": "2026-02-09T15:31:07.669579+00:00",
+    "verification_model": "gpt-4o"
+  },
+  "reactive_validation": {
+    "results": {
+      "scope_1_emissions": {
+        "verification_status": "error",
+        "reason": "document closed"
+      },
+      "scope_2_emissions_market_based": {
+        "verification_status": "error",
+        "reason": "document closed"
+      },
+      "assurance": {
+        "verification_status": "error",
+        "reason": "document closed"
+      },
+      "targets": {
+        "verification_status": "error",
+        "reason": "document closed"
+      },
+      "action_plans": {
+        "verification_status": "error",
+        "reason": "document closed"
+      }
+    },
+    "summary": {
+      "total_fields_checked": 0,
+      "confirmed": 0,
+      "issues_found": 0,
+      "accuracy_rate": 0.0
+    }
+  },
+  "proactive_validation": {
+    "missed_data": [
+      {
+        "field": "scope_1_emissions",
+        "missed_value": "8.26 MtCO2e",
+        "page_number": 98,
+        "section_title": "Environmental Data",
+        "source_type": "text",
+        "exact_quote": "Scope 1 emissions: 8.26 MtCO2e",
+        "importance": "high",
+        "reason_likely_missed": "Different value from previously captured data."
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "missed_value": "0.64 MtCO2e",
+        "page_number": 98,
+        "section_title": "Environmental Data",
+        "source_type": "text",
+        "exact_quote": "Scope 2 emissions: 0.64 MtCO2e",
+        "importance": "high",
+        "reason_likely_missed": "Different value from previously captured data."
+      },
+      {
+        "field": "action_plans",
+        "missed_value": "SSE is developing plans with partners to support the UK\u2019s transition to net zero.",
+        "page_number": 65,
+        "section_title": "Decarbonising Thermal Generation for a Net Zero World",
+        "source_type": "text",
+        "exact_quote": "SSE is developing plans with partners to support the UK\u2019s transition to net zero.",
+        "importance": "medium",
+        "reason_likely_missed": "Located in a different section from the main action plans."
+      }
+    ],
+    "completeness_assessment": {
+      "reporting_year": "complete",
+      "scope_1_emissions": "incomplete",
+      "scope_2_emissions_market_based": "incomplete",
+      "assurance": "complete",
+      "targets": "complete",
+      "action_plans": "incomplete"
+    },
+    "overall_completeness_score": 0.67,
+    "verification_duration_seconds": 43.4
+  },
+  "overall_verdict": {
+    "quality_score": 0.268,
+    "reactive_accuracy": 0.0,
+    "proactive_completeness": 0.67,
+    "critical_issues_count": 2,
+    "critical_issues": [
+      {
+        "field": "scope_1_emissions",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_1_emissions",
+          "missed_value": "8.26 MtCO2e",
+          "page_number": 98,
+          "section_title": "Environmental Data",
+          "source_type": "text",
+          "exact_quote": "Scope 1 emissions: 8.26 MtCO2e",
+          "importance": "high",
+          "reason_likely_missed": "Different value from previously captured data."
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_2_emissions_market_based",
+          "missed_value": "0.64 MtCO2e",
+          "page_number": 98,
+          "section_title": "Environmental Data",
+          "source_type": "text",
+          "exact_quote": "Scope 2 emissions: 0.64 MtCO2e",
+          "importance": "high",
+          "reason_likely_missed": "Different value from previously captured data."
+        }
+      }
+    ],
+    "recommendation": "NEEDS_REVISION"
+  }
+}

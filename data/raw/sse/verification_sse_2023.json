@@ -1,0 +1,204 @@
+{
+  "verification_metadata": {
+    "company": "SSE",
+    "report_year": 2023,
+    "verification_timestamp": "2026-02-09T15:33:26.581107+00:00",
+    "verification_model": "gpt-4o"
+  },
+  "reactive_validation": {
+    "results": {
+      "scope_1_emissions": {
+        "field": "scope_1_emissions",
+        "verification_status": "hallucination",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "hallucination",
+            "severity": "critical",
+            "description": "The claimed data and quote are not found on the provided page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The page contains a summary of actions and key progress but does not include specific emissions data or the quoted text.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_scope_1_emissions_p16.png",
+        "verification_duration_seconds": 9.3
+      },
+      "scope_2_emissions_market_based": {
+        "field": "scope_2_emissions_market_based",
+        "verification_status": "hallucination",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "hallucination",
+            "severity": "critical",
+            "description": "The claimed data and quote are not found anywhere on the provided page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The page contains a summary of actions and key progress but does not include specific emissions data or quotes.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_scope_2_emissions_market_based_p16.png",
+        "verification_duration_seconds": 9.1
+      },
+      "assurance": {
+        "field": "assurance",
+        "verification_status": "hallucination",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "hallucination",
+            "severity": "high",
+            "description": "The claimed quote and assurance information are not present on the page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The page contains a summary of key actions and progress but no mention of assurance or PwC.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_assurance_p16.png",
+        "verification_duration_seconds": 8.2
+      },
+      "targets": {
+        "field": "targets",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "80% reduction by 2030 (base year 2017)",
+        "actual_quote": "Reduce scope 1 carbon intensity by 80% by 2030, compared to 2017/18 levels, to 61gCO2e/kWh",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted data matches the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_targets_p9.png",
+        "verification_duration_seconds": 7.8
+      },
+      "action_plans": {
+        "field": "action_plans",
+        "verification_status": "wrong_page",
+        "found_on_page": false,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": null,
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "wrong_page",
+            "severity": "high",
+            "description": "The claimed information about net zero emissions is not found on this page."
+          }
+        ],
+        "confidence": 0.95,
+        "notes": "The page focuses on renewable energy output and does not mention net zero emissions targets.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_action_plans_p17.png",
+        "verification_duration_seconds": 8.0
+      }
+    },
+    "summary": {
+      "total_fields_checked": 5,
+      "confirmed": 1,
+      "issues_found": 4,
+      "accuracy_rate": 0.2
+    }
+  },
+  "proactive_validation": {
+    "missed_data": [
+      {
+        "field": "scope_1_emissions",
+        "missed_value": "Scope 1 GHG emissions: 6.52 MtCO2e",
+        "page_number": 16,
+        "section_title": "Performance summary",
+        "source_type": "table",
+        "exact_quote": "Scope 1 GHG emissions 6.52 (A)",
+        "importance": "high",
+        "reason_likely_missed": "Data was presented in a table format.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_missed_scope_1_emissions_p16.png"
+      },
+      {
+        "field": "assurance",
+        "missed_value": "Assurance provided by PricewaterhouseCoopers LLP",
+        "page_number": 16,
+        "section_title": "Performance summary",
+        "source_type": "footnote",
+        "exact_quote": "This data is subject to external independent limited assurance by PricewaterhouseCoopers LLP",
+        "importance": "medium",
+        "reason_likely_missed": "Assurance provider mentioned in a footnote.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_missed_assurance_p16.png"
+      }
+    ],
+    "completeness_assessment": {
+      "reporting_year": "complete",
+      "scope_1_emissions": "incomplete",
+      "scope_2_emissions_market_based": "complete",
+      "assurance": "incomplete",
+      "targets": "complete",
+      "action_plans": "complete"
+    },
+    "overall_completeness_score": 0.83,
+    "verification_duration_seconds": 29.4
+  },
+  "overall_verdict": {
+    "quality_score": 0.452,
+    "reactive_accuracy": 0.2,
+    "proactive_completeness": 0.83,
+    "critical_issues_count": 5,
+    "critical_issues": [
+      {
+        "field": "scope_1_emissions",
+        "issue": {
+          "issue_type": "hallucination",
+          "severity": "critical",
+          "description": "The claimed data and quote are not found on the provided page."
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "issue": {
+          "issue_type": "hallucination",
+          "severity": "critical",
+          "description": "The claimed data and quote are not found anywhere on the provided page."
+        }
+      },
+      {
+        "field": "assurance",
+        "issue": {
+          "issue_type": "hallucination",
+          "severity": "high",
+          "description": "The claimed quote and assurance information are not present on the page."
+        }
+      },
+      {
+        "field": "action_plans",
+        "issue": {
+          "issue_type": "wrong_page",
+          "severity": "high",
+          "description": "The claimed information about net zero emissions is not found on this page."
+        }
+      },
+      {
+        "field": "scope_1_emissions",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_1_emissions",
+          "missed_value": "Scope 1 GHG emissions: 6.52 MtCO2e",
+          "page_number": 16,
+          "section_title": "Performance summary",
+          "source_type": "table",
+          "exact_quote": "Scope 1 GHG emissions 6.52 (A)",
+          "importance": "high",
+          "reason_likely_missed": "Data was presented in a table format.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_missed_scope_1_emissions_p16.png"
+        }
+      }
+    ],
+    "recommendation": "NEEDS_REVISION"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "cross_verification_metadata": {
+    "company": "BP",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.370597+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 41.7,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 41.7,
+            "unit": "MtCO2e",
+            "normalized": 41700000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 22,
+            "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 33.2MtCO2e in 2021, a decrease of 20% from 41.7MtCO2e in 2020.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.22), historical from 2022 report (p.22)",
+        "value": 33.2,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 33.2,
+            "unit": "MtCO2e",
+            "normalized": 33200000.000000004,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 22,
+            "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 33.2MtCO2e in 2021",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2021/annual_report.pdf"
+          },
+          {
+            "value": 33.2,
+            "unit": "MtCO2e",
+            "normalized": 33200000.000000004,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 22,
+            "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 30.4MtCO2e \u2013 a decrease of 8% from 33.2MtCO2e in 2021.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2022 report (p.22), historical from 2023 report (p.22)",
+        "value": 30.4,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 30.4,
+            "unit": "MtCO2e",
+            "normalized": 30400000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 22,
+            "exact_quote": "Scope 1 (direct) emissions, covered by aim 1, were 30.4MtCO2e",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2022/annual_report.pdf"
+          },
+          {
+            "value": 30.4,
+            "unit": "MtCO2e",
+            "normalized": 30400000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 22,
+            "exact_quote": "In 2023 our Scope 1 (direct) emissions, covered by aim 1, were 31.1MtCO2e \u2013 an overall increase from 30.4MtCO2e in 2022.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2023/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 31.1,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 31.1,
+            "unit": "MtCO2e",
+            "normalized": 31100000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 62,
+            "exact_quote": "Scope 1 (direct) GHG emissions (operational boundary) (aim 1) MtCO2e 31.1",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 3.8,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 3.8,
+            "unit": "MtCO2e",
+            "normalized": 3800000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 22,
+            "exact_quote": "Scope 2 (indirect) emissions decreased by 1.4MtCO2e, to 2.4MtCO2e in 2021, a 37% reduction compared with 2020.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.22), historical from 2022 report (p.22)",
+        "value": 2.4,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 2.4,
+            "unit": "MtCO2e",
+            "normalized": 2400000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 22,
+            "exact_quote": "Scope 2 (indirect) emissions decreased by 1.4MtCO2e, to 2.4MtCO2e in 2021",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2021/annual_report.pdf"
+          },
+          {
+            "value": 2.4,
+            "unit": "MtCO2e",
+            "normalized": 2400000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 22,
+            "exact_quote": "Scope 2 (indirect) emissions decreased by 0.9MtCO2e, to 1.5MtCO2e, a 38% reduction compared with 2021.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_2_emissions_market_based in 2022. This needs investigation.",
+        "entries": [
+          {
+            "value": 1.5,
+            "unit": "MtCO2e",
+            "normalized": 1500000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 22,
+            "exact_quote": "Scope 2 (indirect) emissions decreased by 0.9MtCO2e, to 1.5MtCO2e",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2022/annual_report.pdf"
+          },
+          {
+            "value": 1.4,
+            "unit": "MtCO2e",
+            "normalized": 1400000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 22,
+            "exact_quote": "In 2023 our Scope 2b (indirect) emissions, covered by aim 1, decreased by 0.4MtCO2e, to 1.0MtCO2e, compared with 2022.",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "primary",
+              "value": 1.5,
+              "unit": "MtCO2e",
+              "page": 22,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 1.4,
+              "unit": "MtCO2e",
+              "page": 22,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2023/annual_report.pdf"
+            },
+            "difference_percent": 6.67
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 1.0,
+        "unit": "MtCO2e",
+        "entries": [
+          {
+            "value": 1.0,
+            "unit": "MtCO2e",
+            "normalized": 1000000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 62,
+            "exact_quote": "Scope 2 (indirect) market-based GHG emissions (operational boundary) (aim 1) MtCO2e 1.0",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/BP/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 3,
+    "mismatches": 1,
+    "unverified": 4,
+    "no_data": 0,
+    "cross_verification_rate": 0.375,
+    "has_contradictions": true
+  }
+}

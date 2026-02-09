@@ -1,0 +1,112 @@
+{
+  "extraction_metadata": {
+    "company": "Amazon",
+    "report_year": 2021,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Amazon/2021/annual_report.pdf",
+    "pdf_size_mb": 14.68,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:36:41.550124+00:00",
+    "extraction_duration_seconds": 65.7,
+    "prompt_tokens": 76377,
+    "completion_tokens": 773
+  },
+  "extracted_data": {
+    "reporting_year": 2021,
+    "scope_1_emissions": {
+      "value": 12110000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 97,
+        "section_title": "Carbon Footprint Data",
+        "source_type": "table",
+        "exact_quote": "Emissions from Direct Operations (Scope 1) 12.11",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 4070000,
+      "unit": "tCO2e",
+      "source": {
+        "page_number": 97,
+        "section_title": "Carbon Footprint Data",
+        "source_type": "table",
+        "exact_quote": "Emissions from Purchased Electricity (Scope 2) 4.07",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": null,
+      "source": {
+        "page_number": null,
+        "section_title": null,
+        "source_type": null,
+        "exact_quote": null,
+        "confidence_score": 0.0
+      },
+      "notes": "No explicit mention of external assurance found in the document."
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "Net-zero carbon by 2040",
+          "target_year": 2040,
+          "base_year": null
+        },
+        {
+          "target": "50% of shipments net-zero carbon by 2030",
+          "target_year": 2030,
+          "base_year": null
+        }
+      ],
+      "source": {
+        "page_number": 9,
+        "section_title": "Our Environmental Commitments and Progress",
+        "source_type": "text",
+        "exact_quote": "Reach net-zero carbon emissions across our operations by 2040",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "Investing in renewable energy, improving operational efficiency, and deploying electric vehicles.",
+      "source": {
+        "page_number": 10,
+        "section_title": "Our Carbon Footprint",
+        "source_type": "text",
+        "exact_quote": "Powering our operations with 100% renewable energy by 2025",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2020,
+        "value": 9620000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 97,
+          "section_title": "Carbon Footprint Data",
+          "source_type": "table",
+          "exact_quote": "Emissions from Direct Operations (Scope 1) 9.62",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2020,
+        "value": 5270000,
+        "unit": "tCO2e",
+        "source": {
+          "page_number": 97,
+          "section_title": "Carbon Footprint Data",
+          "source_type": "table",
+          "exact_quote": "Emissions from Purchased Electricity (Scope 2) 5.27",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

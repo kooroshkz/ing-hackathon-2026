@@ -1,0 +1,250 @@
+{
+  "cross_verification_metadata": {
+    "company": "Nestle",
+    "years_compared": [
+      2021,
+      2022,
+      2023
+    ],
+    "verification_timestamp": "2026-02-09T15:37:12.382274+00:00"
+  },
+  "field_results": {
+    "scope_1_emissions": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 3.26,
+        "unit": "million tonnes of CO2e",
+        "entries": [
+          {
+            "value": 3.26,
+            "unit": "million tonnes of CO2e",
+            "normalized": 3260000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 21,
+            "exact_quote": "GHG emissions for Scope 1: emitted directly (million tonnes of CO2e) 3.26 3.37",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2021 report (p.21), historical from 2022 report (p.10)",
+        "value": 3.37,
+        "unit": "million tonnes of CO2e",
+        "entries": [
+          {
+            "value": 3.37,
+            "unit": "million tonnes of CO2e",
+            "normalized": 3370000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 21,
+            "exact_quote": "GHG emissions for Scope 1: emitted directly (million tonnes of CO2e) 3.26 3.37",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2021/annual_report.pdf"
+          },
+          {
+            "value": 3.35,
+            "unit": "million tonnes of CO2e",
+            "normalized": 3350000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 10,
+            "exact_quote": "Total Scope 1, 2 and 3 GHG emissions (million tonnes of CO2e) 2020 2021 2022 116.59 115.83 108.90 3.30 3.35 3.24",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2022/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2022": {
+        "status": "cross_verified",
+        "description": "Value confirmed across 2 sources: primary from 2022 report (p.10), historical from 2023 report (p.79)",
+        "value": 3.24,
+        "unit": "million tonnes of CO2e",
+        "entries": [
+          {
+            "value": 3.24,
+            "unit": "million tonnes of CO2e",
+            "normalized": 3240000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 10,
+            "exact_quote": "Total Scope 1, 2 and 3 GHG emissions (million tonnes of CO2e) 2020 2021 2022 116.59 115.83 108.90 3.30 3.35 3.24",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2022/annual_report.pdf"
+          },
+          {
+            "value": 3.27,
+            "unit": "million tonnes",
+            "normalized": 3270000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 79,
+            "exact_quote": "Gross direct (Scope 1) GHG emissions (CO2e) Million tonnes 3.27",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2023/annual_report.pdf"
+          }
+        ],
+        "sources_count": 2
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 3.16,
+        "unit": "million tonnes",
+        "entries": [
+          {
+            "value": 3.16,
+            "unit": "million tonnes",
+            "normalized": 3160000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 78,
+            "exact_quote": "Gross direct (Scope 1) GHG emissions (CO2e) Million tonnes 3.16",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2023/annual_report.pdf"
+          }
+        ]
+      }
+    },
+    "scope_2_emissions_market_based": {
+      "2020": {
+        "status": "unverified",
+        "description": "Only one source: historical from 2021 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 1.91,
+        "unit": "million tonnes of CO2e",
+        "entries": [
+          {
+            "value": 1.91,
+            "unit": "million tonnes of CO2e",
+            "normalized": 1910000.0,
+            "source_report_year": 2021,
+            "source_type": "historical",
+            "page_number": 21,
+            "exact_quote": "GHG emissions for Scope 2: emitted indirectly (market-based) (million tonnes of CO2e) 1.91 1.61",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2021/annual_report.pdf"
+          }
+        ]
+      },
+      "2021": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_2_emissions_market_based in 2021. This needs investigation.",
+        "entries": [
+          {
+            "value": 1.61,
+            "unit": "million tonnes of CO2e",
+            "normalized": 1610000.0,
+            "source_report_year": 2021,
+            "source_type": "primary",
+            "page_number": 21,
+            "exact_quote": "GHG emissions for Scope 2: emitted indirectly (market-based) (million tonnes of CO2e) 1.91 1.61",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2021/annual_report.pdf"
+          },
+          {
+            "value": 1.44,
+            "unit": "million tonnes of CO2e",
+            "normalized": 1440000.0,
+            "source_report_year": 2022,
+            "source_type": "historical",
+            "page_number": 10,
+            "exact_quote": "Total Scope 1, 2 and 3 GHG emissions (million tonnes of CO2e) 2020 2021 2022 116.59 115.83 108.90 3.30 3.35 3.24 1.63 1.44 0.76",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2022/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2021,
+              "source_type": "primary",
+              "value": 1.61,
+              "unit": "million tonnes of CO2e",
+              "page": 21,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2021/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2022,
+              "source_type": "historical",
+              "value": 1.44,
+              "unit": "million tonnes of CO2e",
+              "page": 10,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2022/annual_report.pdf"
+            },
+            "difference_percent": 10.56
+          }
+        ]
+      },
+      "2022": {
+        "status": "mismatch",
+        "description": "MISMATCH: 1 conflicting value(s) found for scope_2_emissions_market_based in 2022. This needs investigation.",
+        "entries": [
+          {
+            "value": 0.76,
+            "unit": "million tonnes of CO2e",
+            "normalized": 760000.0,
+            "source_report_year": 2022,
+            "source_type": "primary",
+            "page_number": 10,
+            "exact_quote": "Total Scope 1, 2 and 3 GHG emissions (million tonnes of CO2e) 2020 2021 2022 116.59 115.83 108.90 3.30 3.35 3.24 1.63 1.44 0.76",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2022/annual_report.pdf"
+          },
+          {
+            "value": 0.74,
+            "unit": "million tonnes",
+            "normalized": 740000.0,
+            "source_report_year": 2023,
+            "source_type": "historical",
+            "page_number": 79,
+            "exact_quote": "Gross market-based indirect (Scope 2) GHG emissions (CO2e) Million tonnes 0.74",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2023/annual_report.pdf"
+          }
+        ],
+        "mismatches": [
+          {
+            "report_a": {
+              "source_report_year": 2022,
+              "source_type": "primary",
+              "value": 0.76,
+              "unit": "million tonnes of CO2e",
+              "page": 10,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2022/annual_report.pdf"
+            },
+            "report_b": {
+              "source_report_year": 2023,
+              "source_type": "historical",
+              "value": 0.74,
+              "unit": "million tonnes",
+              "page": 79,
+              "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2023/annual_report.pdf"
+            },
+            "difference_percent": 2.63
+          }
+        ]
+      },
+      "2023": {
+        "status": "unverified",
+        "description": "Only one source: primary from 2023 report. Cannot cross-verify (this is OK, no contradiction).",
+        "value": 0.31,
+        "unit": "million tonnes",
+        "entries": [
+          {
+            "value": 0.31,
+            "unit": "million tonnes",
+            "normalized": 310000.0,
+            "source_report_year": 2023,
+            "source_type": "primary",
+            "page_number": 78,
+            "exact_quote": "Gross market-based indirect (Scope 2) GHG emissions (CO2e) Million tonnes 0.31",
+            "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/Nestle/2023/annual_report.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_data_points": 8,
+    "cross_verified": 2,
+    "mismatches": 2,
+    "unverified": 4,
+    "no_data": 0,
+    "cross_verification_rate": 0.25,
+    "has_contradictions": true
+  }
+}

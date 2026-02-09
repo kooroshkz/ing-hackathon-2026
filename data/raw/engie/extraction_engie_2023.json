@@ -1,0 +1,112 @@
+{
+  "extraction_metadata": {
+    "company": "ENGIE",
+    "report_year": 2023,
+    "pdf_path": "/home/agonzalez/hackathons/ing-hackthon-2026/reports/ENGIE/2023/annual_report.pdf",
+    "pdf_size_mb": 8.84,
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2026-02-09T14:48:53.303959+00:00",
+    "extraction_duration_seconds": 81.6,
+    "prompt_tokens": 85873,
+    "completion_tokens": 886
+  },
+  "extracted_data": {
+    "reporting_year": 2023,
+    "scope_1_emissions": {
+      "value": 29.8,
+      "unit": "MtCO2e",
+      "source": {
+        "page_number": 78,
+        "section_title": "OUR DECARBONIZATION IN FIGURES",
+        "source_type": "text",
+        "exact_quote": "29.8 Mt CO2 eq.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "scope_2_emissions_market_based": {
+      "value": 0.7,
+      "unit": "MtCO2e",
+      "source": {
+        "page_number": 64,
+        "section_title": "ENVIRONMENTAL INDICATORS",
+        "source_type": "text",
+        "exact_quote": "Total GHG Emissions \u2013 Scope 2 (Mt CO2 eq) 0.6 0.5 0.7",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "assurance": {
+      "value": true,
+      "source": {
+        "page_number": 60,
+        "section_title": "STATUTORY AUDITORS' REPORT",
+        "source_type": "text",
+        "exact_quote": "In our opinion, the Selected Information has been prepared, in all material respects, in accordance with the Reporting Criteria.",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "targets": {
+      "value": [
+        {
+          "target": "43 Mt CO2 eq. linked to energy generation",
+          "target_year": 2030,
+          "base_year": 2017
+        },
+        {
+          "target": "52 Mt CO2 eq. linked to the use of products sold gas sales",
+          "target_year": 2030,
+          "base_year": 2017
+        }
+      ],
+      "source": {
+        "page_number": 68,
+        "section_title": "CLIMATE OBJECTIVES AND ASSOCIATED ACTION PLAN",
+        "source_type": "text",
+        "exact_quote": "43 Mt CO2 eq. linked to energy generation 52 Mt CO2 eq. linked to the use of products sold gas sales",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "action_plans": {
+      "value": "ENGIE is committed to being Net Zero Carbon for all its scopes (1, 2 and 3).",
+      "source": {
+        "page_number": 68,
+        "section_title": "CLIMATE OBJECTIVES AND ASSOCIATED ACTION PLAN",
+        "source_type": "text",
+        "exact_quote": "ENGIE is committed to being Net Zero Carbon for all its scopes (1, 2 and 3).",
+        "confidence_score": 1.0
+      },
+      "notes": null
+    },
+    "historical_values": [
+      {
+        "field": "scope_1_emissions",
+        "for_year": 2022,
+        "value": 35.8,
+        "unit": "MtCO2e",
+        "source": {
+          "page_number": 64,
+          "section_title": "ENVIRONMENTAL INDICATORS",
+          "source_type": "text",
+          "exact_quote": "Total GHG Emissions \u2013 Scope 1 (Mt CO2 eq) 38.6 35.8 29.8",
+          "confidence_score": 1.0
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "for_year": 2022,
+        "value": 0.5,
+        "unit": "MtCO2e",
+        "source": {
+          "page_number": 64,
+          "section_title": "ENVIRONMENTAL INDICATORS",
+          "source_type": "text",
+          "exact_quote": "Total GHG Emissions \u2013 Scope 2 (Mt CO2 eq) 0.6 0.5 0.7",
+          "confidence_score": 1.0
+        }
+      }
+    ]
+  }
+}

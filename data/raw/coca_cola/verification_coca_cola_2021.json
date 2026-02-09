@@ -1,0 +1,169 @@
+{
+  "verification_metadata": {
+    "company": "Coca Cola",
+    "report_year": 2021,
+    "verification_timestamp": "2026-02-09T15:15:08.903836+00:00",
+    "verification_model": "gpt-4o"
+  },
+  "reactive_validation": {
+    "results": {
+      "scope_1_emissions": {
+        "field": "scope_1_emissions",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "1610000 tCO2e",
+        "actual_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted value and quote match the information on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_scope_1_emissions_p74.png",
+        "verification_duration_seconds": 6.3
+      },
+      "scope_2_emissions_market_based": {
+        "field": "scope_2_emissions_market_based",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "3560000 tCO2e",
+        "actual_quote": "Indirect, from electricity purchased and consumed (without energy trading) at manufacturing sites (using GHG protocol market-based method) (metric tons) (in millions) 3.56",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted data matches the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_scope_2_emissions_market_based_p74.png",
+        "verification_duration_seconds": 7.4
+      },
+      "assurance": {
+        "field": "assurance",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "True",
+        "actual_quote": "Our review was conducted in accordance with attestation standards established by the American Institute of Certified Public Accountants (AICPA) AT-C section 105, Concepts Common to All Attestation Engagements, and AT-C section 210, Review Engagements. Those standards require that we plan and perform our review to obtain limited assurance about whether any material modifications should be made to the Subject Matter in order for it to be in accordance with the Criteria.",
+        "issues": [],
+        "confidence": 0.95,
+        "notes": "The page confirms limited assurance was obtained from Ernst & Young LLP.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_assurance_p80.png",
+        "verification_duration_seconds": 7.6
+      },
+      "targets": {
+        "field": "targets",
+        "verification_status": "confirmed",
+        "found_on_page": true,
+        "value_correct": true,
+        "quote_found": true,
+        "actual_value_on_page": "25% reduction by 2030 (base year 2015)",
+        "actual_quote": "25% SCIENCE-BASED TARGET absolute greenhouse gas (GHG) emissions reduction by 2030, against a 2015 baseline",
+        "issues": [],
+        "confidence": 1.0,
+        "notes": "The extracted data matches the information found on the page.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_targets_p38.png",
+        "verification_duration_seconds": 11.3
+      },
+      "action_plans": {
+        "field": "action_plans",
+        "verification_status": "partial_match",
+        "found_on_page": true,
+        "value_correct": false,
+        "quote_found": false,
+        "actual_value_on_page": "Investments in renewable energy, improving operational efficiency, and deploying more HFC-free & intelligent connected coolers.",
+        "actual_quote": null,
+        "issues": [
+          {
+            "issue_type": "quote_mismatch",
+            "severity": "medium",
+            "description": "The claimed exact quote does not match the text found on the page."
+          }
+        ],
+        "confidence": 0.9,
+        "notes": "The page discusses investments in renewable energy and mentions HFC-free coolers, but does not mention carbon capture technologies.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_action_plans_p40.png",
+        "verification_duration_seconds": 8.8
+      }
+    },
+    "summary": {
+      "total_fields_checked": 5,
+      "confirmed": 4,
+      "issues_found": 1,
+      "accuracy_rate": 0.8
+    }
+  },
+  "proactive_validation": {
+    "missed_data": [
+      {
+        "field": "scope_1_emissions",
+        "missed_value": "1.61 million metric tons CO2e",
+        "page_number": 74,
+        "section_title": "Greenhouse Gas Emissions & Waste",
+        "source_type": "text",
+        "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+        "importance": "high",
+        "reason_likely_missed": "Different unit representation (millions of metric tons) might have been overlooked.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_missed_scope_1_emissions_p74.png"
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "missed_value": "3.56 million metric tons CO2e",
+        "page_number": 74,
+        "section_title": "Greenhouse Gas Emissions & Waste",
+        "source_type": "text",
+        "exact_quote": "Indirect, from electricity purchased and consumed (using GHG protocol market-based method) (metric tons) (in millions) 3.56",
+        "importance": "high",
+        "reason_likely_missed": "Specific mention of market-based method might have been overlooked.",
+        "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_missed_scope_2_emissions_market_based_p74.png"
+      }
+    ],
+    "completeness_assessment": {
+      "reporting_year": "complete",
+      "scope_1_emissions": "incomplete",
+      "scope_2_emissions_market_based": "incomplete",
+      "assurance": "complete",
+      "targets": "complete",
+      "action_plans": "complete"
+    },
+    "overall_completeness_score": 0.83,
+    "verification_duration_seconds": 71.8
+  },
+  "overall_verdict": {
+    "quality_score": 0.812,
+    "reactive_accuracy": 0.8,
+    "proactive_completeness": 0.83,
+    "critical_issues_count": 2,
+    "critical_issues": [
+      {
+        "field": "scope_1_emissions",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_1_emissions",
+          "missed_value": "1.61 million metric tons CO2e",
+          "page_number": 74,
+          "section_title": "Greenhouse Gas Emissions & Waste",
+          "source_type": "text",
+          "exact_quote": "Direct, from manufacturing sites (metric tons) (in millions) 1.61",
+          "importance": "high",
+          "reason_likely_missed": "Different unit representation (millions of metric tons) might have been overlooked.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_missed_scope_1_emissions_p74.png"
+        }
+      },
+      {
+        "field": "scope_2_emissions_market_based",
+        "type": "missed_data",
+        "missed": {
+          "field": "scope_2_emissions_market_based",
+          "missed_value": "3.56 million metric tons CO2e",
+          "page_number": 74,
+          "section_title": "Greenhouse Gas Emissions & Waste",
+          "source_type": "text",
+          "exact_quote": "Indirect, from electricity purchased and consumed (using GHG protocol market-based method) (metric tons) (in millions) 3.56",
+          "importance": "high",
+          "reason_likely_missed": "Specific mention of market-based method might have been overlooked.",
+          "evidence_png": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_missed_scope_2_emissions_market_based_p74.png"
+        }
+      }
+    ],
+    "recommendation": "APPROVED_WITH_NOTES"
+  }
+}
