@@ -1,57 +1,1171 @@
 [
   {
-    "id": "shell_plc",
-    "name": "Shell PLC",
-    "sector": "Energy",
-    "reports": [
+    "name": "Amazon",
+    "years": [
       {
         "year": 2021,
-        "scope_1": 680000,
-        "scope_2": 85000,
-        "target_reduction_percent": 20,
-        "assurance": true
+        "scope1": {
+          "value": 12110000,
+          "unit": "tCO2e",
+          "sourceName": "Amazon_2021_p97",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_scope_1_emissions_p97.png"
+        },
+        "scope2": {
+          "value": 4070000,
+          "unit": "tCO2e",
+          "sourceName": "Amazon_2021_p97",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_scope_2_emissions_market_based_p97.png"
+        },
+        "assurance": {
+          "value": null,
+          "sourceName": null,
+          "evidence": null
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net-zero carbon by 2040",
+            "reductionPercent": 100,
+            "targetYear": 2040,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "Amazon_2021_p9",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_targets_p9.png"
+          },
+          {
+            "type": "net_zero",
+            "description": "50% of shipments net-zero carbon by 2030",
+            "reductionPercent": 100,
+            "targetYear": 2030,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "Amazon_2021_p9",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_targets_p9.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying electric vehicles.",
+          "sourceName": "Amazon_2021_p10",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_action_plans_p10.png"
+        },
+        "verification": {
+          "qualityScore": 0.782,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 0.75,
+          "fieldsConfirmed": 3,
+          "fieldsChecked": 4,
+          "criticalIssues": 1
+        }
       },
       {
         "year": 2022,
-        "scope_1": 650000,
-        "scope_2": 82000,
-        "target_reduction_percent": 20,
-        "assurance": true
+        "scope1": {
+          "value": 13.4,
+          "unit": "MMT CO2e",
+          "sourceName": "Amazon_2022_p12",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2022/evidence_amazon_2022_scope_1_emissions_p12.png"
+        },
+        "scope2": {
+          "value": 2.89,
+          "unit": "MMT CO2e",
+          "sourceName": "Amazon_2022_p12",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2022/evidence_amazon_2022_scope_2_emissions_market_based_p12.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Amazon_2022_p80",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2022/evidence_amazon_2022_assurance_p80.png"
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net-zero carbon emissions",
+            "reductionPercent": 100,
+            "targetYear": 2040,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "Amazon_2022_p9",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2022/evidence_amazon_2022_targets_p9.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, scaling solutions across operations, and collaborating with partners.",
+          "sourceName": "Amazon_2022_p8",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2022/evidence_amazon_2022_action_plans_p8.png"
+        },
+        "verification": {
+          "qualityScore": 0.932,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 1.0,
+          "fieldsConfirmed": 5,
+          "fieldsChecked": 5,
+          "criticalIssues": 1
+        }
       },
       {
         "year": 2023,
-        "scope_1": 600000,
-        "scope_2": 75000,
-        "target_reduction_percent": 30,
-        "assurance": true
+        "scope1": {
+          "value": 14270000,
+          "unit": "tCO2e",
+          "sourceName": "Amazon_2023_p11",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2023/evidence_amazon_2023_scope_1_emissions_p11.png"
+        },
+        "scope2": {
+          "value": 2790000,
+          "unit": "tCO2e",
+          "sourceName": "Amazon_2023_p11",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2023/evidence_amazon_2023_scope_2_emissions_market_based_p11.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Amazon_2023_p96",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2023/evidence_amazon_2023_assurance_p96.png"
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net-zero carbon emissions",
+            "reductionPercent": 100,
+            "targetYear": 2040,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "Amazon_2023_p9",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2023/evidence_amazon_2023_targets_p9.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Amazon_2023_p10",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/amazon/evidence/amazon_2023/evidence_amazon_2023_action_plans_p10.png"
+        },
+        "verification": {
+          "qualityScore": 0.812,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 0.8,
+          "fieldsConfirmed": 4,
+          "fieldsChecked": 5,
+          "criticalIssues": 2
+        }
       }
     ]
   },
   {
-    "id": "bp_plc",
-    "name": "BP",
-    "sector": "Energy",
-    "reports": [
+    "name": "Bp",
+    "years": [
       {
         "year": 2021,
-        "scope_1": 420000,
-        "scope_2": 50000,
-        "target_reduction_percent": 0,
-        "assurance": false
+        "scope1": {
+          "value": 33.2,
+          "unit": "MtCO2e",
+          "sourceName": "BP_2021_p22",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2021/evidence_bp_2021_scope_1_emissions_p22.png"
+        },
+        "scope2": {
+          "value": 2.4,
+          "unit": "MtCO2e",
+          "sourceName": "BP_2021_p22",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2021/evidence_bp_2021_scope_2_emissions_market_based_p22.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "BP_2021_p57",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2021/evidence_bp_2021_assurance_p57.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "BP_2021_p22",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2021/evidence_bp_2021_targets_p22.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "BP_2021_p26",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2021/evidence_bp_2021_action_plans_p26.png"
+        },
+        "verification": {
+          "qualityScore": 0.332,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 5,
+          "criticalIssues": 6
+        }
       },
       {
         "year": 2022,
-        "scope_1": 430000,
-        "scope_2": 55000,
-        "target_reduction_percent": 5,
-        "assurance": false
+        "scope1": {
+          "value": 30.4,
+          "unit": "MtCO2e",
+          "sourceName": "BP_2022_p22",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2022/evidence_bp_2022_scope_1_emissions_p22.png"
+        },
+        "scope2": {
+          "value": 1.5,
+          "unit": "MtCO2e",
+          "sourceName": "BP_2022_p22",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2022/evidence_bp_2022_scope_2_emissions_market_based_p22.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "BP_2022_p61",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2022/evidence_bp_2022_assurance_p61.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "BP_2022_p22",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2022/evidence_bp_2022_targets_p22.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Implementing energy efficiency measures, electrifying facilities, reducing flaring and venting, and managing methane.",
+          "sourceName": "BP_2022_p22",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2022/evidence_bp_2022_action_plans_p22.png"
+        },
+        "verification": {
+          "qualityScore": 0.332,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 5,
+          "criticalIssues": 6
+        }
       },
       {
         "year": 2023,
-        "scope_1": 450000,
-        "scope_2": 60000,
-        "target_reduction_percent": 10,
-        "assurance": false
+        "scope1": {
+          "value": 31.1,
+          "unit": "MtCO2e",
+          "sourceName": "BP_2023_p62",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2023/evidence_bp_2023_scope_1_emissions_p62.png"
+        },
+        "scope2": {
+          "value": 1.0,
+          "unit": "MtCO2e",
+          "sourceName": "BP_2023_p62",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2023/evidence_bp_2023_scope_2_emissions_market_based_p62.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "BP_2023_p62",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2023/evidence_bp_2023_assurance_p62.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "BP_2023_p20",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2023/evidence_bp_2023_targets_p20.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Implementing energy efficiency measures, electrifying facilities, reducing flaring and venting, and managing methane.",
+          "sourceName": "BP_2023_p20",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/bp/evidence/bp_2023/evidence_bp_2023_action_plans_p20.png"
+        },
+        "verification": {
+          "qualityScore": 0.332,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 5,
+          "criticalIssues": 5
+        }
+      }
+    ]
+  },
+  {
+    "name": "Coca Cola",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 1610000,
+          "unit": "tCO2e",
+          "sourceName": "Coca_Cola_2021_p74",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_scope_1_emissions_p74.png"
+        },
+        "scope2": {
+          "value": 3560000,
+          "unit": "tCO2e",
+          "sourceName": "Coca_Cola_2021_p74",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_scope_2_emissions_market_based_p74.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Coca_Cola_2021_p80",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_assurance_p80.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "25% reduction",
+            "reductionPercent": 25.0,
+            "targetYear": 2030,
+            "baseYear": 2015,
+            "baseEmissions": null,
+            "sourceName": "Coca_Cola_2021_p38",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_targets_p38.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Coca_Cola_2021_p40",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2021/evidence_coca_cola_2021_action_plans_p40.png"
+        },
+        "verification": {
+          "qualityScore": 0.812,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 0.8,
+          "fieldsConfirmed": 4,
+          "fieldsChecked": 5,
+          "criticalIssues": 2
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": {
+          "value": 4400000,
+          "unit": "metric tons",
+          "sourceName": "Coca_Cola_2022_p44",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2022/evidence_coca_cola_2022_scope_1_emissions_p44.png"
+        },
+        "scope2": {
+          "value": 3500000,
+          "unit": "metric tons",
+          "sourceName": "Coca_Cola_2022_p44",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2022/evidence_coca_cola_2022_scope_2_emissions_market_based_p44.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Coca_Cola_2022_p69",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2022/evidence_coca_cola_2022_assurance_p69.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "25% reduction",
+            "reductionPercent": 25.0,
+            "targetYear": 2030,
+            "baseYear": 2015,
+            "baseEmissions": null,
+            "sourceName": "Coca_Cola_2022_p9",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2022/evidence_coca_cola_2022_targets_p9.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Incorporating more recycled material, lightweighting packaging, investing in recycling infrastructure, and using more reusable packaging.",
+          "sourceName": "Coca_Cola_2022_p44",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2022/evidence_coca_cola_2022_action_plans_p44.png"
+        },
+        "verification": {
+          "qualityScore": 0.932,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 1.0,
+          "fieldsConfirmed": 5,
+          "fieldsChecked": 5,
+          "criticalIssues": 2
+        }
+      },
+      {
+        "year": 2023,
+        "scope1": {
+          "value": 292106,
+          "unit": "MT CO2e",
+          "sourceName": "Coca_Cola_2023_p10",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_scope_1_emissions_p10.png"
+        },
+        "scope2": {
+          "value": 3340000,
+          "unit": "MT CO2e",
+          "sourceName": "Coca_Cola_2023_p10",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_scope_2_emissions_market_based_p10.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Coca_Cola_2023_p12",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_assurance_p12.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "25% reduction",
+            "reductionPercent": 25.0,
+            "targetYear": 2030,
+            "baseYear": 2015,
+            "baseEmissions": null,
+            "sourceName": "Coca_Cola_2023_p6",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_targets_p6.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Invest in solutions and partner across our value chain to help achieve our climate goal.",
+          "sourceName": "Coca_Cola_2023_p6",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/coca_cola/evidence/coca_cola_2023/evidence_coca_cola_2023_action_plans_p6.png"
+        },
+        "verification": {
+          "qualityScore": 0.932,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 1.0,
+          "fieldsConfirmed": 5,
+          "fieldsChecked": 5,
+          "criticalIssues": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "Engie",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 38.6,
+          "unit": "mt CO2 eq",
+          "sourceName": "ENGIE_2021_p56",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2021/evidence_engie_2021_scope_1_emissions_p56.png"
+        },
+        "scope2": {
+          "value": 2.3,
+          "unit": "mt CO2 eq",
+          "sourceName": "ENGIE_2021_p56",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2021/evidence_engie_2021_scope_2_emissions_market_based_p56.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "ENGIE_2021_p54",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2021/evidence_engie_2021_assurance_p54.png"
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net Zero Carbon by 2045",
+            "reductionPercent": 100,
+            "targetYear": 2045,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "ENGIE_2021_p10",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2021/evidence_engie_2021_targets_p10.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Accelerating growth in renewables and networks, focusing on decarbonization and energy efficiency.",
+          "sourceName": "ENGIE_2021_p50",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2021/evidence_engie_2021_action_plans_p50.png"
+        },
+        "verification": {
+          "qualityScore": 0.332,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 5,
+          "criticalIssues": 6
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": {
+          "value": 37.5,
+          "unit": "MtCO2e",
+          "sourceName": "ENGIE_2022_p52",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2022/evidence_engie_2022_scope_1_emissions_p52.png"
+        },
+        "scope2": {
+          "value": 1.9,
+          "unit": "MtCO2e",
+          "sourceName": "ENGIE_2022_p52",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2022/evidence_engie_2022_scope_2_emissions_market_based_p52.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "ENGIE_2022_p50",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2022/evidence_engie_2022_assurance_p50.png"
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net Zero Carbon by 2045",
+            "reductionPercent": 100,
+            "targetYear": 2045,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "ENGIE_2022_p2",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2022/evidence_engie_2022_targets_p2.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Accelerating the transition to a carbon-neutral economy through renewable energy and energy efficiency.",
+          "sourceName": "ENGIE_2022_p28",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2022/evidence_engie_2022_action_plans_p28.png"
+        },
+        "verification": {
+          "qualityScore": 0.452,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.2,
+          "fieldsConfirmed": 1,
+          "fieldsChecked": 5,
+          "criticalIssues": 5
+        }
+      },
+      {
+        "year": 2023,
+        "scope1": {
+          "value": 29.8,
+          "unit": "MtCO2e",
+          "sourceName": "ENGIE_2023_p78",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2023/evidence_engie_2023_scope_1_emissions_p78.png"
+        },
+        "scope2": {
+          "value": 0.7,
+          "unit": "MtCO2e",
+          "sourceName": "ENGIE_2023_p64",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2023/evidence_engie_2023_scope_2_emissions_market_based_p64.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "ENGIE_2023_p60",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2023/evidence_engie_2023_assurance_p60.png"
+        },
+        "targets": [
+          {
+            "type": "other",
+            "description": "43 Mt CO2 eq. linked to energy generation",
+            "reductionPercent": null,
+            "targetYear": 2030,
+            "baseYear": 2017,
+            "baseEmissions": null,
+            "sourceName": "ENGIE_2023_p68",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2023/evidence_engie_2023_targets_p68.png"
+          },
+          {
+            "type": "other",
+            "description": "52 Mt CO2 eq. linked to the use of products sold gas sales",
+            "reductionPercent": null,
+            "targetYear": 2030,
+            "baseYear": 2017,
+            "baseEmissions": null,
+            "sourceName": "ENGIE_2023_p68",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2023/evidence_engie_2023_targets_p68.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "ENGIE is committed to being Net Zero Carbon for all its scopes (1, 2 and 3).",
+          "sourceName": "ENGIE_2023_p68",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/engie/evidence/engie_2023/evidence_engie_2023_action_plans_p68.png"
+        },
+        "verification": {
+          "qualityScore": 0.64,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.4,
+          "fieldsConfirmed": 2,
+          "fieldsChecked": 5,
+          "criticalIssues": 5
+        }
+      }
+    ]
+  },
+  {
+    "name": "Intel",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 2181000,
+          "unit": "tCO2e",
+          "sourceName": "Intel_2021_p70",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2021/evidence_intel_2021_scope_1_emissions_p70.png"
+        },
+        "scope2": {
+          "value": 1093000,
+          "unit": "tCO2e",
+          "sourceName": "Intel_2021_p70",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2021/evidence_intel_2021_scope_2_emissions_market_based_p70.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Intel_2021_p89",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2021/evidence_intel_2021_assurance_p89.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "10% reduction",
+            "reductionPercent": 10.0,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "Intel_2021_p69",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2021/evidence_intel_2021_targets_p69.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Intel_2021_p68",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2021/evidence_intel_2021_action_plans_p68.png"
+        },
+        "verification": {
+          "qualityScore": 0.628,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.6,
+          "fieldsConfirmed": 3,
+          "fieldsChecked": 5,
+          "criticalIssues": 3
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": {
+          "value": 1190900,
+          "unit": "tCO2e",
+          "sourceName": "Intel_2022_p109",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2022/evidence_intel_2022_scope_1_emissions_p109.png"
+        },
+        "scope2": {
+          "value": 347600,
+          "unit": "tCO2e",
+          "sourceName": "Intel_2022_p109",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2022/evidence_intel_2022_scope_2_emissions_market_based_p109.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Intel_2022_p96",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2022/evidence_intel_2022_assurance_p96.png"
+        },
+        "targets": [
+          {
+            "type": "scope1",
+            "description": "10% reduction in absolute Scope 1 and 2 GHG emissions",
+            "reductionPercent": 10.0,
+            "targetYear": 2030,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "Intel_2022_p71",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2022/evidence_intel_2022_targets_p71.png"
+          },
+          {
+            "type": "net_zero",
+            "description": "Net-zero Scope 1 and 2 GHG emissions",
+            "reductionPercent": 100,
+            "targetYear": 2040,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "Intel_2022_p71",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2022/evidence_intel_2022_targets_p71.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Intel aims to achieve net-zero GHG emissions by 2040 through significant innovation and investment, collaborating with the industry to achieve this critical mission.",
+          "sourceName": "Intel_2022_p72",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2022/evidence_intel_2022_action_plans_p72.png"
+        },
+        "verification": {
+          "qualityScore": 1.0,
+          "recommendation": "APPROVED",
+          "reactiveAccuracy": 1.0,
+          "fieldsConfirmed": 5,
+          "fieldsChecked": 5,
+          "criticalIssues": 0
+        }
+      },
+      {
+        "year": 2023,
+        "scope1": {
+          "value": 845000,
+          "unit": "tCO2e",
+          "sourceName": "Intel_2023_p116",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_scope_1_emissions_p116.png"
+        },
+        "scope2": {
+          "value": 47800,
+          "unit": "tCO2e",
+          "sourceName": "Intel_2023_p116",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_scope_2_emissions_market_based_p116.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Intel_2023_p103",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_assurance_p103.png"
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net-zero Scope 1 and 2 GHG emissions",
+            "reductionPercent": 100,
+            "targetYear": 2040,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "Intel_2023_p104",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_targets_p104.png"
+          },
+          {
+            "type": "net_zero",
+            "description": "Net-zero upstream Scope 3 GHG emissions",
+            "reductionPercent": 100,
+            "targetYear": 2050,
+            "baseYear": null,
+            "baseEmissions": null,
+            "sourceName": "Intel_2023_p104",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_targets_p104.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Intel aims to reduce its carbon footprint through renewable energy purchases, energy conservation projects, and collaboration with suppliers to achieve net-zero emissions.",
+          "sourceName": "Intel_2023_p73",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/intel/evidence/intel_2023/evidence_intel_2023_action_plans_p73.png"
+        },
+        "verification": {
+          "qualityScore": 0.692,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.6,
+          "fieldsConfirmed": 3,
+          "fieldsChecked": 5,
+          "criticalIssues": 3
+        }
+      }
+    ]
+  },
+  {
+    "name": "Nestle",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 3.37,
+          "unit": "million tonnes of CO2e",
+          "sourceName": "Nestle_2021_p21",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2021/evidence_nestle_2021_scope_1_emissions_p21.png"
+        },
+        "scope2": {
+          "value": 1.61,
+          "unit": "million tonnes of CO2e",
+          "sourceName": "Nestle_2021_p21",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2021/evidence_nestle_2021_scope_2_emissions_market_based_p21.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Nestle_2021_p59",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2021/evidence_nestle_2021_assurance_p59.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2018,
+            "baseEmissions": null,
+            "sourceName": "Nestle_2021_p21",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2021/evidence_nestle_2021_targets_p21.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Advancing regenerative food systems at scale, investing in regenerative agriculture, and achieving net zero by 2050.",
+          "sourceName": "Nestle_2021_p2",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2021/evidence_nestle_2021_action_plans_p2.png"
+        },
+        "verification": {
+          "qualityScore": 0.812,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 0.8,
+          "fieldsConfirmed": 4,
+          "fieldsChecked": 5,
+          "criticalIssues": 2
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": {
+          "value": 3.24,
+          "unit": "million tonnes of CO2e",
+          "sourceName": "Nestle_2022_p10",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2022/evidence_nestle_2022_scope_1_emissions_p10.png"
+        },
+        "scope2": {
+          "value": 0.76,
+          "unit": "million tonnes of CO2e",
+          "sourceName": "Nestle_2022_p10",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2022/evidence_nestle_2022_scope_2_emissions_market_based_p10.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Nestle_2022_p3",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2022/evidence_nestle_2022_assurance_p3.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2018,
+            "baseEmissions": null,
+            "sourceName": "Nestle_2022_p10",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2022/evidence_nestle_2022_targets_p10.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Nestle_2022_p12",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2022/evidence_nestle_2022_action_plans_p12.png"
+        },
+        "verification": {
+          "qualityScore": 0.932,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 1.0,
+          "fieldsConfirmed": 5,
+          "fieldsChecked": 5,
+          "criticalIssues": 1
+        }
+      },
+      {
+        "year": 2023,
+        "scope1": {
+          "value": 3.16,
+          "unit": "million tonnes",
+          "sourceName": "Nestle_2023_p78",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2023/evidence_nestle_2023_scope_1_emissions_p78.png"
+        },
+        "scope2": {
+          "value": 0.31,
+          "unit": "million tonnes",
+          "sourceName": "Nestle_2023_p78",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2023/evidence_nestle_2023_scope_2_emissions_market_based_p78.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Nestle_2023_p71",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2023/evidence_nestle_2023_assurance_p71.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "20% reduction",
+            "reductionPercent": 20.0,
+            "targetYear": 2025,
+            "baseYear": 2018,
+            "baseEmissions": null,
+            "sourceName": "Nestle_2023_p78",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2023/evidence_nestle_2023_targets_p78.png"
+          },
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2018,
+            "baseEmissions": null,
+            "sourceName": "Nestle_2023_p78",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2023/evidence_nestle_2023_targets_p78.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Implementing regenerative agriculture, reducing GHG emissions, and improving farmers\u2019 livelihoods.",
+          "sourceName": "Nestle_2023_p19",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/nestle/evidence/nestle_2023/evidence_nestle_2023_action_plans_p19.png"
+        },
+        "verification": {
+          "qualityScore": 0.812,
+          "recommendation": "APPROVED_WITH_NOTES",
+          "reactiveAccuracy": 0.8,
+          "fieldsConfirmed": 4,
+          "fieldsChecked": 5,
+          "criticalIssues": 2
+        }
+      }
+    ]
+  },
+  {
+    "name": "Shell",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 60,
+          "unit": "million tonnes CO2e",
+          "sourceName": "Shell_2021_p73",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_scope_1_emissions_p73.png"
+        },
+        "scope2": {
+          "value": 8,
+          "unit": "million tonnes CO2e",
+          "sourceName": "Shell_2021_p75",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_scope_2_emissions_market_based_p75.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Shell_2021_p67",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_assurance_p67.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2016,
+            "baseEmissions": null,
+            "sourceName": "Shell_2021_p69",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_targets_p69.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Shell_2021_p5",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2021/evidence_shell_2021_action_plans_p5.png"
+        },
+        "verification": {
+          "qualityScore": 0.572,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.4,
+          "fieldsConfirmed": 2,
+          "fieldsChecked": 5,
+          "criticalIssues": 4
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": {
+          "value": 51,
+          "unit": "million tonnes CO2e",
+          "sourceName": "Shell_2022_p72",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2022/evidence_shell_2022_scope_1_emissions_p72.png"
+        },
+        "scope2": {
+          "value": 7,
+          "unit": "million tonnes CO2e",
+          "sourceName": "Shell_2022_p74",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2022/evidence_shell_2022_scope_2_emissions_market_based_p74.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Shell_2022_p66",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2022/evidence_shell_2022_assurance_p66.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "50% reduction",
+            "reductionPercent": 50.0,
+            "targetYear": 2030,
+            "baseYear": 2016,
+            "baseEmissions": null,
+            "sourceName": "Shell_2022_p66",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2022/evidence_shell_2022_targets_p66.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Shell_2022_p24",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2022/evidence_shell_2022_action_plans_p24.png"
+        },
+        "verification": {
+          "qualityScore": 0.452,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.2,
+          "fieldsConfirmed": 1,
+          "fieldsChecked": 5,
+          "criticalIssues": 5
+        }
+      },
+      {
+        "year": 2023,
+        "scope1": {
+          "value": 50,
+          "unit": "million tonnes CO2e",
+          "sourceName": "Shell_2023_p77",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2023/evidence_shell_2023_scope_1_emissions_p77.png"
+        },
+        "scope2": {
+          "value": 7,
+          "unit": "million tonnes CO2e",
+          "sourceName": "Shell_2023_p79",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2023/evidence_shell_2023_scope_2_emissions_market_based_p79.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Shell_2023_p70",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2023/evidence_shell_2023_assurance_p70.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "15\u201320% reduction",
+            "reductionPercent": 20.0,
+            "targetYear": 2030,
+            "baseYear": 2016,
+            "baseEmissions": null,
+            "sourceName": "Shell_2023_p72",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2023/evidence_shell_2023_targets_p72.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, improving operational efficiency, and deploying carbon capture technologies.",
+          "sourceName": "Shell_2023_p24",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/shell/evidence/shell_2023/evidence_shell_2023_action_plans_p24.png"
+        },
+        "verification": {
+          "qualityScore": 0.332,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 5,
+          "criticalIssues": 7
+        }
+      }
+    ]
+  },
+  {
+    "name": "Sse",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 7.1,
+          "unit": "MtCO2e",
+          "sourceName": "SSE_2021_p98",
+          "evidence": null
+        },
+        "scope2": {
+          "value": 0.54,
+          "unit": "MtCO2e",
+          "sourceName": "SSE_2021_p98",
+          "evidence": null
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "SSE_2021_p98",
+          "evidence": null
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "60% reduction",
+            "reductionPercent": 60.0,
+            "targetYear": 2030,
+            "baseYear": 2018,
+            "baseEmissions": null,
+            "sourceName": "SSE_2021_p96",
+            "evidence": null
+          }
+        ],
+        "actionPlan": {
+          "value": "SSE is constructing more offshore wind capacity than any other company in the world.",
+          "sourceName": "SSE_2021_p58",
+          "evidence": null
+        },
+        "verification": {
+          "qualityScore": 0.268,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 0,
+          "criticalIssues": 2
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": {
+          "value": 5750000,
+          "unit": "tCO2e",
+          "sourceName": "SSE_2022_p104",
+          "evidence": null
+        },
+        "scope2": {
+          "value": 490000,
+          "unit": "tCO2e",
+          "sourceName": "SSE_2022_p104",
+          "evidence": null
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "SSE_2022_p104",
+          "evidence": null
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "80% reduction",
+            "reductionPercent": 80.0,
+            "targetYear": 2030,
+            "baseYear": 2017,
+            "baseEmissions": null,
+            "sourceName": "SSE_2022_p26",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2022/evidence_sse_2022_targets_p26.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "SSE's Net Zero Transition Plan sets out a clear plan of action it will take to accelerate clean energy development alongside reducing emissions from thermal sources of electricity generation.",
+          "sourceName": "SSE_2022_p30",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2022/evidence_sse_2022_action_plans_p30.png"
+        },
+        "verification": {
+          "qualityScore": 0.332,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.0,
+          "fieldsConfirmed": 0,
+          "fieldsChecked": 2,
+          "criticalIssues": 4
+        }
+      },
+      {
+        "year": 2023,
+        "scope1": {
+          "value": 6.08,
+          "unit": "MtCO2e",
+          "sourceName": "SSE_2023_p16",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_scope_1_emissions_p16.png"
+        },
+        "scope2": {
+          "value": 0.44,
+          "unit": "MtCO2e",
+          "sourceName": "SSE_2023_p16",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_scope_2_emissions_market_based_p16.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "SSE_2023_p16",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_assurance_p16.png"
+        },
+        "targets": [
+          {
+            "type": "percentage_reduction",
+            "description": "80% reduction",
+            "reductionPercent": 80.0,
+            "targetYear": 2030,
+            "baseYear": 2017,
+            "baseEmissions": null,
+            "sourceName": "SSE_2023_p9",
+            "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_targets_p9.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "SSE aims to achieve net zero across scope 1 and 2 emissions by 2040 at the latest and for remaining scope 3 emissions by 2050.",
+          "sourceName": "SSE_2023_p17",
+          "evidence": "/home/agonzalez/hackathons/ing-hackthon-2026/data/raw/sse/evidence/sse_2023/evidence_sse_2023_action_plans_p17.png"
+        },
+        "verification": {
+          "qualityScore": 0.452,
+          "recommendation": "NEEDS_REVISION",
+          "reactiveAccuracy": 0.2,
+          "fieldsConfirmed": 1,
+          "fieldsChecked": 5,
+          "criticalIssues": 5
+        }
       }
     ]
   }

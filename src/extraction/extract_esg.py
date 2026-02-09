@@ -301,9 +301,10 @@ def extract_esg_data(
                 all_results.append(result)
 
                 if output_dir:
-                    os.makedirs(output_dir, exist_ok=True)
+                    company_dir = os.path.join(output_dir, company.lower().replace(" ", "_"))
+                    os.makedirs(company_dir, exist_ok=True)
                     filename = f"extraction_{company.lower().replace(' ', '_')}_{report['year']}.json"
-                    output_path = os.path.join(output_dir, filename)
+                    output_path = os.path.join(company_dir, filename)
                     with open(output_path, "w") as f:
                         json.dump(result, f, indent=2)
                     logger.info("Saved extraction to %s", output_path)

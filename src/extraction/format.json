@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Amazon",
+    "years": [
+      {
+        "year": 2021,
+        "scope1": {
+          "value": 8868463,
+          "unit": "tCO2e",
+          "sourceName": "Amazon_2021_p42",
+          "evidence": "data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_scope_1_emissions_p42.png"
+        },
+        "scope2": {
+          "value": 5765432,
+          "unit": "tCO2e",
+          "sourceName": "Amazon_2021_p42",
+          "evidence": "data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_scope_2_emissions_market_based_p42.png"
+        },
+        "assurance": {
+          "value": true,
+          "sourceName": "Amazon_2021_p58",
+          "evidence": "data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_assurance_p58.png"
+        },
+        "targets": [
+          {
+            "type": "net_zero",
+            "description": "Net zero carbon by 2040 (The Climate Pledge)",
+            "reductionPercent": 100,
+            "targetYear": 2040,
+            "baseYear": 2019,
+            "baseEmissions": null,
+            "sourceName": "Amazon_2021_p14",
+            "evidence": "data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_targets_p14.png"
+          },
+          {
+            "type": "scope1_and_scope2",
+            "description": "Reduce absolute Scope 1 and 2 GHG emissions 25% by 2030",
+            "reductionPercent": 25.0,
+            "targetYear": 2030,
+            "baseYear": 2020,
+            "baseEmissions": null,
+            "sourceName": "Amazon_2021_p14",
+            "evidence": "data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_targets_p14.png"
+          }
+        ],
+        "actionPlan": {
+          "value": "Investing in renewable energy, electric delivery vehicles, and sustainable packaging to achieve net-zero carbon by 2040.",
+          "sourceName": "Amazon_2021_p22",
+          "evidence": "data/raw/amazon/evidence/amazon_2021/evidence_amazon_2021_action_plans_p22.png"
+        },
+        "verification": {
+          "qualityScore": 85,
+          "recommendation": "accept",
+          "reactiveAccuracy": 0.92,
+          "fieldsConfirmed": 11,
+          "fieldsChecked": 12,
+          "criticalIssues": 0
+        }
+      },
+      {
+        "year": 2022,
+        "scope1": { "..." : "same structure" },
+        "scope2": { "..." : "same structure" },
+        "assurance": { "..." : "same structure" },
+        "targets": [ "..." ],
+        "actionPlan": { "..." : "same structure" },
+        "verification": { "..." : "same structure or null" }
+      }
+    ]
+  },
+  {
+    "name": "Shell Plc",
+    "years": [ "..." ]
+  }
+]

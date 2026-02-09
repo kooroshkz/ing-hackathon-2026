@@ -371,9 +371,10 @@ def cross_verify_all(
         reports.append(report)
 
         # Save report
-        os.makedirs(output_dir, exist_ok=True)
+        company_dir = os.path.join(output_dir, company.lower().replace(" ", "_"))
+        os.makedirs(company_dir, exist_ok=True)
         filename = f"cross_verification_{company.lower().replace(' ', '_')}.json"
-        output_path = os.path.join(output_dir, filename)
+        output_path = os.path.join(company_dir, filename)
         with open(output_path, "w") as f:
             json.dump(report, f, indent=2)
         logger.info("Saved cross-verification report to %s", output_path)

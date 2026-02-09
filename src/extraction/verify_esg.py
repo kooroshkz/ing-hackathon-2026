@@ -605,9 +605,8 @@ def verify_extraction(
     year = meta["report_year"]
     pdf_path = meta["pdf_path"]
 
-    evidence_dir = os.path.join(
-        output_dir, "evidence", f"{company.lower().replace(' ', '_')}_{year}"
-    )
+    company_dir = os.path.join(output_dir, company.lower().replace(" ", "_"))
+    evidence_dir = os.path.join(company_dir, "evidence", f"{company.lower().replace(' ', '_')}_{year}")
     os.makedirs(evidence_dir, exist_ok=True)
 
     client = OpenAI(api_key=api_key)
@@ -628,7 +627,7 @@ def verify_extraction(
 
     # Save verification report
     report_filename = f"verification_{company.lower().replace(' ', '_')}_{year}.json"
-    report_path = os.path.join(output_dir, report_filename)
+    report_path = os.path.join(company_dir, report_filename)
     with open(report_path, "w") as f:
         json.dump(report, f, indent=2)
     logger.info("Saved verification report to %s", report_path)
