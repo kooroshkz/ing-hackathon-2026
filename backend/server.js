@@ -217,7 +217,7 @@ const buildCompanyResponse = (rawCompany) => {
     };
     
     return {
-        id: rawCompany.id,
+        id: rawCompany.name,
         name: rawCompany.name,
         years: rawCompany.years,
         scores,
@@ -248,7 +248,7 @@ app.get('/api/companies', (req, res) => {
 app.get('/api/companies/:id', (req, res) => {
     const { id } = req.params;
     const data = getDbData();
-    const rawCompany = data.find(c => c.id === id);
+    const rawCompany = data.find(c => c.name === id);
 
     if (!rawCompany) {
         return res.status(404).json({ error: "Company not found" });
@@ -267,7 +267,7 @@ app.get('/api/companies/:id/years', (req, res) => {
     const { id } = req.params;
     const { year } = req.query;
     const data = getDbData();
-    const company = data.find(c => c.id === id);
+    const company = data.find(c => c.name === id);
 
     if (!company) {
         return res.status(404).json({ error: "Company not found" });
@@ -279,14 +279,14 @@ app.get('/api/companies/:id/years', (req, res) => {
             return res.status(404).json({ error: `No data found for year ${year}` });
         }
         return res.json({
-            companyId: company.id,
+            companyId: company.name,
             name: company.name,
             ...yearData
         });
     }
 
     res.json({
-        companyId: company.id,
+        companyId: company.name,
         name: company.name,
         years: company.years
     });
@@ -299,7 +299,7 @@ app.get('/api/companies/:id/years', (req, res) => {
 app.get('/api/companies/:id/scores', (req, res) => {
     const { id } = req.params;
     const data = getDbData();
-    const rawCompany = data.find(c => c.id === id);
+    const rawCompany = data.find(c => c.name === id);
 
     if (!rawCompany) {
         return res.status(404).json({ error: "Company not found" });

@@ -25,7 +25,6 @@ export interface CompanyScores {
 }
 
 export interface Company {
-  id: string;
   name: string;
   years: CompanyYear[];
   scores: CompanyScores;
