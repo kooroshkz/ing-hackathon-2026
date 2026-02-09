@@ -6,7 +6,8 @@ End-to-end pipeline that:
 3. Verifies each extraction (reactive + proactive)
 4. Cross-verifies values across years of the same company
 5. Saves evidence PNGs with highlighted source quotes
-6. Produces a final report with verdict
+6. Converts results into the frontend database format (backend/database.json)
+7. Produces a final report with verdict
 
 Usage:
     # Extract + verify ALL companies (8 companies x 3 years = 24 reports)
@@ -15,13 +16,16 @@ Usage:
     # Extract + verify a single company (3 reports)
     python src/extraction/pipeline.py --company Amazon
 
-Output structure in data/raw/:
+Output structure in data/raw/{company}/:
     extraction_{company}_{year}.json          - Raw extraction results
     verification_{company}_{year}.json        - Per-report verification
     cross_verification_{company}.json         - Cross-year comparison
     evidence/{company}_{year}/                - PNG screenshots of cited pages
         evidence_{company}_{year}_{field}_p{page}.png  - Highlighted evidence
         evidence_missed_{field}_p{page}.png            - Missed data evidence
+
+Frontend output:
+    backend/database.json                     - Combined frontend database
 """
 
 import json
@@ -32,6 +36,7 @@ from pathlib import Path
 from extract_esg import build_requests, extract_esg_data
 from verify_esg import verify_extraction
 from cross_verify import cross_verify_all, print_cross_verification_summary
+from convert_to_frontend import convert_all
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -93,7 +98,16 @@ def run_pipeline(api_key: str, reports_dir: str, output_dir: str, company: str |
     logger.info("=" * 60)
     cross_reports = cross_verify_all(extraction_results, output_dir)
 
-    # Step 5: Print summary
+    # Step 5: Convert to frontend format
+    logger.info("=" * 60)
+    logger.info("PHASE 4: CONVERT TO FRONTEND FORMAT")
+    logger.info("=" * 60)
+    project_root = Path(output_dir).parent.parent
+    frontend_db_path = str(project_root / "backend" / "database.json")
+    convert_all(raw_base_dir=output_dir, output_path=frontend_db_path, company=company)
+    logger.info("Frontend database written to %s", frontend_db_path)
+
+    # Step 6: Print summary
     logger.info("=" * 60)
     logger.info("PIPELINE COMPLETE")
     logger.info("=" * 60)
@@ -179,8 +193,7 @@ def print_pipeline_summary(
               f"critical issues: {verdict['critical_issues_count']})")
 
     print(f"\n{'='*70}")
-    print(f"All outputs saved to: {output_dir}")
-    print(f"Evidence PNGs: {os.path.join(output_dir, 'evidence')}/")
+    print(f"All outputs saved to: {output_dir}/<company>/")
     print(f"{'='*70}\n")
 
 
