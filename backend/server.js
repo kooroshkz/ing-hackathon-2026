@@ -42,9 +42,8 @@ app.get('/api/companies', (req, res) => {
     const data = getDbData();
     const companies = data.map(c => ({
         id: c.id,
-        name: c.name,
-        sector: c.sector
-    }));
+        name: c.name
+        }));
     res.json(companies);
 });
 

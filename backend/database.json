@@ -2,7 +2,6 @@
   {
     "id": "shell_plc",
     "name": "Shell PLC",
-    "sector": "Energy",
     "reports": [
       {
         "year": 2021,
@@ -30,7 +29,6 @@
   {
     "id": "bp_plc",
     "name": "BP",
-    "sector": "Energy",
     "reports": [
       {
         "year": 2021,
