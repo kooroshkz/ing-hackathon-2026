@@ -2,7 +2,7 @@ openapi: 3.0.0
 info:
   title: ING x AISO Hackathon API
   description: API for ESG Data Extraction and Analysis
-  version: 1.0.0
+  version: 2.0.0
 servers:
   - url: http://localhost:3000
     description: Local Hackathon Server
@@ -11,7 +11,7 @@ paths:
   /api/companies:
     get:
       summary: List all companies
-      description: Returns a list of available companies to populate dropdowns or grids.
+      description: Returns a list of all companies with full data and calculated scores.
       responses:
         '200':
           description: Successful response
@@ -20,91 +20,203 @@ paths:
               schema:
                 type: array
                 items:
-                  type: object
-                  properties:
-                    id:
-                      type: string
-                      example: "shell_plc"
-                    name:
-                      type: string
-                      example: "Shell PLC"
-                    sector:
-                      type: string
-                      example: "Energy"
+                  $ref: '#/components/schemas/Company'
 
-  /api/companies/{id}/esg-data:
+  /api/companies/{name}:
     get:
-      summary: Get ESG Data (Charts)
-      description: Returns raw historical data (Scope 1, 2, targets) for visualization.
+      summary: Get a single company
+      description: Returns a single company with full data and calculated scores.
       parameters:
         - in: path
-          name: id
+          name: name
           required: true
           schema:
             type: string
-          description: The company ID (e.g., shell_plc)
-        - in: query
-          name: metric
-          schema:
-            type: string
-            enum: [scope_1, scope_2, assurance, target_reduction_percent]
-          description: (Optional) Filter for a specific metric to get simple linear graph data.
+          description: The company name (e.g., "Shell PLC")
       responses:
         '200':
-          description: Company data history
+          description: Company with scores
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Company'
+        '404':
+          description: Company not found
+
+  /api/companies/{name}/years:
+    get:
+      summary: Get yearly data
+      description: Returns yearly data for a specific company.
+      parameters:
+        - in: path
+          name: name
+          required: true
+          schema:
+            type: string
+          description: The company name
+        - in: query
+          name: year
+          schema:
+            type: integer
+          description: (Optional) Filter for a specific year
+      responses:
+        '200':
+          description: Company yearly data
           content:
             application/json:
               schema:
                 type: object
                 properties:
-                  company_id:
+                  companyId:
                     type: string
-                  reports:
+                  name:
+                    type: string
+                  years:
                     type: array
                     items:
-                      type: object
-                      properties:
-                        year:
-                          type: integer
-                        scope_1:
-                          type: number
-                        scope_2:
-                          type: number
-                        target_reduction_percent:
-                          type: number
-                        assurance:
-                          type: boolean
+                      $ref: '#/components/schemas/CompanyYear'
+        '404':
+          description: Company or year not found
 
-  /api/companies/{id}/analysis:
+  /api/companies/{name}/scores:
     get:
-      summary: Get Analysis & Financing Decision
-      description: Returns the computed analysis, risk score, and financing recommendation.
+      summary: Get calculated scores
+      description: Returns only the calculated scores and conclusion for a company.
       parameters:
         - in: path
-          name: id
+          name: name
           required: true
           schema:
             type: string
-          description: The company ID
+          description: The company name
       responses:
         '200':
-          description: Analysis result
+          description: Company scores
           content:
             application/json:
               schema:
                 type: object
                 properties:
-                  company_id:
+                  companyId:
                     type: string
-                  financing_recommendation:
+                  name:
                     type: string
-                    enum: [FINANCE, CONDITIONAL, REJECT]
-                  risk_profile:
+                  scores:
+                    $ref: '#/components/schemas/CompanyScores'
+                  conclusion:
                     type: string
-                  scorecard:
-                    type: object
-                    properties:
-                      emission_trend:
-                        type: object
-                      data_reliability:
-                        type: object
+        '404':
+          description: Company not found
+
+components:
+  schemas:
+    Company:
+      type: object
+      properties:
+        name:
+          type: string
+          example: "Shell PLC"
+        years:
+          type: array
+          items:
+            $ref: '#/components/schemas/CompanyYear'
+        scores:
+          $ref: '#/components/schemas/CompanyScores'
+        conclusion:
+          type: string
+          example: "FINANCE: Shell PLC demonstrates strong ESG performance..."
+
+    CompanyYear:
+      type: object
+      properties:
+        year:
+          type: integer
+          example: 2023
+        scope1:
+          type: object
+          properties:
+            value:
+              type: number
+              example: 600000
+            unit:
+              type: string
+              example: "tCO2e"
+        scope2:
+          type: object
+          properties:
+            value:
+              type: number
+              example: 75000
+            unit:
+              type: string
+              example: "tCO2e"
+        assurance:
+          type: boolean
+          example: true
+        targets:
+          type: array
+          items:
+            $ref: '#/components/schemas/CompanyTarget'
+        revenue:
+          type: number
+          example: 316000000000
+        employees:
+          type: integer
+          example: 80000
+        actionPlan:
+          type: string
+          example: "Accelerating transition to low-carbon energy..."
+
+    CompanyTarget:
+      type: object
+      properties:
+        type:
+          type: string
+          enum: [scope1, scope2]
+          example: "scope1"
+        reductionPercent:
+          type: number
+          example: 30
+        targetYear:
+          type: integer
+          example: 2030
+        baseYear:
+          type: integer
+          example: 2019
+        baseEmissions:
+          type: number
+          example: 750000
+
+    CompanyScores:
+      type: object
+      properties:
+        emission:
+          type: number
+          description: Emission score (0-100) based on emission trends
+          example: 80
+        dataReliability:
+          type: boolean
+          description: Whether the latest year has third-party assurance
+          example: true
+        strategicDirection:
+          type: object
+          properties:
+            score:
+              type: number
+              example: 85
+            explanation:
+              type: string
+              example: "Score based on: ambitious reduction target (30%+), targets both scope 1 and scope 2"
+        credibility:
+          type: object
+          properties:
+            score:
+              type: number
+              example: 82
+            explanation:
+              type: string
+              example: "Score based on: achieved 11.8% emission reduction, consistent third-party assurance"
+        overall:
+          type: number
+          description: Weighted overall score
+          example: 78
