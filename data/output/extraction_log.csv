@@ -1,0 +1,25 @@
+company,year,pdf_path,status,missing_fields
+Amazon,2021,/home/dhasson04/ing-hackathon/data/raw/reports/Amazon/2021/annual_report.pdf,partial,revenue_value; external_assurance
+Amazon,2022,/home/dhasson04/ing-hackathon/data/raw/reports/Amazon/2022/annual_report.pdf,partial,scope_1_value; scope_2_market_value; revenue_value; employees; external_assurance
+Amazon,2023,/home/dhasson04/ing-hackathon/data/raw/reports/Amazon/2023/annual_report.pdf,partial,revenue_value
+BP,2021,/home/dhasson04/ing-hackathon/data/raw/reports/BP/2021/annual_report.pdf,partial,scope_1_value; scope_2_market_value
+BP,2022,/home/dhasson04/ing-hackathon/data/raw/reports/BP/2022/annual_report.pdf,partial,scope_1_value; scope_2_market_value
+BP,2023,/home/dhasson04/ing-hackathon/data/raw/reports/BP/2023/annual_report.pdf,success,
+Coca Cola,2021,/home/dhasson04/ing-hackathon/data/raw/reports/Coca Cola/2021/annual_report.pdf,success,
+Coca Cola,2022,/home/dhasson04/ing-hackathon/data/raw/reports/Coca Cola/2022/annual_report.pdf,success,
+Coca Cola,2023,/home/dhasson04/ing-hackathon/data/raw/reports/Coca Cola/2023/annual_report.pdf,partial,revenue_value; employees
+ENGIE,2021,/home/dhasson04/ing-hackathon/data/raw/reports/ENGIE/2021/annual_report.pdf,success,
+ENGIE,2022,/home/dhasson04/ing-hackathon/data/raw/reports/ENGIE/2022/annual_report.pdf,success,
+ENGIE,2023,/home/dhasson04/ing-hackathon/data/raw/reports/ENGIE/2023/annual_report.pdf,success,
+Intel,2021,/home/dhasson04/ing-hackathon/data/raw/reports/Intel/2021/annual_report.pdf,success,
+Intel,2022,/home/dhasson04/ing-hackathon/data/raw/reports/Intel/2022/annual_report.pdf,success,
+Intel,2023,/home/dhasson04/ing-hackathon/data/raw/reports/Intel/2023/annual_report.pdf,success,
+Nestle,2021,/home/dhasson04/ing-hackathon/data/raw/reports/Nestle/2021/annual_report.pdf,partial,scope_1_value; scope_2_market_value
+Nestle,2022,/home/dhasson04/ing-hackathon/data/raw/reports/Nestle/2022/annual_report.pdf,partial,scope_1_value; scope_2_market_value
+Nestle,2023,/home/dhasson04/ing-hackathon/data/raw/reports/Nestle/2023/annual_report.pdf,success,
+SSE,2021,/home/dhasson04/ing-hackathon/data/raw/reports/SSE/2021/annual_report.pdf,partial,revenue_value
+SSE,2022,/home/dhasson04/ing-hackathon/data/raw/reports/SSE/2022/annual_report.pdf,failed,
+SSE,2023,/home/dhasson04/ing-hackathon/data/raw/reports/SSE/2023/annual_report.pdf,partial,revenue_value
+Shell,2021,/home/dhasson04/ing-hackathon/data/raw/reports/Shell/2021/annual_report.pdf,partial,revenue_value
+Shell,2022,/home/dhasson04/ing-hackathon/data/raw/reports/Shell/2022/annual_report.pdf,partial,revenue_value
+Shell,2023,/home/dhasson04/ing-hackathon/data/raw/reports/Shell/2023/annual_report.pdf,partial,revenue_value

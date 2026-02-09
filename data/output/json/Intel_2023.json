@@ -1,0 +1,50 @@
+{
+  "company_name": "Intel",
+  "sector": "Semiconductors",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": 54.2,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 14
+  },
+  "employees": {
+    "value": 124800,
+    "source_page": 14
+  },
+  "scope_1_emissions": {
+    "value": 845,
+    "unit": "ktCO2e",
+    "source_page": 116
+  },
+  "scope_2_emissions_market_based": {
+    "value": 48,
+    "unit": "ktCO2e",
+    "source_page": 116
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Apex Companies LLC provided limited assurance for selected environmental, safety, supplier, and diversity data including GHG emissions (Scope 1, Scope 2 location-based and market-based, and Scope 3 Category 5), renewable energy percentage, energy use, water withdrawal, water conservation, energy conservation, number of RBA VAP supplier audits, priority/major findings for RBA VAP supplier audits, recordable injury and illness rate, CTD cases as percent of total cases, percent of underrepresented minorities in senior leadership, percent of women in senior leadership, global employee turnover rate, volunteer hours, charitable contributions methodology, and supplier diversity spend. The assurance was conducted in accordance with ISAE 3000 Revised and ISO 14064-3.",
+    "source_page": 103
+  },
+  "ghg_reduction_target": {
+    "target_value": "Net-zero Scope 1 and 2 GHG emissions",
+    "target_year": 2040,
+    "base_year": 2019,
+    "source_page": 5
+  },
+  "esg_action_plan_summary": {
+    "text": "Intel's RISE strategy focuses on creating a more responsible, inclusive, and sustainable world enabled by technology. Key initiatives include achieving net-zero Scope 1 and 2 GHG emissions by 2040, net-zero upstream Scope 3 emissions by 2050, achieving net positive water by conserving 60 billion gallons and funding external restoration projects, and delivering 10 million volunteer hours by 2030. The company is building Intel Foundry as the world's most sustainable foundry designed for the AI era. Intel is also advancing workforce diversity with goals for women and underrepresented minorities in leadership positions and expanding supplier diversity spending.",
+    "source_pages": [
+      5,
+      6,
+      11,
+      73,
+      81,
+      96,
+      104,
+      105
+    ]
+  },
+  "data_notes": "Scope 1 emissions (845 ktCO2e) and Scope 2 market-based emissions (48 ktCO2e) are from page 116. Total Scope 1 and 2 emissions reported as 0.89 million metric tons CO2e on page 108. Employee count is 124,800 (124.8 thousand) from page 14. Revenue is $54.2 billion from page 14. The company used 99% renewable electricity globally in 2023."
+}

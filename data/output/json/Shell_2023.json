@@ -1,0 +1,48 @@
+{
+  "company_name": "Shell",
+  "sector": "Oil & Gas",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 103000,
+    "source_page": 87
+  },
+  "scope_1_emissions": {
+    "value": 50,
+    "unit": "MtCO2e",
+    "source_page": 77
+  },
+  "scope_2_emissions_market_based": {
+    "value": 7,
+    "unit": "MtCO2e",
+    "source_page": 79
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "LRQA provided limited assurance on Scope 1 and Scope 2 greenhouse gas emissions data under operational control for 2023, Scope 3 greenhouse gas emissions from energy products included in net carbon intensity, and net carbon intensity measured using the Net Carbon Footprint methodology. Limited assurance means nothing has come to the verifier's attention that would indicate the greenhouse gas data and information were not materially correct.",
+    "source_page": 70
+  },
+  "ghg_reduction_target": {
+    "target_value": "50% reduction in Scope 1 and 2 absolute emissions",
+    "target_year": 2030,
+    "base_year": 2016,
+    "source_page": 22
+  },
+  "esg_action_plan_summary": {
+    "text": "Shell's Powering Progress strategy aims to achieve net-zero emissions by 2050 through four pillars: generating shareholder value, achieving net-zero emissions, powering lives, and respecting nature. The company is reducing operational emissions (Scope 1 and 2) by improving energy efficiency, deploying renewable electricity, managing flaring and reducing methane emissions. Shell is transforming its portfolio by investing in low-carbon energy solutions ($5.6 billion in 2023) including biofuels, hydrogen, electric vehicle charging, and renewable power, while continuing to deliver oil and gas with lower emissions intensity. The company has set targets to reduce net carbon intensity of energy products by 15-20% by 2030, maintain methane emissions below 0.2%, eliminate routine flaring by 2025, and achieve a 15-20% reduction in customer emissions from oil products by 2030.",
+    "source_pages": [
+      4,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  "data_notes": "Revenue data was not disclosed in this Sustainability Report. The report states that as of 2024, sustainability reporting will be integrated with the Shell Annual Report and Accounts. Scope 1 emissions were calculated using GWP factors from IPCC Fifth Assessment Report. The company achieved 31% reduction in Scope 1 and 2 emissions compared to 2016 baseline, representing over 60% progress toward the 50% reduction target by 2030. Employee count includes full-time and part-time basis across Shell subsidiaries, Shell-operated joint ventures and seconded personnel."
+}

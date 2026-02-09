@@ -1,0 +1,25 @@
+company_name,sector,reporting_year,scope_1_value,scope_1_unit,scope_1_source_page,scope_2_market_value,scope_2_market_unit,scope_2_market_source_page,revenue_value,revenue_unit,revenue_currency,employees
+Amazon,E-commerce,2021,12.11,MtCO2e,97.0,4.07,MtCO2e,97.0,,,,1600000.0
+Amazon,Technology/Retail,2022,,,,,,,,,,
+Amazon,"E-commerce, Cloud Computing, Consumer Goods, Food and Beverage, Logistics",2023,14.27,MtCO2e,11.0,2.79,MtCO2e,11.0,,,,1500000.0
+BP,Oil & Gas,2021,,MtCO2e,,,MtCO2e,,167.1,billion,USD,65900.0
+BP,Energy,2022,,,,,,,246.7,billion,USD,67600.0
+BP,Oil & Gas,2023,31.1,MtCO2e,62.0,1.0,MtCO2e,62.0,215.2,billion,USD,87800.0
+Coca Cola,Beverages,2021,1.61,MtCO2e,74.0,3.56,MtCO2e,74.0,38.7,billion,USD,79000.0
+The Coca-Cola Company,Beverages,2022,1.65,MtCO2e,78.0,3.33,MtCO2e,78.0,43.0,billion,USD,82500.0
+Coca Cola,Beverages,2023,1.61,MtCO2e,10.0,3.34,MtCO2e,10.0,,,,
+ENGIE,Energy / Utilities,2021,38.6,MtCO2e,56.0,2.3,MtCO2e,56.0,55.8,billion,EUR,172703.0
+ENGIE,Energy,2022,35.8,MtCO2e,52.0,1.9,MtCO2e,52.0,57.9,billion,EUR,101504.0
+ENGIE,Energy,2023,29.832,MtCO2e,85.0,0.752,MtCO2e,85.0,93.9,billion,EUR,96400.0
+Intel,Semiconductors,2021,2.18,MtCO2e,91.0,1.09,MtCO2e,70.0,79.0,billion,USD,121100.0
+Intel,Semiconductors,2022,1.19,MtCO2e,71.0,0.35,MtCO2e,71.0,63.1,billion,USD,131900.0
+Intel,Semiconductors,2023,845.0,ktCO2e,116.0,48.0,ktCO2e,116.0,54.2,billion,USD,124800.0
+Nestle,Food and Beverage,2021,,,,,,,87.1,billion,CHF,276000.0
+Nestle,Food and Beverage,2022,,,,,,,94.4,billion,CHF,275000.0
+Nestle,Food and Beverage,2023,3.16,MtCO2e,8.0,0.31,MtCO2e,8.0,93.0,billion,CHF,270000.0
+SSE,Electric Utilities & Power Generators,2021,7.06,MtCO2e,23.0,0.58,MtCO2e,23.0,,,,10000.0
+SSE,Electric Utilities / Energy,2022,5.75,MtCO2e,23.0,0.49,MtCO2e,27.0,,,,11000.0
+SSE,Electric Utilities / Energy,2023,6.08,MtCO2e,17.0,0.44,MtCO2e,17.0,,,,12000.0
+Shell,Oil and Gas,2021,60.0,MtCO2e,24.0,8.0,MtCO2e,24.0,,,,82000.0
+Shell,Oil and Gas,2022,51.0,MtCO2e,25.0,7.0,MtCO2e,25.0,,,,93000.0
+Shell,Oil & Gas,2023,50.0,MtCO2e,77.0,7.0,MtCO2e,79.0,,,,103000.0

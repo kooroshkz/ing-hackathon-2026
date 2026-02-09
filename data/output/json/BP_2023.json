@@ -1,0 +1,50 @@
+{
+  "company_name": "BP",
+  "sector": "Oil & Gas",
+  "reporting_year": 2023,
+  "revenue": {
+    "value": 215.2,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 4
+  },
+  "employees": {
+    "value": 87800,
+    "source_page": 4
+  },
+  "scope_1_emissions": {
+    "value": 31.1,
+    "unit": "MtCO2e",
+    "source_page": 62
+  },
+  "scope_2_emissions_market_based": {
+    "value": 1.0,
+    "unit": "MtCO2e",
+    "source_page": 62
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Deloitte LLP provided limited assurance in accordance with ISAE 3000 (Revised) and ISAE 3410 on selected sustainability metrics including Scope 1 and Scope 2 GHG emissions (both operational and equity boundaries), safety indicators (RIF, fatalities, process safety events), methane intensity, carbon intensity of energy products, energy consumption, and sustainable emissions reductions. The assurance statement is on pages 62-63.",
+    "source_page": 62
+  },
+  "ghg_reduction_target": {
+    "target_value": "41% reduction in absolute emissions (aim 1); 20% by 2025; net zero by 2050 or sooner",
+    "target_year": 2050,
+    "base_year": 2019,
+    "source_page": 16
+  },
+  "esg_action_plan_summary": {
+    "text": "BP's sustainability frame focuses on three pillars: get to net zero, improve people's lives, and care for our planet, comprising 20 aims. In 2023, BP achieved a 41% reduction in Scope 1 and 2 absolute emissions against 2019 baseline, exceeding its 2025 target of 20%. BP completed methane measurement deployment across operated upstream oil and gas assets and maintained 0.05% methane intensity. The company invested $3.8 billion in transition growth engines including bioenergy, convenience, EV charging, hydrogen, and renewables & power. BP is embedding sustainability into operations through its Operating Management System and working toward net positive impact for biodiversity, water positivity by 2035, and circularity across its value chain.",
+    "source_pages": [
+      3,
+      5,
+      16,
+      20,
+      26,
+      45,
+      46,
+      49
+    ]
+  },
+  "data_notes": "Figures exclude recently acquired TravelCenters of America and Archaea Energy as their safety reporting processes were still being integrated at time of publication. Two fatalities at TravelCenters of America shortly after acquisition are not included in reported fatality data for 2023. Revenue figure represents total economic value generated. Scope 1 and 2 emissions are reported on operational boundary basis."
+}

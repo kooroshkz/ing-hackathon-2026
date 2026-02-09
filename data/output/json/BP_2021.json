@@ -1,0 +1,49 @@
+{
+  "company_name": "BP",
+  "sector": "Oil & Gas",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": 167.1,
+    "unit": "billion",
+    "currency": "USD",
+    "source_page": 8
+  },
+  "employees": {
+    "value": 65900,
+    "source_page": 8
+  },
+  "scope_1_emissions": {
+    "value": null,
+    "unit": "MtCO2e",
+    "source_page": null
+  },
+  "scope_2_emissions_market_based": {
+    "value": null,
+    "unit": "MtCO2e",
+    "source_page": null
+  },
+  "external_assurance": {
+    "value": true,
+    "detail": "Deloitte LLP provided limited assurance in accordance with ISAE 3000 (Revised) on selected sustainability KPIs including: Scope 1 and 2 GHG emissions (operational and equity boundary), carbon emissions from upstream oil and gas production, carbon intensity of marketed energy products, methane intensity, energy consumption, safety indicators (recordable injury frequency, day away from work case frequency, fatalities, oil spills, process safety events), and cumulative Sustainable Emissions Reductions since 2016. Assurance statement dated 31 March 2022.",
+    "source_page": 57
+  },
+  "ghg_reduction_target": {
+    "target_value": "Net zero across operations (Scope 1 and 2), production (Scope 3 upstream), and sales (lifecycle emissions of energy products sold) by 2050 or sooner. 50% reduction in operational emissions by 2030; 35-40% reduction in upstream production emissions by 2030; 15-20% reduction in carbon intensity of energy products sold by 2030.",
+    "target_year": 2050,
+    "base_year": 2019,
+    "source_page": 19
+  },
+  "esg_action_plan_summary": {
+    "text": "BP has launched a comprehensive sustainability frame with 20 aims across getting to net zero, improving people's lives, and caring for the planet. The company increased its net zero ambition in 2022, now targeting 50% operational emissions reduction by 2030 (up from 30-35%) and net zero across sales by 2050 (up from 50% reduction). BP expects more than 40% of capex in transition growth businesses by 2025 and around 50% by 2030, focusing on five transition growth engines: bioenergy, convenience, EV charging, renewables, and hydrogen. The company aims to develop 50GW of renewable energy capacity by 2030, support over 1 million people in building sustainable livelihoods, achieve water positivity by 2035, and implement net positive impact on biodiversity for new projects from 2022.",
+    "source_pages": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      19,
+      21
+    ]
+  },
+  "data_notes": "Total economic value generated ($167.1bn) is reported on page 8. This appears to represent total economic value creation rather than revenue/sales specifically. Scope 1 and 2 emissions data is provided as a 35% cumulative reduction against 2019 baseline (page 21) but absolute values in MtCO2e are not disclosed in the report text provided. Assurance covers selected KPIs only, not all sustainability metrics. BP divested its Rosneft shareholding following the Ukraine conflict; emissions associated with Rosneft are excluded from reported figures."
+}

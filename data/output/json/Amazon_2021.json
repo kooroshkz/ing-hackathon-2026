@@ -1,0 +1,49 @@
+{
+  "company_name": "Amazon",
+  "sector": "E-commerce",
+  "reporting_year": 2021,
+  "revenue": {
+    "value": null,
+    "unit": null,
+    "currency": null,
+    "source_page": null
+  },
+  "employees": {
+    "value": 1600000,
+    "source_page": 2
+  },
+  "scope_1_emissions": {
+    "value": 12.11,
+    "unit": "MtCO2e",
+    "source_page": 97
+  },
+  "scope_2_emissions_market_based": {
+    "value": 4.07,
+    "unit": "MtCO2e",
+    "source_page": 97
+  },
+  "external_assurance": {
+    "value": null,
+    "detail": null,
+    "source_page": null
+  },
+  "ghg_reduction_target": {
+    "target_value": "net-zero carbon",
+    "target_year": 2040,
+    "base_year": null,
+    "source_page": 3
+  },
+  "esg_action_plan_summary": {
+    "text": "Amazon co-founded The Climate Pledge in 2019, committing to net-zero carbon by 2040\u201410 years ahead of the Paris Agreement. The company is on a path to 100% renewable energy by 2025, five years ahead of the original 2030 target, and aims to make 50% of shipments net-zero carbon by 2030. Amazon is investing in decarbonization through renewable energy projects (274 global projects announced by end of 2021), electric vehicles (ordered 100,000 custom EVs from Rivian), sustainable buildings, and The Climate Pledge Fund ($2 billion for sustainable technologies). The company is also focused on nature-based solutions through the $100 million Right Now Climate Fund and supporting employees through upskilling programs, diversity initiatives, and comprehensive benefits.",
+    "source_pages": [
+      3,
+      6,
+      10,
+      14,
+      16,
+      20,
+      24
+    ]
+  },
+  "data_notes": "Revenue data not found in the report. Employee count stated as 'more than 1.6 million employees worldwide' on page 2. Scope 1 and Scope 2 emissions data from Carbon Footprint Data table on page 97. Scope 2 figure is not explicitly labeled as market-based, but appears to be the single Scope 2 value reported. No external assurance statement found in the report."
+}
